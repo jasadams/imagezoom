@@ -2,3 +2,6 @@
 *.tmp*
 .idea/*
 other/
+!website/**/*.xpi
+node_modules/
+.cloudflare/

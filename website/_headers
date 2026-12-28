@@ -1,0 +1,10 @@
+# The pages were saved from a blog that named them .php. No PHP runs here: they
+# are sent as HTML, and _redirects serves them for the folder addresses too.
+/
+  Content-Type: text/html
+/:folder/
+  Content-Type: text/html
+/*.php
+  Content-Type: text/html
+/*.xpi
+  Content-Type: application/x-xpinstall

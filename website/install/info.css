@@ -1,0 +1,17 @@
+
+html body {
+background:none;
+text-align: left;
+}
+	body {
+		margin: 0px;
+		padding: 0px;
+	}
+	
+	#pagearea{
+		display: none;
+	}
+
+	#googleads {
+margin: 0;
+	}
