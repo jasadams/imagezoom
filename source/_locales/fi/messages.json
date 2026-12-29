@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "versio"
+  },
+  "createdBy": {
+    "message": "tehnyt:"
+  },
+  "help": {
+    "message": "Ohjesivu"
+  },
+  "customZoomTitle": {
+    "message": "Mukautettu suurennus"
+  },
+  "customZoomPrompt": {
+    "message": "Syötä suurennuksen tekijä"
+  },
+  "customDimTitle": {
+    "message": "Mukautetut mittasuhteet"
+  },
+  "customDimWidth": {
+    "message": "Leveys:"
+  },
+  "customDimHeight": {
+    "message": "Korkeus:"
+  },
+  "customDimAspect": {
+    "message": "Säilytä kuvasuhde"
+  },
+  "optionsTitle": {
+    "message": ">> Asetukset"
+  },
+  "optZoomValue": {
+    "message": "Suurennuksen ja pienennyksen tekijä"
+  },
+  "optScrollValue": {
+    "message": "Vieritys muuttaa kokoa"
+  },
+  "optScrollMode": {
+    "message": "Vieritystapa"
+  },
+  "optScrollRelative": {
+    "message": "Suhteellinen"
+  },
+  "optScrollAbsolute": {
+    "message": "Absoluuttinen"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Yksilölliset suurennusvalinnat"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Valitse kohteet, joiden haluat näkyvän kuvan pikavalikossa"
+  },
+  "optContextMenu": {
+    "message": "Pikavalikon kohteet"
+  },
+  "optReverseScroll": {
+    "message": "Käänteinen vieritys"
+  },
+  "optAutoCenter": {
+    "message": "Keskitä kuva käytettäessä Sovita kuva -toimintoa"
+  },
+  "optTriggerBefore": {
+    "message": "Käytä toimintoja painamalla alas"
+  },
+  "optTriggerAfter": {
+    "message": "hiiren painike."
+  },
+  "optFitButton": {
+    "message": "Kuvan koon sovittamispainike"
+  },
+  "optResetButton": {
+    "message": "Kuvan koon palautuspainike"
+  },
+  "optDisabled": {
+    "message": "Poissa käytöstä"
+  },
+  "optLeft": {
+    "message": "Vasen"
+  },
+  "optMiddle": {
+    "message": "Keskimmäinen"
+  },
+  "optRight": {
+    "message": "Oikea"
+  },
+  "optUseMouse": {
+    "message": "Käytä hiiritoimintoja"
+  },
+  "optToggleFitReset": {
+    "message": "Vaihda kuvan sovituksen ja nollauksen välillä"
+  },
+  "menu_zoomImage": {
+    "message": "Suurenna kuvaa"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Suurenna"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Normaalikoko"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Pienennä"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Mukautettu koko"
+  },
+  "menu_customDim": {
+    "message": "Mukautetut mittasuhteet"
+  },
+  "menu_imageFit": {
+    "message": "Sovita kuva"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Kierrä kuvaa"
+  },
+  "menu_customRotation": {
+    "message": "Mukautettu kierto"
+  },
+  "menu_rotateRight": {
+    "message": "Kierrä oikealle"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Kierrä vasemmalle"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotateReset": {
+    "message": "Nollaa kuvan kierto"
+  },
+  "menu_rotateReset_key": {
+    "message": "N"
+  },
+  "description": {
+    "message": "Mahdollistaa sivuilla olevien kuvien suurentamisen"
+  },
+  "mouseError": {
+    "message": "Hiiripainike on jo olemassa\nValitse jokaiselle hiiritoiminnolle eri hiiripainike."
+  },
+  "statusWidth": {
+    "message": "Leveys"
+  },
+  "statusHeight": {
+    "message": "Korkeus"
+  },
+  "statusRotate": {
+    "message": "Kierrä kuvaa"
+  }
+}

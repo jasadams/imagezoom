@@ -1,0 +1,12 @@
+:root {
+  color-scheme: light dark;
+  font: 14px system-ui, sans-serif;
+}
+
+body {
+  margin: 16px;
+}
+
+[hidden] {
+  display: none !important;
+}

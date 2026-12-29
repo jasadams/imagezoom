@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "createdBy": {
+    "message": "Erstellt von"
+  },
+  "help": {
+    "message": "Hilfe (engl.)"
+  },
+  "customZoomTitle": {
+    "message": "Benutzerdefinierter Zoom"
+  },
+  "customZoomPrompt": {
+    "message": "Zoom-Faktor eingeben:"
+  },
+  "customDimTitle": {
+    "message": "Benutzerdefinierte Größe"
+  },
+  "customDimWidth": {
+    "message": "Breite:"
+  },
+  "customDimHeight": {
+    "message": "Höhe:"
+  },
+  "customDimAspect": {
+    "message": "Seitenverhältnis beibehalten"
+  },
+  "optionsTitle": {
+    "message": "Einstellungen"
+  },
+  "optZoomValue": {
+    "message": "Zoom-Faktor beim Vergrößern/Verkleinern:"
+  },
+  "optScrollValue": {
+    "message": "Zoom-Rate beim Scrollen des Mausrads:"
+  },
+  "optScrollMode": {
+    "message": "Scroll-Modus:"
+  },
+  "optScrollRelative": {
+    "message": "Relativ"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolut"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Zoom-Einstellungen für Einzelgrafiken"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Auswählen der Einträge, die im Grafik-Kontextmenü angezeigt werden sollen"
+  },
+  "optContextMenu": {
+    "message": "Kontextmenü"
+  },
+  "optReverseScroll": {
+    "message": "Scrollrichtung umkehren"
+  },
+  "optAutoCenter": {
+    "message": "Grafik beim Anpassen an die Fenstergröße automatisch zentrieren"
+  },
+  "optTriggerBefore": {
+    "message": "Aktivierung der Funktionen durch Halten folgender Maustaste:"
+  },
+  "optTriggerAfter": {
+    "message": ""
+  },
+  "optFitButton": {
+    "message": "Taste zur Anpassung an Fenstergröße:"
+  },
+  "optResetButton": {
+    "message": "Taste zum Zurücksetzen auf Originalgröße:"
+  },
+  "optDisabled": {
+    "message": "Deaktiviert"
+  },
+  "optLeft": {
+    "message": "Links"
+  },
+  "optMiddle": {
+    "message": "Mitte"
+  },
+  "optRight": {
+    "message": "Rechts"
+  },
+  "optUseMouse": {
+    "message": "Mausfunktionen verwenden"
+  },
+  "optToggleFitReset": {
+    "message": "Anpassung an Fenstergröße umschalten/zurücksetzen"
+  },
+  "menu_zoomImage": {
+    "message": "Grafik zoomen"
+  },
+  "menu_zoomImage_key": {
+    "message": "o"
+  },
+  "menu_zoomIn": {
+    "message": "+  Grafik vergrößern"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "<  Grafik zurücksetzen"
+  },
+  "menu_zoomReset_key": {
+    "message": "<"
+  },
+  "menu_zoomOut": {
+    "message": "-   Grafik verkleinern"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Benutzerdefinierter Zoom"
+  },
+  "menu_customDim": {
+    "message": "Benutzerdefinierte Maße"
+  },
+  "menu_imageFit": {
+    "message": "Grafik an Fenstergröße anpassen"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Grafik drehen"
+  },
+  "menu_customRotation": {
+    "message": "Benutzerdefinierte Drehung"
+  },
+  "menu_rotateRight": {
+    "message": "Nach Rechts drehen"
+  },
+  "menu_rotateRight_key": {
+    "message": "r"
+  },
+  "menu_rotateLeft": {
+    "message": "Nach Links drehen"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotateReset": {
+    "message": "Rotation zurücksetzen"
+  },
+  "menu_rotateReset_key": {
+    "message": "z"
+  },
+  "description": {
+    "message": "Fügt Zoom-Funktionen für Grafiken hinzu"
+  },
+  "mouseError": {
+    "message": "Maustasten wurden doppelt belegt.\nÜberprüfen Sie bitte, ob Sie jeder Maustaste\nnur eine Funktion zugeordnet haben."
+  },
+  "statusWidth": {
+    "message": "Breite"
+  },
+  "statusHeight": {
+    "message": "Höhe"
+  },
+  "statusRotate": {
+    "message": "Rotation"
+  }
+}

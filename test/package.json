@@ -1,0 +1,11 @@
+{
+  "name": "imagezoom-tests",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "../build.sh && node --test --test-concurrency=1"
+  },
+  "devDependencies": {
+    "selenium-webdriver": "^4.55.0"
+  }
+}

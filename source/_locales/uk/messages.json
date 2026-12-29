@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Версія"
+  },
+  "createdBy": {
+    "message": "Автор"
+  },
+  "help": {
+    "message": "Сторінка Довідки"
+  },
+  "customZoomTitle": {
+    "message": "Спеціальне збільшення"
+  },
+  "customZoomPrompt": {
+    "message": "Введіть Коефіцент збільшення"
+  },
+  "customDimTitle": {
+    "message": "Специальнай розмір"
+  },
+  "customDimWidth": {
+    "message": "Ширина:"
+  },
+  "customDimHeight": {
+    "message": "Висота:"
+  },
+  "customDimAspect": {
+    "message": "Зберегти відношення сторін"
+  },
+  "optionsTitle": {
+    "message": "Налаштування"
+  },
+  "optZoomValue": {
+    "message": "Коефіцєнт збільшення"
+  },
+  "optScrollValue": {
+    "message": "Збільшення на один оберт коліщатка"
+  },
+  "optScrollMode": {
+    "message": "Режим прокрутки"
+  },
+  "optScrollRelative": {
+    "message": "Відносний"
+  },
+  "optScrollAbsolute": {
+    "message": "Абсолютний"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Індивідуальні опції збільшення"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Виберіть елементи, які ви хочете побачити в контекстному меню"
+  },
+  "optContextMenu": {
+    "message": "Пункти контекстного меню"
+  },
+  "optReverseScroll": {
+    "message": "Реверс колеса миші"
+  },
+  "optAutoCenter": {
+    "message": "Автоцетрування зображення при Розтягуванні на весь екран"
+  },
+  "optTriggerBefore": {
+    "message": "Доступ до функцій, затримуючи"
+  },
+  "optTriggerAfter": {
+    "message": "кнопку миші."
+  },
+  "optFitButton": {
+    "message": "Кнопка розтягування На весь екран"
+  },
+  "optResetButton": {
+    "message": "Кнопка скидання"
+  },
+  "optDisabled": {
+    "message": "Відключено"
+  },
+  "optLeft": {
+    "message": "Ліва"
+  },
+  "optMiddle": {
+    "message": "Середня"
+  },
+  "optRight": {
+    "message": "Права"
+  },
+  "optUseMouse": {
+    "message": "Використання функцій миші"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "Змінити розмір"
+  },
+  "menu_zoomImage_key": {
+    "message": "з"
+  },
+  "menu_zoomIn": {
+    "message": "+ Збільшити"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Початковий розмір"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Зменшити"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Особлива зміна"
+  },
+  "menu_customDim": {
+    "message": "Особливі розміри"
+  },
+  "menu_imageFit": {
+    "message": "На весь екран"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Поворот зображення"
+  },
+  "menu_customRotation": {
+    "message": "Особливий поворот"
+  },
+  "menu_rotateRight": {
+    "message": "Повернути праворуч"
+  },
+  "menu_rotateRight_key": {
+    "message": "п"
+  },
+  "menu_rotateLeft": {
+    "message": "Повернути ліворуч"
+  },
+  "menu_rotateLeft_key": {
+    "message": "л"
+  },
+  "menu_rotateReset": {
+    "message": "Скинути обертання"
+  },
+  "menu_rotateReset_key": {
+    "message": "С"
+  },
+  "description": {
+    "message": "Додає фунцію зміни розміру зображень"
+  },
+  "mouseError": {
+    "message": "Двічі використовується одна і та ж кнопка миші\nБудь ласка, переконайтеся в правильності вибору."
+  },
+  "statusWidth": {
+    "message": "Ширина"
+  },
+  "statusHeight": {
+    "message": "Висота"
+  },
+  "statusRotate": {
+    "message": "Повернути"
+  }
+}

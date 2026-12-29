@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Zmadhues Fotosh"
+  },
+  "versionLabel": {
+    "message": "Versioni"
+  },
+  "createdBy": {
+    "message": "Programuar nga"
+  },
+  "help": {
+    "message": "Faqja Ndihmëse"
+  },
+  "customZoomTitle": {
+    "message": "Zmadhimi i Përzgjedhur"
+  },
+  "customZoomPrompt": {
+    "message": "Hyr tek Faktori i Zmadhimit"
+  },
+  "customDimTitle": {
+    "message": "Dimensionet e Parazgjedhura"
+  },
+  "customDimWidth": {
+    "message": "Gjerësia"
+  },
+  "customDimHeight": {
+    "message": "Lartësia"
+  },
+  "customDimAspect": {
+    "message": "Maintain Aspect Ratio"
+  },
+  "optionsTitle": {
+    "message": "Preferencat"
+  },
+  "optZoomValue": {
+    "message": "Zoom In/Out Factor"
+  },
+  "optScrollValue": {
+    "message": "Scroll Zoom Increments"
+  },
+  "optScrollMode": {
+    "message": "Scroll Mode"
+  },
+  "optScrollRelative": {
+    "message": "Relativ"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolut"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Mundësitë Individuale të Rritjes"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Check the items that you want to be displayed in the Image Context Menu"
+  },
+  "optContextMenu": {
+    "message": "Context Menu Items"
+  },
+  "optReverseScroll": {
+    "message": "Reverse Scroll"
+  },
+  "optAutoCenter": {
+    "message": "Auto Center Images when using Image Fit"
+  },
+  "optTriggerBefore": {
+    "message": "Access functions by holding down the"
+  },
+  "optTriggerAfter": {
+    "message": "pulla e miut."
+  },
+  "optFitButton": {
+    "message": "Image Fit Button"
+  },
+  "optResetButton": {
+    "message": "Pulla e Rikthimit të Fotos"
+  },
+  "optDisabled": {
+    "message": "Pamundëso"
+  },
+  "optLeft": {
+    "message": "Majtas"
+  },
+  "optMiddle": {
+    "message": "Në Mes"
+  },
+  "optRight": {
+    "message": "Djathtas"
+  },
+  "optUseMouse": {
+    "message": "Use Mouse Functions"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "Zmadho Foton"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Zmadho"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Ribëj Zmadhimin"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Zvoglo"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Zmadhim i Parazgjedhur"
+  },
+  "menu_customDim": {
+    "message": "Dimensionet e Parazgjedhura"
+  },
+  "menu_imageFit": {
+    "message": "Image Fit"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rrotullo Foton"
+  },
+  "menu_customRotation": {
+    "message": "Rrotullim i Personalizuar"
+  },
+  "menu_rotateRight": {
+    "message": "RRotullo Djathtas"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Rrotullo Majtas"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotateReset": {
+    "message": "Ribëj Rrotullimin"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Vendos funksionin e zmadhimit të fotove"
+  },
+  "mouseError": {
+    "message": "Duplicate Mouse Button Use\nPlease make sure you select a different mouse button for each mouse function."
+  },
+  "statusWidth": {
+    "message": "Gjerësia"
+  },
+  "statusHeight": {
+    "message": "Lartësia"
+  },
+  "statusRotate": {
+    "message": "Rrotullo"
+  }
+}

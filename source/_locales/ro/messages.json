@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Versiune"
+  },
+  "createdBy": {
+    "message": "Autor"
+  },
+  "help": {
+    "message": "Ghid"
+  },
+  "customZoomTitle": {
+    "message": "Scalare la alegere"
+  },
+  "customZoomPrompt": {
+    "message": "Alegeți factorul de scalare"
+  },
+  "customDimTitle": {
+    "message": "Dimensiuni la alegere"
+  },
+  "customDimWidth": {
+    "message": "Lățime:"
+  },
+  "customDimHeight": {
+    "message": "Înălțime:"
+  },
+  "customDimAspect": {
+    "message": "Menține raportul dimensiunilor"
+  },
+  "optionsTitle": {
+    "message": "Preferințe"
+  },
+  "optZoomValue": {
+    "message": "Factorul de scalare:"
+  },
+  "optScrollValue": {
+    "message": "Mărirea cu rotița:"
+  },
+  "optScrollMode": {
+    "message": "Modul de scalare:"
+  },
+  "optScrollRelative": {
+    "message": "Relativ"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolut"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Opțiuni pentru scalarea individuală"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Bifați elementele care să apară în meniul contextual al imaginii"
+  },
+  "optContextMenu": {
+    "message": "Elementele meniului contextual"
+  },
+  "optReverseScroll": {
+    "message": "Scalează invers"
+  },
+  "optAutoCenter": {
+    "message": "Centrează automat imaginile la potrivirea lor"
+  },
+  "optTriggerBefore": {
+    "message": "Accesați funcțiile ținând apăsat butonul"
+  },
+  "optTriggerAfter": {
+    "message": "al mausului."
+  },
+  "optFitButton": {
+    "message": "Butonul pt. potrivirea imaginii:"
+  },
+  "optResetButton": {
+    "message": "Butonul pt. refacerea imaginii:"
+  },
+  "optDisabled": {
+    "message": "Niciunul"
+  },
+  "optLeft": {
+    "message": "Stâng"
+  },
+  "optMiddle": {
+    "message": "Mijlociu"
+  },
+  "optRight": {
+    "message": "Drept"
+  },
+  "optUseMouse": {
+    "message": "Folosiți funcțiile mausului"
+  },
+  "optToggleFitReset": {
+    "message": "Comută între Potrivire/Refacere"
+  },
+  "menu_zoomImage": {
+    "message": "Scalează imaginea"
+  },
+  "menu_zoomImage_key": {
+    "message": "a"
+  },
+  "menu_zoomIn": {
+    "message": "+ Mărește"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Refă"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Micșorează"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Scalare la alegere"
+  },
+  "menu_customDim": {
+    "message": "Dimensiuni la alegere"
+  },
+  "menu_imageFit": {
+    "message": "Potrivește imaginea"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_customRotation": {
+    "message": "Rotire la alegere"
+  },
+  "menu_rotateRight": {
+    "message": "Rotate Right"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Rotate Left"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotateReset": {
+    "message": "Rotate Reset"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Face posibilă scalarea imaginilor"
+  },
+  "mouseError": {
+    "message": "Butoane folosite identic\nAveți grijă să alegeți butoane diferite ale mausului pentru fiecare funcție."
+  },
+  "statusWidth": {
+    "message": "Lățime"
+  },
+  "statusHeight": {
+    "message": "Înălțime"
+  },
+  "statusRotate": {
+    "message": "Rotate"
+  }
+}

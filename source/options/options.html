@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Image Zoom</title>
+  <link rel="icon" href="../icons/imagezoom.png">
+  <link rel="stylesheet" href="../page.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/imagezoom.png" alt="" width="32" height="32">
+    <h1><span data-i18n="name"></span> <span data-i18n="optionsTitle"></span></h1>
+    <a href="https://imagezoom.yellowgorilla.net/help/" target="_blank" rel="noreferrer" data-i18n="help"></a>
+  </header>
+  <p id="error" role="alert" data-i18n="mouseError" hidden></p>
+  <form>
+    <fieldset>
+      <legend><label><input id="usescroll" type="checkbox"> <span data-i18n="optUseMouse"></span></label></legend>
+      <fieldset id="mouse" class="plain">
+        <div class="row"><label for="triggerbutton" data-i18n="optTriggerBefore"></label> <span><select id="triggerbutton"><option value="1" data-i18n="optLeft"></option><option value="2" data-i18n="optMiddle"></option><option value="3" data-i18n="optRight"></option></select> <span data-i18n="optTriggerAfter"></span></span></div>
+        <div class="row"><label for="imagefitbutton" data-i18n="optFitButton"></label> <span><select id="imagefitbutton"><option value="0" data-i18n="optDisabled"></option><option value="1" data-i18n="optLeft"></option><option value="2" data-i18n="optMiddle"></option><option value="3" data-i18n="optRight"></option></select></span></div>
+        <label class="check"><input id="toggleFitReset" type="checkbox"> <span data-i18n="optToggleFitReset"></span></label>
+        <div class="row"><label for="imageresetbutton" data-i18n="optResetButton"></label> <span><select id="imageresetbutton"><option value="0" data-i18n="optDisabled"></option><option value="1" data-i18n="optLeft"></option><option value="2" data-i18n="optMiddle"></option><option value="3" data-i18n="optRight"></option></select></span></div>
+        <div class="row"><label for="scrollvalue" data-i18n="optScrollValue"></label> <span><select id="scrollvalue"><option value="100">100</option><option value="75">75</option><option value="50">50</option><option value="25">25</option><option value="10">10</option><option value="7">7</option><option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option></select> %</span></div>
+        <label class="check"><input id="reversescrollzoom" type="checkbox"> <span data-i18n="optReverseScroll"></span></label>
+        <div class="row"><label for="scrollmode" data-i18n="optScrollMode"></label> <span><select id="scrollmode"><option value="0" data-i18n="optScrollRelative"></option><option value="1" data-i18n="optScrollAbsolute"></option></select></span></div>
+        <div class="row"><label for="rotateKeys" data-i18n="optRotateKeys"></label> <span><select id="rotateKeys"><option value="0" data-i18n="optDisabled"></option><option value="1">Ctrl</option><option value="2">Alt</option><option value="4">Shift</option><option value="3">Ctrl+Alt</option><option value="5">Ctrl+Shift</option><option value="6">Alt+Shift</option><option value="7">Ctrl+Alt+Shift</option></select></span></div>
+        <div class="row"><label for="rotateValue" data-i18n="optRotateValue"></label> <span><select id="rotateValue"><option value="90">90</option><option value="45">45</option><option value="30">30</option><option value="15">15</option><option value="10">10</option></select> °</span></div>
+      </fieldset>
+    </fieldset>
+    <fieldset>
+      <legend data-i18n="optSingleZoom"></legend>
+        <div class="row"><label for="zoomvalue" data-i18n="optZoomValue"></label> <span><select id="zoomvalue"><option value="400">400</option><option value="300">300</option><option value="200">200</option><option value="175">175</option><option value="150">150</option><option value="125">125</option><option value="110">110</option></select> %</span></div>
+        <label class="check"><input id="autocenter" type="checkbox"> <span data-i18n="optAutoCenter"></span></label>
+    </fieldset>
+    <fieldset>
+      <legend data-i18n="optMisc"></legend>
+        <label class="check"><input id="showStatus" type="checkbox"> <span data-i18n="optShowStatus"></span></label>
+    </fieldset>
+    <fieldset>
+      <legend data-i18n="optContextMenu"></legend>
+      <p data-i18n="optContextDescription"></p>
+      <div class="menu-items">
+        <label class="check"><input id="menuZoomPcts" type="checkbox"> <span><span data-i18n="menu_zoomImage"></span> (10% – 400%)</span></label>
+        <label class="check"><input id="menuCustomZoom" type="checkbox"> <span data-i18n="menu_customZoom"></span></label>
+        <label class="check"><input id="menuZoomIO" type="checkbox"> <span><span data-i18n="menu_zoomIn"></span> / <span data-i18n="menu_zoomOut"></span></span></label>
+        <label class="check"><input id="menuReset" type="checkbox"> <span data-i18n="menu_zoomReset"></span></label>
+        <label class="check"><input id="menuFitWindow" type="checkbox"> <span data-i18n="menu_imageFit"></span></label>
+        <label class="check"><input id="menuFitWidth" type="checkbox"> <span data-i18n="menu_fitWidth"></span></label>
+        <label class="check"><input id="menuCustomDim" type="checkbox"> <span data-i18n="menu_customDim"></span></label>
+        <label class="check"><input id="menuRotateAngles" type="checkbox"> <span><span data-i18n="menu_rotateImage"></span> (45° – 315°)</span></label>
+        <label class="check"><input id="menuCustomRotation" type="checkbox"> <span data-i18n="menu_customRotation"></span></label>
+        <label class="check"><input id="menuRotateRight" type="checkbox"> <span data-i18n="menu_rotateRight"></span></label>
+        <label class="check"><input id="menuRotateLeft" type="checkbox"> <span data-i18n="menu_rotateLeft"></span></label>
+        <label class="check"><input id="menuRotateReset" type="checkbox"> <span data-i18n="menu_rotateReset"></span></label>
+      </div>
+    </fieldset>
+  </form>
+  <footer>
+    <span data-i18n="name"></span> <span data-i18n="versionLabel"></span> <span id="version"></span> –
+    <span data-i18n="createdBy"></span> Jason Adams
+  </footer>
+  <script src="../settings.js"></script>
+  <script src="../translate.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

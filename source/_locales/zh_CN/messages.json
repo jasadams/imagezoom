@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "版本"
+  },
+  "createdBy": {
+    "message": "创建者"
+  },
+  "help": {
+    "message": "帮助页面"
+  },
+  "customZoomTitle": {
+    "message": "自定义缩放"
+  },
+  "customZoomPrompt": {
+    "message": "输入缩放系数"
+  },
+  "customDimTitle": {
+    "message": "自定义尺寸"
+  },
+  "customDimWidth": {
+    "message": "宽度："
+  },
+  "customDimHeight": {
+    "message": "高度："
+  },
+  "customDimAspect": {
+    "message": "保持外观比例"
+  },
+  "optionsTitle": {
+    "message": "属性"
+  },
+  "optZoomValue": {
+    "message": "缩放系数"
+  },
+  "optScrollValue": {
+    "message": "滚轮缩放增量"
+  },
+  "optScrollMode": {
+    "message": "滚轮模式"
+  },
+  "optScrollRelative": {
+    "message": "相对滚动"
+  },
+  "optScrollAbsolute": {
+    "message": "绝对滚动"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "单一缩放选项"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "选择您想显示在图片右健菜单上的项目"
+  },
+  "optContextMenu": {
+    "message": "右健菜单项"
+  },
+  "optReverseScroll": {
+    "message": "反转滚动方向"
+  },
+  "optAutoCenter": {
+    "message": "使用适度缩放功能时居中图片"
+  },
+  "optTriggerBefore": {
+    "message": "完成以下相应功能，请在按住鼠标"
+  },
+  "optTriggerAfter": {
+    "message": "不放的情况下再按下"
+  },
+  "optFitButton": {
+    "message": "适度缩放按键"
+  },
+  "optResetButton": {
+    "message": "重置图片按键"
+  },
+  "optDisabled": {
+    "message": "禁用"
+  },
+  "optLeft": {
+    "message": "左键"
+  },
+  "optMiddle": {
+    "message": "中键"
+  },
+  "optRight": {
+    "message": "右键"
+  },
+  "optUseMouse": {
+    "message": "启用鼠标功能"
+  },
+  "optToggleFitReset": {
+    "message": "在适合/重置之间切换图片"
+  },
+  "menu_zoomImage": {
+    "message": "缩放图片 (Z)"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "放大 (+)"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "重置 (=)"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "缩小 (-)"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "自定义缩放"
+  },
+  "menu_customDim": {
+    "message": "自定义尺寸"
+  },
+  "menu_imageFit": {
+    "message": "适度缩放"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_customRotation": {
+    "message": "自定义旋转"
+  },
+  "menu_rotateRight": {
+    "message": "Rotate Right"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Rotate Left"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotateReset": {
+    "message": "Rotate Reset"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "为页面中的图片添加缩放功能"
+  },
+  "mouseError": {
+    "message": "鼠标按键用途重叠。\n请为不同的鼠标功能选择不同的鼠标按键。"
+  },
+  "statusWidth": {
+    "message": "宽度"
+  },
+  "statusHeight": {
+    "message": "高度"
+  },
+  "statusRotate": {
+    "message": "Rotate"
+  }
+}

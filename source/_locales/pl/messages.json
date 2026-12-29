@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Wersja"
+  },
+  "createdBy": {
+    "message": "Autor"
+  },
+  "help": {
+    "message": "Strona pomocy"
+  },
+  "customZoomTitle": {
+    "message": "Własne powiększenie"
+  },
+  "customZoomPrompt": {
+    "message": "Wpisz wartość powiększenia"
+  },
+  "customDimTitle": {
+    "message": "Własne rozmiary"
+  },
+  "customDimWidth": {
+    "message": "Wysokość:"
+  },
+  "customDimHeight": {
+    "message": "Szerokość:"
+  },
+  "customDimAspect": {
+    "message": "Zachowaj proporcje"
+  },
+  "optionsTitle": {
+    "message": "Ustawienia"
+  },
+  "optZoomValue": {
+    "message": "Powiększ/pomniejsz"
+  },
+  "optScrollValue": {
+    "message": "Powiększaj przewijając o"
+  },
+  "optScrollMode": {
+    "message": "Tryb przewijania"
+  },
+  "optScrollRelative": {
+    "message": "Względne"
+  },
+  "optScrollAbsolute": {
+    "message": "Bezwzględne"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Osobiste opcje powiększania"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Konfiguracja menu kontekstowego"
+  },
+  "optContextMenu": {
+    "message": "Elementy menu kontekstowego"
+  },
+  "optReverseScroll": {
+    "message": "Przewijaj odwrotnie"
+  },
+  "optAutoCenter": {
+    "message": "Wyśrodkuj obrazy używając funkcji dopasowania wielkości"
+  },
+  "optTriggerBefore": {
+    "message": "Dostęp do funkcji przez przytrzymanie"
+  },
+  "optTriggerAfter": {
+    "message": "przycisku myszki"
+  },
+  "optFitButton": {
+    "message": "Przycisk dopasowania wielkości"
+  },
+  "optResetButton": {
+    "message": "Przycisk przywrócenia oryginalnej wielkości"
+  },
+  "optDisabled": {
+    "message": "Wyłączone"
+  },
+  "optLeft": {
+    "message": "Lewo"
+  },
+  "optMiddle": {
+    "message": "Środek"
+  },
+  "optRight": {
+    "message": "Prawo"
+  },
+  "optUseMouse": {
+    "message": "Użyj funkcji myszki"
+  },
+  "optToggleFitReset": {
+    "message": "Dopasowany/standardowy rozmiar obrazka"
+  },
+  "menu_zoomImage": {
+    "message": "Powiększanie obrazka"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Powiększ"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Przywróć rozmiar"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Pomniejsz"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Własne powiększenie"
+  },
+  "menu_customDim": {
+    "message": "Własne rozmiary"
+  },
+  "menu_imageFit": {
+    "message": "Dopasuj obrazek"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Obróć obrazek"
+  },
+  "menu_customRotation": {
+    "message": "Własny obrót"
+  },
+  "menu_rotateRight": {
+    "message": "Obróć w prawo"
+  },
+  "menu_rotateRight_key": {
+    "message": "p"
+  },
+  "menu_rotateLeft": {
+    "message": "Obróć w lewo"
+  },
+  "menu_rotateLeft_key": {
+    "message": "l"
+  },
+  "menu_rotateReset": {
+    "message": "Cofnij zmiany"
+  },
+  "menu_rotateReset_key": {
+    "message": "C"
+  },
+  "description": {
+    "message": "Dodaje funkcje powiększania/pomniejszania obrazków"
+  },
+  "mouseError": {
+    "message": "Powielone przypisanie klawiszy myszki\nUpewnij się, że klawisze myszki mają przypisane różne funkcje."
+  },
+  "statusWidth": {
+    "message": "Szerokość"
+  },
+  "statusHeight": {
+    "message": "Wysokość"
+  },
+  "statusRotate": {
+    "message": "Obrót"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Версия"
+  },
+  "createdBy": {
+    "message": "Автор"
+  },
+  "help": {
+    "message": "Справка"
+  },
+  "customZoomTitle": {
+    "message": "Настроить увеличение"
+  },
+  "customZoomPrompt": {
+    "message": "Введите коэффициент увеличения"
+  },
+  "customDimTitle": {
+    "message": "Настроить размер"
+  },
+  "customDimWidth": {
+    "message": "Ширина:"
+  },
+  "customDimHeight": {
+    "message": "Высота:"
+  },
+  "customDimAspect": {
+    "message": "Сохранить отношение размеров"
+  },
+  "optionsTitle": {
+    "message": "Настройки"
+  },
+  "optZoomValue": {
+    "message": "Коэффициент увеличения"
+  },
+  "optScrollValue": {
+    "message": "Увеличение на один поворот колеса"
+  },
+  "optScrollMode": {
+    "message": "Режим скроллинга"
+  },
+  "optScrollRelative": {
+    "message": "Относительный"
+  },
+  "optScrollAbsolute": {
+    "message": "Абсолютный"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Индивидуальные параметры увеличения"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Выберите элементы, которые вы хотите увидеть в контекстном меню"
+  },
+  "optContextMenu": {
+    "message": "Пункты контекстного меню"
+  },
+  "optReverseScroll": {
+    "message": "Реверс колеса мыши"
+  },
+  "optAutoCenter": {
+    "message": "Автоцентрирование изображения при растяжении во весь экран"
+  },
+  "optTriggerBefore": {
+    "message": "Доступ к функциям, задерживая эту кнопку мыши:"
+  },
+  "optTriggerAfter": {
+    "message": "кнопка мыши."
+  },
+  "optFitButton": {
+    "message": "Кнопка растяжения Во весь экран"
+  },
+  "optResetButton": {
+    "message": "Кнопка сброса"
+  },
+  "optDisabled": {
+    "message": "Отключено"
+  },
+  "optLeft": {
+    "message": "Левая"
+  },
+  "optMiddle": {
+    "message": "Средняя"
+  },
+  "optRight": {
+    "message": "Правая"
+  },
+  "optUseMouse": {
+    "message": "Использование функций мыши"
+  },
+  "optToggleFitReset": {
+    "message": "Переключить Изменение размера изображений/Сброс"
+  },
+  "menu_zoomImage": {
+    "message": "Изменить размер"
+  },
+  "menu_zoomImage_key": {
+    "message": "м"
+  },
+  "menu_zoomIn": {
+    "message": "+ Увеличить"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Исходный размер"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Уменьшить"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Особое изменение"
+  },
+  "menu_customDim": {
+    "message": "Особые размеры"
+  },
+  "menu_imageFit": {
+    "message": "Во весь экран"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Повернуть изображение"
+  },
+  "menu_customRotation": {
+    "message": "Особый поворот"
+  },
+  "menu_rotateRight": {
+    "message": "Повернуть вправо"
+  },
+  "menu_rotateRight_key": {
+    "message": "п"
+  },
+  "menu_rotateLeft": {
+    "message": "Повернуть влево"
+  },
+  "menu_rotateLeft_key": {
+    "message": "л"
+  },
+  "menu_rotateReset": {
+    "message": "Отменить поворот"
+  },
+  "menu_rotateReset_key": {
+    "message": "О"
+  },
+  "description": {
+    "message": "Добавляет функцию изменения размера изображений"
+  },
+  "mouseError": {
+    "message": "Дважды используется одна и та же кнопка мыши.\n\nПожалуйста, проверьте ваши настройки."
+  },
+  "statusWidth": {
+    "message": "Ширина"
+  },
+  "statusHeight": {
+    "message": "Высота"
+  },
+  "statusRotate": {
+    "message": "Повернуть"
+  }
+}

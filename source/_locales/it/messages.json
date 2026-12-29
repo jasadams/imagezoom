@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Versione"
+  },
+  "createdBy": {
+    "message": "Creata da"
+  },
+  "help": {
+    "message": "Aiuto"
+  },
+  "customZoomTitle": {
+    "message": "Personalizza zoom"
+  },
+  "customZoomPrompt": {
+    "message": "Inserire il fattore di zoom"
+  },
+  "customDimTitle": {
+    "message": "Personalizza le dimensioni"
+  },
+  "customDimWidth": {
+    "message": "Larghezza:"
+  },
+  "customDimHeight": {
+    "message": "Altezza:"
+  },
+  "customDimAspect": {
+    "message": "Mantieni le proporzioni"
+  },
+  "optionsTitle": {
+    "message": "Impostazioni"
+  },
+  "optZoomValue": {
+    "message": "Fattore di ingrandimento o riduzione"
+  },
+  "optScrollValue": {
+    "message": "Incremento rotellina del mouse"
+  },
+  "optScrollMode": {
+    "message": "Modalità di scorrimento"
+  },
+  "optScrollRelative": {
+    "message": "Relativa"
+  },
+  "optScrollAbsolute": {
+    "message": "Assoluta"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Opzione zoom singola immagine"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Selezionare le voci da inserire nel menu contestuale"
+  },
+  "optContextMenu": {
+    "message": "Oggetti del menu contestuale"
+  },
+  "optReverseScroll": {
+    "message": "Inverti scorrimento"
+  },
+  "optAutoCenter": {
+    "message": "Centra automaticamente l'immagine quando si adattano le dimensioni"
+  },
+  "optTriggerBefore": {
+    "message": "Accedi alle funzioni tenendo premuto il pulsante"
+  },
+  "optTriggerAfter": {
+    "message": "del mouse."
+  },
+  "optFitButton": {
+    "message": "Per adattare le dimensioni dell'immagine utilizza il pulsante"
+  },
+  "optResetButton": {
+    "message": "Per ripristinare le dimensioni dell'immagine utilizza il pulsante"
+  },
+  "optDisabled": {
+    "message": "Disattiva"
+  },
+  "optLeft": {
+    "message": "Sinistro"
+  },
+  "optMiddle": {
+    "message": "Centrale"
+  },
+  "optRight": {
+    "message": "Destro"
+  },
+  "optUseMouse": {
+    "message": "Utilizza le funzioni del mouse"
+  },
+  "optToggleFitReset": {
+    "message": "Attiva/disattiva la funzione di ridimensionamento/ripristino dell'immagine"
+  },
+  "menu_zoomImage": {
+    "message": "Zoom immagine"
+  },
+  "menu_zoomImage_key": {
+    "message": "i"
+  },
+  "menu_zoomIn": {
+    "message": "+ Aumenta zoom"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Ripristina zoom"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Diminuisci zoom"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Personalizza zoom"
+  },
+  "menu_customDim": {
+    "message": "Dimensioni personalizzate"
+  },
+  "menu_imageFit": {
+    "message": "Adatta immagine"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Ruota immagine"
+  },
+  "menu_customRotation": {
+    "message": "Personalizza rotazione"
+  },
+  "menu_rotateRight": {
+    "message": "Ruota a destra"
+  },
+  "menu_rotateRight_key": {
+    "message": "D"
+  },
+  "menu_rotateLeft": {
+    "message": "Ruota a sinistra"
+  },
+  "menu_rotateLeft_key": {
+    "message": "S"
+  },
+  "menu_rotateReset": {
+    "message": "Reimposta rotazione"
+  },
+  "menu_rotateReset_key": {
+    "message": "p"
+  },
+  "description": {
+    "message": "Aggiunge la funzione di zoom per la visualizzazione delle immagini."
+  },
+  "mouseError": {
+    "message": "Pulsante già  assegnato.\nAssicurarsi di aver selezionato un pulsante del mouse diverso per ogni funzione."
+  },
+  "statusWidth": {
+    "message": "Larghezza"
+  },
+  "statusHeight": {
+    "message": "Altezza"
+  },
+  "statusRotate": {
+    "message": "Ruota"
+  }
+}

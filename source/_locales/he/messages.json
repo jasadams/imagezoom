@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "גירסא"
+  },
+  "createdBy": {
+    "message": "נוצר על ידי"
+  },
+  "help": {
+    "message": "עמוד העזרה"
+  },
+  "customZoomTitle": {
+    "message": "התאמת אחוזי הזום"
+  },
+  "customZoomPrompt": {
+    "message": "הכנס אחוזי התמונה הרצויה"
+  },
+  "customDimTitle": {
+    "message": "התאמת מימדי התמונה"
+  },
+  "customDimWidth": {
+    "message": "רוחב:"
+  },
+  "customDimHeight": {
+    "message": "גובה:"
+  },
+  "customDimAspect": {
+    "message": "שמור על הפרופורציה"
+  },
+  "optionsTitle": {
+    "message": "אפשרויות"
+  },
+  "optZoomValue": {
+    "message": "זום פנימה/החוצה"
+  },
+  "optScrollValue": {
+    "message": "גלול בתוספת הזום"
+  },
+  "optScrollMode": {
+    "message": "מצב גלילה"
+  },
+  "optScrollRelative": {
+    "message": "קשור"
+  },
+  "optScrollAbsolute": {
+    "message": "קבוע"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "אפשרויות זום בלעדיות"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "סמן את הפריטים שאתה רוצה שיהיו מוצגות בתפריט העכבר לתמונות"
+  },
+  "optContextMenu": {
+    "message": "פריטי תפריט העכבר"
+  },
+  "optReverseScroll": {
+    "message": "גלילה הפוכה"
+  },
+  "optAutoCenter": {
+    "message": "מקם תמונות במרכז אוטומטית כאשר משתמשים בהתאמת תמונה למסך"
+  },
+  "optTriggerBefore": {
+    "message": "כנס לאפשרויות בלחיצת"
+  },
+  "optTriggerAfter": {
+    "message": "כפתור העכבר."
+  },
+  "optFitButton": {
+    "message": "כפתור התאמת התמונה למסך"
+  },
+  "optResetButton": {
+    "message": "כפתור החזרת התמונה למצב המקורי"
+  },
+  "optDisabled": {
+    "message": "מבוטל"
+  },
+  "optLeft": {
+    "message": "שמאל"
+  },
+  "optMiddle": {
+    "message": "אמצע"
+  },
+  "optRight": {
+    "message": "ימין"
+  },
+  "optUseMouse": {
+    "message": "השתמש באפשרויות העכבר"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "הגדל/הקטן תמונה"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ זום פנימה"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= החזרת זום למצב המקורי"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- זום החוצה"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "זום מותאם"
+  },
+  "menu_customDim": {
+    "message": "מימדים מותאמים"
+  },
+  "menu_imageFit": {
+    "message": "התאמת התמונה למסך"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_customRotation": {
+    "message": "סיבוב מותאם"
+  },
+  "menu_rotateRight": {
+    "message": "Rotate Right"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Rotate Left"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotateReset": {
+    "message": "Rotate Reset"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "מוסיף פונקציית הזום לתמונות"
+  },
+  "mouseError": {
+    "message": "שימוש משוכפל לכפתור העכבר\nבבקשה תוודא שאתה בוחר כפתור עכבר שונה לכל פעולת עכבר שונה."
+  },
+  "statusWidth": {
+    "message": "רוחב"
+  },
+  "statusHeight": {
+    "message": "גובה"
+  },
+  "statusRotate": {
+    "message": "Rotate"
+  }
+}

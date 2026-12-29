@@ -1,0 +1,182 @@
+{
+  "name": {
+    "message": "ImageZoom"
+  },
+  "versionLabel": {
+    "message": "Versie"
+  },
+  "createdBy": {
+    "message": "Gemaakt door"
+  },
+  "help": {
+    "message": "Help pagina"
+  },
+  "customZoomTitle": {
+    "message": "Aangepaste zoom"
+  },
+  "customZoomPrompt": {
+    "message": "Voer zoomfactor in"
+  },
+  "customDimTitle": {
+    "message": "Aangepaste afmeting"
+  },
+  "customDimWidth": {
+    "message": "Breedte:"
+  },
+  "customDimHeight": {
+    "message": "Hoogte:"
+  },
+  "customDimAspect": {
+    "message": "Aspect-verhouding behouden"
+  },
+  "optionsTitle": {
+    "message": "Voorkeuren"
+  },
+  "optZoomValue": {
+    "message": "Zoom in/uit factor"
+  },
+  "optScrollValue": {
+    "message": "Scroll zoom toename"
+  },
+  "optScrollMode": {
+    "message": "Scroll mode"
+  },
+  "optScrollRelative": {
+    "message": "relatief"
+  },
+  "optScrollAbsolute": {
+    "message": "absoluut"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Individuele zoom opties"
+  },
+  "optMisc": {
+    "message": "Diverse opties"
+  },
+  "optShowStatus": {
+    "message": "Afbeeldingszoomstatus op de pagina weergeven"
+  },
+  "optContextDescription": {
+    "message": "Geef de onderdelen aan die weergegeven moeten worden in het Afbeeldingen context-menu"
+  },
+  "optContextMenu": {
+    "message": "Contextmenu onderdelen"
+  },
+  "optReverseScroll": {
+    "message": "Scroll-richting omkeren"
+  },
+  "optAutoCenter": {
+    "message": "Afbeeldingen automatisch centreren bij gebruik van ImageFit"
+  },
+  "optTriggerBefore": {
+    "message": "Toegang tot de functies door het vasthouden van de"
+  },
+  "optTriggerAfter": {
+    "message": "muisknop."
+  },
+  "optFitButton": {
+    "message": "ImageFit-knop:"
+  },
+  "optResetButton": {
+    "message": "Afbeelding resetknop:"
+  },
+  "optDisabled": {
+    "message": "Uitgeschakeld"
+  },
+  "optLeft": {
+    "message": "linker"
+  },
+  "optMiddle": {
+    "message": "middelste"
+  },
+  "optRight": {
+    "message": "rechter"
+  },
+  "optUseMouse": {
+    "message": "Muisfuncties gebruiken"
+  },
+  "optToggleFitReset": {
+    "message": "ImageFit in-/uitschakelen / Herstellen"
+  },
+  "menu_zoomImage": {
+    "message": "Afbeelding zoomen"
+  },
+  "menu_zoomImage_key": {
+    "message": "A"
+  },
+  "menu_zoomIn": {
+    "message": "+ Inzoomen"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Zoom herstellen"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Uitzoomen"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Aangepaste zoom"
+  },
+  "menu_customDim": {
+    "message": "Aangepaste afmetingen"
+  },
+  "menu_imageFit": {
+    "message": "ImageFit"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Afbeelding draaien"
+  },
+  "menu_customRotation": {
+    "message": "Aangepaste rotatie"
+  },
+  "menu_rotateRight": {
+    "message": "Rechtsom roteren"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Linksom roteren"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotateReset": {
+    "message": "Roteren herstellen"
+  },
+  "menu_rotateReset_key": {
+    "message": "h"
+  },
+  "description": {
+    "message": "Voegt zoom functionaliteit voor afbeeldingen toe"
+  },
+  "mouseError": {
+    "message": "Muisknop functie dubbel gebruikt\nSelecteer a.u.b. een verschillende muisknop voor elke muisfunctie."
+  },
+  "statusWidth": {
+    "message": "Breedte"
+  },
+  "statusHeight": {
+    "message": "Hoogte"
+  },
+  "statusRotate": {
+    "message": "Roteren"
+  }
+}
