@@ -78,7 +78,7 @@ async function openMenu(element) {
     const read = (item) => item.localName === 'menuseparator' ? '-'
       : item.localName === 'menu' ? [item.label, [...item.menupopup.children].filter((child) => !child.hidden).map(read)]
       : item.label;
-    return [...document.querySelectorAll('#contentAreaContextMenu > [id*="1a2d0ec4" i]')]
+    return [...document.querySelectorAll('#contentAreaContextMenu > [id*="imagezoom" i]')]
       .filter((item) => !item.hidden && item.localName !== 'menuseparator').map(read);`);
 }
 

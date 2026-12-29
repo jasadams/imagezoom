@@ -9,7 +9,7 @@
   "icons": { "32": "icons/imagezoom.png" },
   "browser_specific_settings": {
     "gecko": {
-      "id": "{1A2D0EC4-75F5-4c91-89C4-3656F6E44B68}",
+      "id": "imagezoom@yellowgorilla.net",
       "strict_min_version": "140.0",
       "data_collection_permissions": { "required": ["none"] }
     }
