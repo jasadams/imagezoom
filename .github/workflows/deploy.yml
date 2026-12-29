@@ -1,0 +1,43 @@
+name: Deploy Website
+
+on:
+  push:
+    branches: [master]
+    paths: ['website/**', 'cloudflare.config.ts', 'package*.json', '.github/workflows/deploy.yml']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check the deployment
+        run: npx cf deploy ./website --dry-run
+        env:
+          CF_SEND_TELEMETRY: 'false'
+
+      # The key can only publish Workers. Pull requests stop at the check above.
+      - name: Deploy to Cloudflare
+        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+        run: npx cf deploy ./website
+        env:
+          CF_SEND_TELEMETRY: 'false'
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

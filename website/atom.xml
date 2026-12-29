@@ -1,0 +1,3220 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>Image Zoom</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/" />
+    <link rel="self" type="application/atom+xml" href="http://imagezoom.yellowgorilla.net/atom.xml" />
+   <id>tag:imagezoom.yellowgorilla.net,2017://6</id>
+    <link rel="service.post" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6" title="Image Zoom" />
+    <updated>2013-05-27T14:39:03Z</updated>
+    <subtitle>Image Zooming extension for Firefox and Thunderbird</subtitle>
+    <generator uri="http://www.sixapart.com/movabletype/">Movable Type 3.2</generator>
+ 
+<entry>
+    <title>Version 0.6.3</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_062.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=798" title="Version 0.6.3" />
+    <id>tag:imagezoom.yellowgorilla.net,2013://6.798</id>
+    
+    <published>2013-05-27T13:35:24Z</published>
+    <updated>2013-05-27T14:39:03Z</updated>
+    
+    <summary><![CDATA[Added since 0.6 Fixed defect with german language implementation Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) Reset Image Size Custom Zoom Custom Dimensions...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.6</h4>
+<ul>
+<li>Fixed defect with german language implementation</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.6.3.xpi" onclick="return install(event,'Image Zoom 0.6.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.5.4</h5>
+<ul>
+<li>Added fit to width functionality</li>
+<li>Added imaged rotation using mouse gestures (thanks ameboide)</li>
+<li>reset button toggles between original and natural size
+scroll with modifier key (alt by default) to rotate image (thanks ameboide)</li>
+<li>Status bar messages are turned off by default with option to enable</li>
+<li>Fixed mouse zooming bug with 64bit builds of windows</li>
+</ul>
+<h5>Added since 0.5.3</h5>
+<ul>
+<li>Added back absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.5.2</h5>
+<ul>
+<li>Fixed horizontal scrolling bug</li>
+<li>Added hidden option to disable image zoom status being reported to the statusbar</li>
+</ul>
+<h5>Added since 0.4.6</h5>
+<ul>
+<li>Compatibility Updates for recent Mozilla Products</li>
+</ul>
+<h5>Added since 0.4.5</h5>
+<ul>
+<li>Remove addon bar text for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.4</h5>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.3</h5>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.6</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_06.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=797" title="Version 0.6" />
+    <id>tag:imagezoom.yellowgorilla.net,2013://6.797</id>
+    
+    <published>2013-05-25T19:47:42Z</published>
+    <updated>2013-05-25T19:50:06Z</updated>
+    
+    <summary>Added since 0.5.4 Added fit to width functionality Added imaged rotation using mouse gestures (thanks ameboide) reset button toggles between original and natural size scroll with modifier key (alt by default) to rotate image (thanks ameboide) Status bar messages are...</summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.5.4</h4>
+<ul>
+<li>Added fit to width functionality</li>
+<li>Added imaged rotation using mouse gestures (thanks ameboide)</li>
+<li>reset button toggles between original and natural size
+scroll with modifier key (alt by default) to rotate image (thanks ameboide)</li>
+<li>Status bar messages are turned off by default with option to enable</li>
+<li>Fixed mouse zooming bug with 64bit builds of windows</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.6.0.xpi" onclick="return install(event,'Image Zoom 0.6.0','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.5.3</h5>
+<ul>
+<li>Added back absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.5.2</h5>
+<ul>
+<li>Fixed horizontal scrolling bug</li>
+<li>Added hidden option to disable image zoom status being reported to the statusbar</li>
+</ul>
+<h5>Added since 0.4.6</h5>
+<ul>
+<li>Compatibility Updates for recent Mozilla Products</li>
+</ul>
+<h5>Added since 0.4.5</h5>
+<ul>
+<li>Remove addon bar text for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.4</h5>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.3</h5>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.5.4</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_054.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=796" title="Version 0.5.4" />
+    <id>tag:imagezoom.yellowgorilla.net,2013://6.796</id>
+    
+    <published>2013-04-20T15:43:46Z</published>
+    <updated>2013-04-20T15:45:33Z</updated>
+    
+    <summary><![CDATA[Added since 0.5.3 Added back absolute scroll zooming Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) Reset Image Size Custom Zoom Custom Dimensions Fit...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.5.3</h4>
+<ul>
+<li>Added back absolute scroll zooming</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.5.4.xpi" onclick="return install(event,'Image Zoom 0.5.4','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.5.2</h5>
+<ul>
+<li>Fixed horizontal scrolling bug</li>
+<li>Added hidden option to disable image zoom status being reported to the statusbar</li>
+</ul>
+<h5>Added since 0.4.6</h5>
+<ul>
+<li>Compatibility Updates for recent Mozilla Products</li>
+</ul>
+<h5>Added since 0.4.5</h5>
+<ul>
+<li>Remove addon bar text for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.4</h5>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.3</h5>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.5.3</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_053.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=795" title="Version 0.5.3" />
+    <id>tag:imagezoom.yellowgorilla.net,2013://6.795</id>
+    
+    <published>2013-04-18T02:52:50Z</published>
+    <updated>2013-04-18T02:57:00Z</updated>
+    
+    <summary>Added since 0.5.2 Fixed horizontal scrolling bug Added hidden option to disable image zoom status being reported to the statusbar Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation...</summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.5.2</h4>
+<ul>
+<li>Fixed horizontal scrolling bug</li>
+<li>Added hidden option to disable image zoom status being reported to the statusbar</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.5.3.xpi" onclick="return install(event,'Image Zoom 0.5.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.4.6</h5>
+<ul>
+<li>Compatibility Updates for recent Mozilla Products</li>
+</ul>
+<h5>Added since 0.4.5</h5>
+<ul>
+<li>Remove addon bar text for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.4</h5>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.3</h5>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.5.2</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_050.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=794" title="Version 0.5.2" />
+    <id>tag:imagezoom.yellowgorilla.net,2013://6.794</id>
+    
+    <published>2013-04-02T14:57:21Z</published>
+    <updated>2013-04-03T20:53:28Z</updated>
+    
+    <summary><![CDATA[Added since 0.4.6 Compatibility Updates for recent Mozilla Products Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) Reset Image Size Custom Zoom Custom Dimensions...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.4.6</h4>
+<ul>
+<li>Compatibility Updates for recent Mozilla Products</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.5.2.xpi" onclick="return install(event,'Image Zoom 0.5.2','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.4.5</h5>
+<ul>
+<li>Remove addon bar text for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.4</h5>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.3</h5>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.4.6</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_046.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=792" title="Version 0.4.6" />
+    <id>tag:imagezoom.yellowgorilla.net,2010://6.792</id>
+    
+    <published>2010-12-26T12:48:37Z</published>
+    <updated>2012-09-13T19:30:11Z</updated>
+    
+    <summary><![CDATA[Added since 0.4.5 Remove addon bar text for Firefox 4 Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) Reset Image Size Custom Zoom Custom...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.4.5</h4>
+<ul>
+<li>Remove addon bar text for Firefox 4</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.6.xpi" onclick="return install(event,'Image Zoom 0.4.6','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.4.4</h5>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<h5>Added since 0.4.3</h5>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.4.5</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_045.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=791" title="Version 0.4.5" />
+    <id>tag:imagezoom.yellowgorilla.net,2010://6.791</id>
+    
+    <published>2010-12-11T05:57:19Z</published>
+    <updated>2012-09-13T19:31:37Z</updated>
+    
+    <summary><![CDATA[Added since 0.4.4 Added support for Firefox 4 Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) Reset Image Size Custom Zoom Custom Dimensions Fit...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.4.4</h4>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.5.xpi" onclick="return install(event,'Image Zoom 0.4.5','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.4.3</h5>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.4.4</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_044.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=790" title="Version 0.4.4" />
+    <id>tag:imagezoom.yellowgorilla.net,2010://6.790</id>
+    
+    <published>2010-02-09T10:29:33Z</published>
+    <updated>2012-09-13T19:32:11Z</updated>
+    
+    <summary><![CDATA[Added since 0.4.3 Fixed issue with German localisation Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) Reset Image Size Custom Zoom Custom Dimensions Fit...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.4.3</h4>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.4.xpi" onclick="return install(event,'Image Zoom 0.4.4','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.4.2</h5>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.4.3</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_043.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=789" title="Version 0.4.3" />
+    <id>tag:imagezoom.yellowgorilla.net,2010://6.789</id>
+    
+    <published>2010-02-07T07:23:33Z</published>
+    <updated>2012-09-13T19:34:27Z</updated>
+    
+    <summary><![CDATA[Added since 0.4.2 Added Walkthough Landing Page Updated Locales Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) Reset Image Size Custom Zoom Custom Dimensions...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.4.2</h4>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.3.xpi" onclick="return install(event,'Image Zoom 0.4.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.4.1</h5>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.4.2</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/post.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=788" title="Version 0.4.2" />
+    <id>tag:imagezoom.yellowgorilla.net,2010://6.788</id>
+    
+    <published>2010-01-07T11:20:05Z</published>
+    <updated>2012-09-13T19:34:57Z</updated>
+    
+    <summary><![CDATA[Added since 0.4.1 Internal re-write to reduce Namespace pollution Minor Bug Fixes in Options dialog Updated Translations Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel zooming) Image Rotation (+90&deg;, -90&deg;, +180&deg;,...]]></summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.4.1</h4>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.2.xpi" onclick="return install(event,'Image Zoom 0.4.2','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.4</h5>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.4.1</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_041.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=787" title="Version 0.4.1" />
+    <id>tag:imagezoom.yellowgorilla.net,2010://6.787</id>
+    
+    <published>2010-01-02T11:46:15Z</published>
+    <updated>2010-01-02T22:38:32Z</updated>
+    
+    <summary>Added since 0.4 Removed Global Zoom Options - Now part of Firefox/Thunderbird natively Compatibility with Thunderbird 3.0 / Firefox 3.6 Mac OSX minor bug fixes Added Seamonkey 2.0 Support Revised Image Rotation Menu Item Locations Install (right click to download)...</summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.4</h4>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.1.xpi" onclick="return install(event,'Image Zoom 0.4.1','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.3.1</h5>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.4</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_04.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=786" title="Version 0.4" />
+    <id>tag:imagezoom.yellowgorilla.net,2009://6.786</id>
+    
+    <published>2009-12-05T02:31:52Z</published>
+    <updated>2009-12-05T01:30:12Z</updated>
+    
+    <summary>Added since 0.3.1 Added Image Rotate Functions - Firefox Only Removed support for Flock, Netscape, Seamonkey, Mozilla Added sq-AL, vi-VN, fi-FI, ga-IE locales Install (right click to download) Features Include Zoom In/Out RMB+scroll zooming (Right mouse button + mouse wheel...</summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.3.1</h4>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.xpi" onclick="return install(event,'Image Zoom 0.4','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) (Firefox Only)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a>  <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a>
+ <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.3</h5>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+</ul>
+<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.3.1</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_031.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=785" title="Version 0.3.1" />
+    <id>tag:imagezoom.yellowgorilla.net,2007://6.785</id>
+    
+    <published>2008-03-11T18:57:26Z</published>
+    <updated>2008-03-12T03:11:12Z</updated>
+    
+    <summary>Added since 0.3 fixed double menu bug added toggle Image Fit/Reset function added a warning if the global zoom value is not set to the default 100% update to be Firefox 3.0 compatible minor updates to global zoom behaviour Install...</summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.3</h4>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.3.1.xpi" onclick="return install(event,'Image Zoom 0.3.1','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY, cs-CZ, de-DE, en-US, es-AR, es-ES, fi-FI, fr-FR, he-IL, hr-HR, hu-HU, it-IT, ja-JP, ko-KR, mk-MK, nl-NL, pl-PL, pt-BR, ro-RO, ru-RU, sk-SK, sl-SI, sr-YU, sv-SE, tr-TR, uk-UA, zh-CN, zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a>  <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a>
+ <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+
+</p>]]>
+        <![CDATA[<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.3</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_03.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=783" title="Version 0.3" />
+    <id>tag:imagezoom.yellowgorilla.net,2007://6.783</id>
+    
+    <published>2007-04-21T04:10:37Z</published>
+    <updated>2007-04-21T04:20:11Z</updated>
+    
+    <summary>Added since 0.2.7 added uk-UA locale added ro-RO locale added sv-SE locale added be-BY locale added fi-FI locale added hr-HR locale added pl-PL locale added sk-SK locale modified hu-HU locale modified it-IT locale modified ja-JP locale modified how globalZoom settings...</summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.2.7</h4>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.3.xpi" onclick="return install(event,'Image Zoom 0.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY, cs-CZ, de-DE, en-US, es-AR, es-ES, fi-FI, fr-FR, he-IL, hr-HR, hu-HU, it-IT, ja-JP, ko-KR, mk-MK, nl-NL, pl-PL, pt-BR, ro-RO, ru-RU, sk-SK, sl-SI, sv-SE, tr-TR, uk-UA, zh-CN, zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+</p>]]>
+        <![CDATA[<h5>Added since 0.2.7</h5>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+<entry>
+    <title>Version 0.2.7</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/version_027.php" />
+    <link rel="service.edit" type="application/atom+xml" href="http://mt.yellowgorilla.net/mt-atom.cgi/weblog/blog_id=6/entry_id=780" title="Version 0.2.7" />
+    <id>tag:imagezoom.yellowgorilla.net,2006://6.780</id>
+    
+    <published>2006-07-24T01:14:34Z</published>
+    <updated>2006-08-01T03:19:43Z</updated>
+    
+    <summary>Added since 0.2.6 added zh-CN locale added pt-BR locale added ru-RU locale added mk-MK locale added nl-NL locale added he-IL locale added localised extension descriptions where possible added fixed conflict with autoscroll. Image zoom will now override autoscroll only when...</summary>
+    <author>
+        <name>Jason</name>
+        <uri>http://www.yellowgorilla.net</uri>
+    </author>
+            <category term="Home" />
+    
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/">
+        <![CDATA[<h4>Added since 0.2.6</h4>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.2.7.xpi" onclick="return install(event,'Image Zoom 0.2.7','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales cs-CZ, de-DE, en-US, es-AR, es-ES, fr-FR, he-IL, hu-HU, it-IT, ja-JP, ko-KR, mk-MK, nl-NL, pt-BR, ru-RU, sl-SI, tr-TR, zh-CN, zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+</p>]]>
+        <![CDATA[<h5>Added since 0.2.6</h5>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.5</h5>
+<ul>
+<li>Added tr-TR locale</li>
+<li>Fixed conflict with Answers extension</li>
+<li>Fixed bug with "Zoom with Text". When resetting text size to 100% images did not get set to 100%</li>
+<li>Updated to be compatible with Netscape version 8.1</li>
+</ul>
+<h5>Added since 0.2.4</h5>
+<ul>
+<li>Fixed bug with default image zoom for page, eg if set to 120% it wouldn't work</li>
+<li>Fixed bug with status bar text updating</li>
+<li>Fixed conflicts with AIO Gestures, Mouse Gestures and Smooth Scroll</li>
+<li>Changed "Zoom with Text" command key for english locale to be \ instead of Z. This was conflicting with the "undo" command key.</li>
+<li>Added autofit function. Set imagezoom.showAutoFitInMenu in about:config to true to see this value in the main image zoom menu</li>
+</ul>
+<h5>Added since 0.2.3</h5>
+<ul>
+<li>New Feature: ko-KR, es-ES, es-AR, it-IT locales</li>
+</ul>
+<h5>Added since 0.2.2</h5>
+<ul>
+<li>Bugfix: Fixed compatibility issues with Mouse Gestures</li>
+<li>New Feature: hu-HU, cs-CZ locales</li>
+<li>New Feature: Netscape, SeaMonkey compatibility</li>
+</ul>
+<h5>Added since 0.2.1</h5>
+<ul>
+<li>Bugfix: Scroll Zooming logic changed to try to address the problems with scrolling and zooming<br /></li>
+<li>New Feature (Hidden in this version): Added two new scroll zoom modes available in about:config as "imagezoom.scrollZoomMode"
+<ul>
+<li>0 (default) - Scroll current image under mouse or if not over image continue scrolling the last image that was scrolled (like a combination of the modes used in version 0.1.7 and 0.2 -> 0.2.1)</li>
+<li>1 - Only scroll if mouse is over image (Like version 0.2 -> 0.2.1) </li>
+<li>2 - Only scroll the image was under the mouse when the right mouse button was depressed (Like version 0.1.7) </li>
+</ul></li>
+</ul>
+<h5>Added since 0.2</h5>
+<ul>
+<li>Bugfix: Remove constantly apearing install dialog under certain conditions<br /></li>
+<li>Bugfix: Remove Firefox slowdown for default page Zoom value of 100%. Slowdown will still exists for page zoom values other than 100%. Especially on pages with lots of images. It's just CPU intensive to change the style attributes of images in Firefox<br /></li>
+</ul>
+<h5>Added since 0.1.7</h5>
+<ul>
+<li>Added: fr-FR, ja-JP, sl-SI, zh-TW, de-DE Languages</li>
+<li>Bugfix: RMB+Scroll Zooming more compatible with other extensions.</li>
+<li>Bugfix: Scroll zooming now works with zoom factors more independent of the operating system settings for the mouse</li>
+<li>Added: Image Fit and Image Reset by mouse actions</li>
+<li>Added: Image Zoom on View Menu to zoom all images on a page</li>
+<li>Bugfix: Scroll Zooming adjustments for more intuitive feel</li>
+<li>Added: Ability to customize which mouse buttons to use (in about:config for this release)</li>
+<li>Added: Ability to change direction of mouse scroll for zooming (in about:config for this release)</li>
+</ul>
+<h5>Added since 0.1.6</h5>
+<ul>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel scrolling)</li>
+</ul>
+<h5>Added since 0.1.5</h5>
+<ul>
+<li>Fixed bug with preferences for Mozilla. See <a href="http://imagezoom.yellowgorilla.net/forums/viewtopic.php?id=12">bug</a> in forums</li>
+</ul>
+<h5>Added since 0.1.4</h5>
+<ul>
+<li>Adjusted internals for the Image Fit Function to display better.</li>
+</ul>
+<h5>Added since 0.1.3</h5>
+<ul>
+<li>Fixed minor bugs with zooming functions for rare CSS styles</li>
+</ul>
+<h5>Added since 0.1.2</h5>
+<ul>
+<li>Changed image zooming functions to handle all types of CSS styles</li>
+<li>Added option to autocenter when using image fit function</li>
+<li>Slightly modified Menu Item captions</li>
+</ul>
+<h5>Added since 0.1.1</h5>
+<ul>
+<li>Added support for earlier versions of Firefox and Mozilla. Have tested with Firefox 0.8 and Mozilla 1.7</li>
+</ul>
+<h5>Added since 0.1</h5>
+<ul>
+<li>Behaviour is now more acceptable when combined with Firefox default image zooming function - Thanks Brian King</li>
+</ul>]]>
+    </content>
+</entry>
+
+</feed> 
+

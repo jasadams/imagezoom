@@ -1,0 +1,17 @@
+/ /index.php 200
+/archives/ /archives/index.php 200
+/development/ /development/index.php 200
+/donations/ /donations/index.php 200
+/faq/ /faq/index.php 200
+/forums/ /forums/index.php 200
+/help/ /help/index.php 200
+/install/ /install/index.php 200
+/uniblue/ /uniblue/index.html 200
+/archives /archives/ 301
+/development /development/ 301
+/donations /donations/ 301
+/faq /faq/ 301
+/forums /forums/ 301
+/help /help/ 301
+/install /install/ 301
+/uniblue /uniblue/ 301

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /forums/profile.php*
+Disallow: /forums/userlist.php*
+Disallow: /uniblue/

@@ -1,0 +1,12 @@
+<?xml version="1.0"?> 
+<rsd version="1.0" xmlns="http://archipelago.phrasewise.com/rsd">
+<service>
+<engineName>Movable Type 3.2</engineName> 
+<engineLink>http://www.sixapart.com/movabletype/</engineLink>
+<homePageLink>http://imagezoom.yellowgorilla.net/</homePageLink>
+<apis>
+<api name="MetaWeblog" preferred="true" apiLink="http://mt.yellowgorilla.net/mt-xmlrpc.cgi" blogID="6" />
+<api name="Blogger" preferred="false" apiLink="http://mt.yellowgorilla.net/mt-xmlrpc.cgi" blogID="6" />
+</apis>
+</service>
+</rsd>

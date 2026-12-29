@@ -29,5 +29,10 @@ To try it, open `about:debugging#/runtime/this-firefox`, choose "Load Temporary 
 pick `source/manifest.json` or the built file. It is removed when Firefox closes. A
 permanent installation needs a file signed by [Mozilla](https://addons.mozilla.org/developers/).
 
-`npm install` and then `npm test` runs the tests in an installed Firefox, without opening a
-window.
+In the `test` folder, `npm install` and then `npm test` runs the tests in an installed
+Firefox, without opening a window.
+
+The website
+-----------
+
+`website/` holds the site as plain files. Pushing a change to `master` publishes it to Cloudflare through `.github/workflows/deploy.yml`, which needs the repository secret `CLOUDFLARE_API_TOKEN`, a Cloudflare token that can edit Workers and nothing else, and `CLOUDFLARE_ACCOUNT_ID`.
