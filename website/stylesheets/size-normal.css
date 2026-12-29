@@ -1,0 +1,11 @@
+#pagearea {
+	width:58em;
+}
+
+#stylenormal  a{
+	font-weight: bold;
+}
+
+#stylenormal a:hover {
+	cursor: text;
+}

@@ -1,0 +1,833 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<rss version="2.0">
+   <channel>
+      <title>Image Zoom</title>
+      <link>http://imagezoom.yellowgorilla.net/</link>
+      <description>Image Zooming extension for Firefox and Thunderbird</description>
+      <language>en</language>
+      <copyright>Copyright 2017</copyright>
+      <lastBuildDate>Mon, 27 May 2013 23:35:24 +1000</lastBuildDate>
+      <generator>http://www.sixapart.com/movabletype/?v=3.2</generator>
+      <docs>http://blogs.law.harvard.edu/tech/rss</docs> 
+
+            <item>
+         <title>Version 0.6.3</title>
+         <description><![CDATA[<h4>Added since 0.6</h4>
+<ul>
+<li>Fixed defect with german language implementation</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.6.3.xpi" onclick="return install(event,'Image Zoom 0.6.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_062.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_062.php</guid>
+         <category>Home</category>
+         <pubDate>Mon, 27 May 2013 23:35:24 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.6</title>
+         <description><![CDATA[<h4>Added since 0.5.4</h4>
+<ul>
+<li>Added fit to width functionality</li>
+<li>Added imaged rotation using mouse gestures (thanks ameboide)</li>
+<li>reset button toggles between original and natural size
+scroll with modifier key (alt by default) to rotate image (thanks ameboide)</li>
+<li>Status bar messages are turned off by default with option to enable</li>
+<li>Fixed mouse zooming bug with 64bit builds of windows</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.6.0.xpi" onclick="return install(event,'Image Zoom 0.6.0','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_06.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_06.php</guid>
+         <category>Home</category>
+         <pubDate>Sun, 26 May 2013 05:47:42 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.5.4</title>
+         <description><![CDATA[<h4>Added since 0.5.3</h4>
+<ul>
+<li>Added back absolute scroll zooming</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.5.4.xpi" onclick="return install(event,'Image Zoom 0.5.4','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_054.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_054.php</guid>
+         <category>Home</category>
+         <pubDate>Sun, 21 Apr 2013 01:43:46 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.5.3</title>
+         <description><![CDATA[<h4>Added since 0.5.2</h4>
+<ul>
+<li>Fixed horizontal scrolling bug</li>
+<li>Added hidden option to disable image zoom status being reported to the statusbar</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.5.3.xpi" onclick="return install(event,'Image Zoom 0.5.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_053.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_053.php</guid>
+         <category>Home</category>
+         <pubDate>Thu, 18 Apr 2013 12:52:50 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.5.2</title>
+         <description><![CDATA[<h4>Added since 0.4.6</h4>
+<ul>
+<li>Compatibility Updates for recent Mozilla Products</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.5.2.xpi" onclick="return install(event,'Image Zoom 0.5.2','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_050.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_050.php</guid>
+         <category>Home</category>
+         <pubDate>Wed, 03 Apr 2013 00:57:21 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.4.6</title>
+         <description><![CDATA[<h4>Added since 0.4.5</h4>
+<ul>
+<li>Remove addon bar text for Firefox 4</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.6.xpi" onclick="return install(event,'Image Zoom 0.4.6','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_046.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_046.php</guid>
+         <category>Home</category>
+         <pubDate>Sun, 26 Dec 2010 22:48:37 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.4.5</title>
+         <description><![CDATA[<h4>Added since 0.4.4</h4>
+<ul>
+<li>Added support for Firefox 4</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.5.xpi" onclick="return install(event,'Image Zoom 0.4.5','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_045.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_045.php</guid>
+         <category>Home</category>
+         <pubDate>Sat, 11 Dec 2010 15:57:19 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.4.4</title>
+         <description><![CDATA[<h4>Added since 0.4.3</h4>
+<ul>
+<li>Fixed issue with German localisation</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.4.xpi" onclick="return install(event,'Image Zoom 0.4.4','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_044.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_044.php</guid>
+         <category>Home</category>
+         <pubDate>Tue, 09 Feb 2010 20:29:33 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.4.3</title>
+         <description><![CDATA[<h4>Added since 0.4.2</h4>
+<ul>
+<li>Added Walkthough Landing Page</li>
+<li>Updated Locales</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.3.xpi" onclick="return install(event,'Image Zoom 0.4.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_043.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_043.php</guid>
+         <category>Home</category>
+         <pubDate>Sun, 07 Feb 2010 17:23:33 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.4.2</title>
+         <description><![CDATA[<h4>Added since 0.4.1</h4>
+<ul>
+<li>Internal re-write to reduce Namespace pollution</li>
+<li>Minor Bug Fixes in Options dialog</li>
+<li>Updated Translations</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.2.xpi" onclick="return install(event,'Image Zoom 0.4.2','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/post.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/post.php</guid>
+         <category>Home</category>
+         <pubDate>Thu, 07 Jan 2010 21:20:05 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.4.1</title>
+         <description><![CDATA[<h4>Added since 0.4</h4>
+<ul>
+<li>Removed Global Zoom Options - Now part of Firefox/Thunderbird natively</li>
+<li>Compatibility with Thunderbird 3.0 / Firefox 3.6</li>
+<li>Mac OSX minor bug fixes</li>
+<li>Added Seamonkey 2.0 Support</li>
+<li>Revised Image Rotation Menu Item Locations</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.1.xpi" onclick="return install(event,'Image Zoom 0.4.1','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset)</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1.php','popup','width=526,height=494,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_zoom_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1.php','popup','width=431,height=389,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/context_rotate_0.4.1-thumb.png" style="width: 12.64em; height: 12.14em;" alt="Image Rotate Context Menu" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1.php','popup','width=495,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_gen_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options General" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1.php','popup','width=493,height=527,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_zoom_0.4.1-thumb.png"  style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Zoom" /></a>
+<a href="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1.php','popup','width=493,height=528,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_rotate_0.4.1-thumb.png" style="width: 12.34em; height: 12.14em;" alt="Image Zoom Options Rotate" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_041.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_041.php</guid>
+         <category>Home</category>
+         <pubDate>Sat, 02 Jan 2010 21:46:15 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.4</title>
+         <description><![CDATA[<h4>Added since 0.3.1</h4>
+<ul>
+<li>Added Image Rotate Functions - Firefox Only</li>
+<li>Removed support for Flock, Netscape, Seamonkey, Mozilla</li>
+<li>Added sq-AL, vi-VN, fi-FI, ga-IE locales</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.4.xpi" onclick="return install(event,'Image Zoom 0.4','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Image Rotation (+90&deg;, -90&deg;, +180&deg;, Reset) (Firefox Only)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY,ca-AD,cs-CZ,de-DE,en-US,es-AR,es-ES,fa-IR,fi-FI,fr-FR,ga-IE,he-IL,hr-HR,hu-HU,it-IT,ja-JP,ko-KR,mk-MK,nl-NL,pl-PL,pt-BR,ro-RO,ru-RU,sk-SK,sl-SI,sq-AL,sv-SE,tr-TR,uk-UA,vi-VN,zh-CN,zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a>  <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a>
+ <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_04.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_04.php</guid>
+         <category>Home</category>
+         <pubDate>Sat, 05 Dec 2009 12:31:52 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.3.1</title>
+         <description><![CDATA[<h4>Added since 0.3</h4>
+<ul>
+<li>fixed double menu bug</li>
+<li>added toggle Image Fit/Reset function</li>
+<li>added a warning if the global zoom value is not set to the default 100%</li>
+<li>update to be Firefox 3.0 compatible</li>
+<li>minor updates to global zoom behaviour</li>
+
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.3.1.xpi" onclick="return install(event,'Image Zoom 0.3.1','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY, cs-CZ, de-DE, en-US, es-AR, es-ES, fi-FI, fr-FR, he-IL, hr-HR, hu-HU, it-IT, ja-JP, ko-KR, mk-MK, nl-NL, pl-PL, pt-BR, ro-RO, ru-RU, sk-SK, sl-SI, sr-YU, sv-SE, tr-TR, uk-UA, zh-CN, zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a>  <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a>
+ <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.3.1.php','popup','width=497,height=532,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.3.1-thumb.png" style="width: 11.34em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_031.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_031.php</guid>
+         <category>Home</category>
+         <pubDate>Wed, 12 Mar 2008 04:57:26 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.3</title>
+         <description><![CDATA[<h4>Added since 0.2.7</h4>
+<ul>
+<li>added uk-UA locale</li>
+<li>added ro-RO locale</li>
+<li>added sv-SE locale</li>
+<li>added be-BY locale</li>
+<li>added fi-FI locale</li>
+<li>added hr-HR locale</li>
+<li>added pl-PL locale</li>
+<li>added sk-SK locale</li>
+<li>modified hu-HU locale</li>
+<li>modified it-IT locale</li>
+<li>modified ja-JP locale</li>
+<li>modified how globalZoom settings are stored. The default value is no longer set in the options screen but the value you select from the menu is stored for future sessions</li>
+<li>fix incompatibility bug with the flash embedded object</li>
+<li>modified made "autoFit Images" visible by default</li>
+<li>added the option for absolute scroll zooming</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.3.xpi" onclick="return install(event,'Image Zoom 0.3','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales be-BY, cs-CZ, de-DE, en-US, es-AR, es-ES, fi-FI, fr-FR, he-IL, hr-HR, hu-HU, it-IT, ja-JP, ko-KR, mk-MK, nl-NL, pl-PL, pt-BR, ro-RO, ru-RU, sk-SK, sl-SI, sv-SE, tr-TR, uk-UA, zh-CN, zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_03.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_03.php</guid>
+         <category>Home</category>
+         <pubDate>Sat, 21 Apr 2007 14:10:37 +1000</pubDate>
+      </item>
+            <item>
+         <title>Version 0.2.7</title>
+         <description><![CDATA[<h4>Added since 0.2.6</h4>
+<ul>
+<li>added zh-CN locale</li>
+<li>added pt-BR locale</li>
+<li>added ru-RU locale</li>
+<li>added mk-MK locale</li>
+<li>added nl-NL locale</li>
+<li>added he-IL locale</li>
+<li>added localised extension descriptions where possible</li>
+<li>added fixed conflict with autoscroll. Image zoom will now override autoscroll only when applicable</li>
+<li>added show zoom value in context menu of currently zoomed image.</li>
+</ul>
+<div id="install">
+					<div class="cb">
+						<div class="bt">
+							<div></div>
+						</div>
+						<div class="i1">
+							<div class="i2">
+								<div class="i3">
+<a class="install" href="http://imagezoom.yellowgorilla.net/imagezoom_0.2.7.xpi" onclick="return install(event,'Image Zoom 0.2.7','http://imagezoom.yellowgorilla.net/images/imagezoom.png');"><img src="/images/install-icon.png" style="width:2.15em; height: 2.15em;" alt="Install Image Zoom" /> <strong>Install</strong> (right click to download)</a>
+								</div>
+							</div>
+						</div>
+						<div class="bb">
+							<div></div>
+						</div>
+					</div>
+</div>
+
+<h4>Features Include</h4>
+<ul>
+<li>Zoom In/Out</li>
+<li>RMB+scroll zooming (Right mouse button + mouse wheel zooming)</li>
+<li>Page Zooming</li>
+<li>Reset Image Size</li>
+<li>Custom Zoom</li>
+<li>Custom Dimensions</li>
+<li>Fit Image to Screen</li>
+<li>Zoom to Preset Values directly from menu</li>
+<li>Option to Change Zoom In/Out Factor</li>
+<li>Options to hide/show each menu item</li>
+<li>Show items in main context or a Zoom Image sub menu</li>
+<li>Locales cs-CZ, de-DE, en-US, es-AR, es-ES, fr-FR, he-IL, hu-HU, it-IT, ja-JP, ko-KR, mk-MK, nl-NL, pt-BR, ru-RU, sl-SI, tr-TR, zh-CN, zh-TW</li>
+</ul>
+
+<p>Check the <a href="http://imagezoom.yellowgorilla.net/forums/"><span style="font-weight:bold;">forums</span></a> and the <a href="http://imagezoom.yellowgorilla.net/faq/"><span style="font-weight:bold;">FAQ</span></a> for any installation problems, feature requests, bugs or any other issues
+</p>
+<p><a href="http://imagezoom.yellowgorilla.net/images/contextmenu1.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/contextmenu1.php','popup','width=447,height=429,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/contextmenu-thumb.png" style="width: 11.96em; height: 12.14em;" alt="Image Zoom Context Menu"/></a> <a href="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3.php','popup','width=493,height=417,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/globalzoom_0.2.3-thumb.png" style="width:14.29em; height:12.14em;" alt="Image Zoom Global Menu" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_1_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_1_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 1" /></a> <a href="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php" onclick="window.open('http://imagezoom.yellowgorilla.net/images/options_2_0.2.3.php','popup','width=422,height=483,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0'); return false"><img src="http://imagezoom.yellowgorilla.net/images/options_2_0.2.3-thumb.png" style="width: 10.53em; height: 12.14em;" alt="Image Zoom Options Page 2" /></a>
+</p>]]></description>
+         <link>http://imagezoom.yellowgorilla.net/archives/version_027.php</link>
+         <guid>http://imagezoom.yellowgorilla.net/archives/version_027.php</guid>
+         <category>Home</category>
+         <pubDate>Mon, 24 Jul 2006 11:14:34 +1000</pubDate>
+      </item>
+      
+   </channel>
+</rss>

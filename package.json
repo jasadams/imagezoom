@@ -1,0 +1,8 @@
+{
+  "name": "imagezoom-website",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "cf": "1.4.0"
+  }
+}
