@@ -43,6 +43,20 @@ function compareVersions(a, b) {
   return a.localeCompare(b, "en", { numeric: true });
 }
 
+// A release file that would publish an empty heading stops the build instead.
+function checkReleases(releases) {
+  const versions = new Set(releases.map((r) => r.data.version));
+  for (const { data, inputPath } of releases) {
+    if (data.changes && !data.since) throw new Error(`${inputPath} has changes but no since`);
+    for (const version of data.history_repeats ?? []) {
+      if (!versions.has(version)) {
+        throw new Error(`${inputPath} repeats ${version}, which has no release file`);
+      }
+    }
+  }
+  return releases;
+}
+
 // The "Added since" blocks shown under a release's Version History, newest first.
 function versionHistory(releases, current) {
   const byVersion = new Map(releases.map((r) => [r.data.version, r.data]));
@@ -63,6 +77,9 @@ const longDate = new Intl.DateTimeFormat("en-US", {
   timeZone: "UTC",
 });
 
+const timestamp = (date) => new Date(date).toISOString().replace(".000", "");
+const feedUpdated = (data) => data.feed?.updated ?? timestamp(data.date);
+
 export default function (eleventyConfig) {
   eleventyConfig.setServerOptions({ middleware: [followRedirects] });
 
@@ -71,9 +88,11 @@ export default function (eleventyConfig) {
   }
 
   eleventyConfig.addCollection("releases", (api) =>
-    api
-      .getFilteredByGlob("website/releases/*.njk")
-      .sort((a, b) => compareVersions(a.data.version, b.data.version)),
+    checkReleases(
+      api
+        .getFilteredByGlob("website/releases/*.njk")
+        .sort((a, b) => compareVersions(a.data.version, b.data.version)),
+    ),
   );
 
   eleventyConfig.addFilter("longDate", (date) => longDate.format(new Date(date)));
@@ -84,12 +103,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("absoluteLinks", (html) =>
     html.replace(/(href|src)="\//g, `$1="${site}/`),
   );
-  eleventyConfig.addFilter("feedPublished", (data) =>
-    data.feed?.published ?? new Date(data.date).toISOString().replace(".000", ""),
-  );
-  eleventyConfig.addFilter("feedUpdated", (data) =>
-    data.feed?.updated ?? new Date(data.date).toISOString().replace(".000", ""),
-  );
+  eleventyConfig.addFilter("feedPublished", (data) => data.feed?.published ?? timestamp(data.date));
+  eleventyConfig.addFilter("feedUpdated", feedUpdated);
   eleventyConfig.addFilter("feedId", (data) =>
     data.feed?.atom_id ??
     `tag:imagezoom.yellowgorilla.net,${new Date(data.date).getUTCFullYear()}://${data.version}`,
@@ -98,15 +113,12 @@ export default function (eleventyConfig) {
     data.feed?.rss_date ?? new Date(data.date).toUTCString(),
   );
   eleventyConfig.addFilter("latestUpdate", (releases) =>
-    releases
-      .map(({ data }) => data.feed?.updated ?? new Date(data.date).toISOString().replace(".000", ""))
-      .sort()
-      .at(-1),
+    releases.map(({ data }) => feedUpdated(data)).sort().at(-1),
   );
 }
 
 export const config = {
-  dir: { input: "website", includes: "_includes", data: "_data", output: "_site" },
+  dir: { input: "website", includes: "_includes", output: "_site" },
   templateFormats: ["njk"],
   htmlTemplateEngine: false,
 };

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { cpSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync, appendFileSync } from "node:fs";
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync, appendFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, relative, resolve } from "node:path";
 import { after, before, test } from "node:test";
@@ -97,4 +97,52 @@ changes: |
   assert.match(read("index.xml"), /version_010\.php<\/guid>/);
   assert.match(read("atom.xml"), /tag:imagezoom\.yellowgorilla\.net,2030:\/\/0\.10/);
   rmSync(join(work, "website/releases/0.10.njk"));
+});
+
+const release = (name, frontMatter) =>
+  writeFileSync(join(work, "website/releases", `${name}.njk`), `---\n${frontMatter}---\n<p>x</p>\n`);
+const newest = 'title: Version 9\nversion: "9"\ndate: 2030-02-03\naddress: version_9\n';
+
+test("a mistake in a release file stops the build", () => {
+  for (const [frontMatter, message] of [
+    [`${newest}changes: <ul></ul>\n`, /9\.njk has changes but no since/],
+    [`${newest}history_repeats: ["0.0.9"]\n`, /9\.njk repeats 0\.0\.9, which has no release file/],
+  ]) {
+    release("9", frontMatter);
+    assert.throws(() => build(), (error) => message.test(error.stderr.toString()));
+    rmSync(join(work, "website/releases/9.njk"));
+  }
+});
+
+test("a newest release without a download has no version history link", () => {
+  release("9", newest);
+  assert.deepEqual(checkSite(build()), []);
+  assert.doesNotMatch(read("index.php"), /View Version History/);
+  rmSync(join(work, "website/releases/9.njk"));
+});
+
+test("a build leaves nothing behind from removed files", () => {
+  release("9", newest);
+  execFileSync("npm", ["run", "--silent", "check"], { cwd: work });
+  rmSync(join(work, "website/releases/9.njk"));
+  execFileSync("npm", ["run", "--silent", "check"], { cwd: work });
+  assert.ok(!existsSync(join(work, "_site/archives/version_9.php")));
+});
+
+test("the checks read every way an address can be written", () => {
+  const site = build();
+  const page = join(site, "help/index.php");
+  const original = readFileSync(page, "utf8");
+  for (const [addition, expected] of [
+    ["<img src='http://example.com/a.png'>", /loads from another site/],
+    ["<img src=/nowhere.png>", /broken link \/nowhere\.png/],
+    ["<a href='/nowhere.php'>x</a>", /broken link \/nowhere\.php/],
+    ['<div style="background:url(http://example.com/b.png)"></div>', /loads from another site/],
+    ["<style>@import 'http://example.com/c.css';</style>", /loads from another site/],
+    ["<style>a { background: url(/nowhere.gif) }</style>", /broken link \/nowhere\.gif/],
+    ['<link rel="stylesheet" href="http://imagezoom.yellowgorilla.net/stylesheets/styles-site.css">', /over http/],
+  ]) {
+    writeFileSync(page, original + addition);
+    assert.match(checkSite(site).join("\n"), expected, addition);
+  }
 });

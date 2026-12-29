@@ -14,4 +14,6 @@ eleventyComputed:
 {% set release = latest.data %}
 {% set body = latest.content %}
 {% include "release-body.njk" %}
+{%- if latest.data.xpi %}
 <h4><a href="/archives/{{ latest.data.address }}.php#versionhistory">View Version History</a></h4>
+{%- endif %}

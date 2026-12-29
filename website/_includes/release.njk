@@ -5,11 +5,7 @@ layout: base.njk
 {% set release = { changes: changes, changes_on_page: changes_on_page, since: since, xpi: xpi } %}
 {% set body = content %}
 {% include "release-body.njk" %}
-{%- set history = collections.releases | versionHistory({ version: version, history_includes_own: history_includes_own }) %}
 {%- if xpi %}
 <h4 id="versionhistory">Version History</h4>
-{%- for entry in history %}
-<h5>Added since {{ entry.since }}</h5>
-{{ entry.changes | safe }}
-{%- endfor %}
+{%- include "version-history.njk" %}
 {%- endif %}

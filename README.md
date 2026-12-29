@@ -46,6 +46,7 @@ To edit:
 
 * A page: `website/pages/`. The layout shared by every page is `website/_includes/base.njk`, the styles `website/stylesheets/styles-site.css`.
 * A release: `website/releases/<version>.njk`.
+* A new page needs `layout: base.njk`, `title` and `permalink` at the top; copy an existing file in `website/pages/`. If it should answer at a folder address such as `/name/`, give it `permalink: name/index.php` and add the two lines for it to `website/_redirects`. Add it to the menu in `website/_includes/base.njk` if wanted.
 * Only `.njk` files are turned into pages. A new file or folder that should be published as it is must be listed in `eleventy.config.js`, or be inside one that already is (`website/images/`, or `*.xpi` directly in `website/`).
 
 To add a release, put the `.xpi` in `website/` and add one file such as `website/releases/0.7.0.njk`:
@@ -68,6 +69,8 @@ To add a release, put the `.xpi` in `website/` and add one file such as `website
     </ul>
 
 The home page, All Releases, the Recent Versions menu, the version history and the feeds follow from these files.
+
+If you copy an older release file, remove its `feed:`, `history_includes_own`, `history_repeats` and `changes_on_page` lines. They record how old releases were already published; a copied `feed:` block would hide the new release from feed readers.
 
 Old addresses that moved are listed in `website/_redirects`.
 

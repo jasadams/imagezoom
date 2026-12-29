@@ -38,20 +38,32 @@ function isFile(site, path) {
   return existsSync(file) && statSync(file).isFile();
 }
 
+// The addresses in a stylesheet, a <style> element or a style attribute.
+function cssReferences(css) {
+  const urls = [
+    ...css.matchAll(/url\(\s*['"]?([^'")]+)/g),
+    ...css.matchAll(/@import\s+['"]([^'"]+)/g),
+  ];
+  return urls.map(([, url]) => ({ url, loads: true }));
+}
+
 // Every address in a file, and whether the browser fetches it to show the page.
 function references(text, name) {
+  if (name.endsWith(".css")) return cssReferences(text);
   const found = [];
-  if (name.endsWith(".css")) {
-    for (const [, url] of text.matchAll(/url\(\s*['"]?([^'")]+)/g)) found.push({ url, loads: true });
-    for (const [, url] of text.matchAll(/@import\s+['"]([^'"]+)/g)) found.push({ url, loads: true });
-    return found;
+  for (const [, css] of text.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)) {
+    found.push(...cssReferences(css));
   }
   for (const [tag, element] of text.matchAll(/<([a-z0-9]+)\b[^>]*>/gi)) {
-    for (const [, attribute, value] of tag.matchAll(/\s(href|src|srcset|action|poster|data)\s*=\s*"([^"]*)"/gi)) {
-      const alternate = element === "link" && /rel="alternate"/.test(tag);
-      const loads =
-        attribute !== "action" && !(attribute === "href" && (element !== "link" || alternate));
-      found.push({ url: value.replaceAll("&amp;", "&"), loads, form: attribute === "action" });
+    const attributes = /\s([a-z-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/gi;
+    for (const [, attribute, double, single, bare] of tag.matchAll(attributes)) {
+      const value = (double ?? single ?? bare).replaceAll("&amp;", "&");
+      const key = attribute.toLowerCase();
+      if (key === "style") found.push(...cssReferences(value));
+      if (!["href", "src", "srcset", "action", "poster", "data"].includes(key)) continue;
+      const alternate = element === "link" && /rel=["']?alternate/.test(tag);
+      const loads = key !== "action" && !(key === "href" && (element !== "link" || alternate));
+      found.push({ url: value, loads, form: key === "action" });
     }
   }
   return found;
@@ -87,6 +99,11 @@ export function checkSite(site) {
       if (target.host !== host) {
         if (loads || form) problems.push(`${name}: loads from another site: ${url}`);
         continue;
+      }
+      // Browsers block these on an https:// page. Feeds, which are read
+      // elsewhere, use whole http:// addresses.
+      if (loads && !name.endsWith(".xml") && /^http:/i.test(url)) {
+        problems.push(`${name}: loads over http: ${url}`);
       }
       const path = resolve(site, redirects, decodeURIComponent(target.pathname));
       if (!path) {

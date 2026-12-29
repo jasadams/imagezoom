@@ -3,10 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "eleventy",
-    "preview": "eleventy --serve",
+    "clean": "node -e \"require('fs').rmSync('_site', { recursive: true, force: true })\"",
+    "build": "npm run clean && eleventy",
+    "preview": "npm run clean && eleventy --serve",
     "test": "node --test site-checks/*.test.js",
-    "check": "eleventy && node site-checks/check.js _site"
+    "check": "npm run build && node site-checks/check.js _site"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.2.0",

@@ -24,7 +24,7 @@ eleventyImport:
     </author>
     <category term="Home" />
     <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/"><![CDATA[
-{% set release = item.data %}{% set body = item.content %}{% set content %}{% include "release-body.njk" %}{% endset %}{{ content | absoluteLinks | safe }}
+{% set release = item.data %}{% set body = item.content %}{% set version = item.data.version %}{% set history_includes_own = item.data.history_includes_own %}{% set content %}{% include "release-body.njk" %}{% if release.xpi %}{% include "version-history.njk" %}{% endif %}{% endset %}{{ content | absoluteLinks | safe }}
 ]]></content>
   </entry>
 {%- endfor %}
