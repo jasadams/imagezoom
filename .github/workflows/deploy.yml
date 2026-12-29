@@ -3,7 +3,7 @@ name: Deploy Website
 on:
   push:
     branches: [master]
-    paths: ['website/**', 'cloudflare.config.ts', 'package*.json', '.github/workflows/deploy.yml']
+    paths: ['website/**', 'eleventy.config.js', 'site-checks/**', 'cloudflare.config.ts', 'package*.json', '.github/workflows/deploy.yml']
   pull_request:
   workflow_dispatch:
 
@@ -28,15 +28,20 @@ jobs:
 
       - run: npm ci
 
+      - run: npm test
+
+      - name: Build the site and check it
+        run: npm run check
+
       - name: Check the deployment
-        run: npx cf deploy ./website --dry-run
+        run: npx cf deploy ./_site --dry-run
         env:
           CF_SEND_TELEMETRY: 'false'
 
       # The key can only publish Workers. Pull requests stop at the check above.
       - name: Deploy to Cloudflare
         if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
-        run: npx cf deploy ./website
+        run: npx cf deploy ./_site
         env:
           CF_SEND_TELEMETRY: 'false'
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

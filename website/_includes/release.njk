@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+{% include "release-summary.njk" %}
+{% set release = { changes: changes, changes_on_page: changes_on_page, since: since, xpi: xpi } %}
+{% set body = content %}
+{% include "release-body.njk" %}
+{%- if xpi %}
+<h4 id="versionhistory">Version History</h4>
+{%- include "version-history.njk" %}
+{%- endif %}

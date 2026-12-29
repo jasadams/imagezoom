@@ -1,6 +1,6 @@
 import { defineConfig } from "cf/config";
 
-// Publishes the website/ folder as plain files. imagezoom.yellowgorilla.net is
+// Publishes the built site (_site/, made from website/) as plain files. imagezoom.yellowgorilla.net is
 // attached in the Cloudflare dashboard, under this Worker's Domains.
 export default defineConfig({
   worker: {

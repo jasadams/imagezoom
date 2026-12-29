@@ -2,7 +2,15 @@
   "name": "imagezoom-website",
   "private": true,
   "type": "module",
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('_site', { recursive: true, force: true })\"",
+    "build": "npm run clean && eleventy",
+    "preview": "npm run clean && eleventy --serve",
+    "test": "node --test site-checks/*.test.js",
+    "check": "npm run build && node site-checks/check.js _site"
+  },
   "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
     "cf": "1.4.0"
   }
 }

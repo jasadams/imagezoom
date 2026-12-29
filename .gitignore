@@ -5,3 +5,4 @@ other/
 !website/**/*.xpi
 node_modules/
 .cloudflare/
+_site/

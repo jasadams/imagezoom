@@ -1,0 +1,31 @@
+---
+permalink: atom.xml
+eleventyImport:
+  collections: ["releases"]
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Image Zoom</title>
+  <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/" />
+  <link rel="self" type="application/atom+xml" href="http://imagezoom.yellowgorilla.net/atom.xml" />
+  <id>tag:imagezoom.yellowgorilla.net,2017://6</id>
+  <updated>{{ collections.releases | latestUpdate }}</updated>
+  <subtitle>Image Zooming extension for Firefox and Thunderbird</subtitle>
+{%- for item in collections.releases | newest(15) %}
+  <entry>
+    <title>Version {{ item.data.version }}</title>
+    <link rel="alternate" type="text/html" href="http://imagezoom.yellowgorilla.net/archives/{{ item.data.address }}.php" />
+    <id>{{ item.data | feedId }}</id>
+    <published>{{ item.data | feedPublished }}</published>
+    <updated>{{ item.data | feedUpdated }}</updated>
+    <author>
+      <name>Jason</name>
+      <uri>http://www.yellowgorilla.net</uri>
+    </author>
+    <category term="Home" />
+    <content type="html" xml:lang="en" xml:base="http://imagezoom.yellowgorilla.net/"><![CDATA[
+{% set release = item.data %}{% set body = item.content %}{% set version = item.data.version %}{% set history_includes_own = item.data.history_includes_own %}{% set content %}{% include "release-body.njk" %}{% if release.xpi %}{% include "version-history.njk" %}{% endif %}{% endset %}{{ content | absoluteLinks | safe }}
+]]></content>
+  </entry>
+{%- endfor %}
+</feed>

@@ -1,5 +1,3 @@
-/* Base Weblog (base-weblog.css) */
-
 /* basic elements */
 html
 body{
@@ -30,77 +28,6 @@ a:hover {
 	width: 100%; 
  }
  
- #top-top {
- 	height: 2em;
- 	width: 100%;
- 	background: transparent;
- 	position: relative;
-}
-
-#widthsetting {
-        float: left;
-        font-size: 0.7em;
-        position: relative;
-	color: #1A2E4D;
-}
-
-#styleheading {
-        font-weight: bold;
-}
-
-#widthsetting a {
-	font-weight: normal;
-}
-
-.selected {
-	font-weight: bold;
-}
-
-#searchbox {
-	width: 10em;
-	height: 1.4em;
-	padding: 0em;
-	margin: 0 0 0 2em;
-	float: right;
-}
-
-a, #searchbox .inputbox, #searchbox .button {
-	color: #1A2E4D;
-}
-
-#searchbox .inputbox{
-	width: 12em;
-	height: 1.2em;
-	font-size: 0.7em;
-	background: transparent;
-	border: none;
-	margin: 0px;
-	padding: 0.2em 0 0 1em;
-	vertical-align: top;	
-}
-
-#searchbox .button{
-	margin: 0em;
-	padding: 0em;
-	height: 0.95em;
-	font-size: 0.7em;
-	background: transparent;
-	border: none;
-	line-height: 0.7em;
-}
-
-#searchbox form {
-	margin: 0em;
-	padding: 0em;
-}
-
-.button {
-	border: 1px solid #BBBBBB;
-}
-.inputbox {
-	border: 1px solid #BBBBBB;
-}
-
 #top-logo {
 	height: 5.6em;
         width: 36em;
@@ -109,6 +36,8 @@ a, #searchbox .inputbox, #searchbox .button {
 }
 
 .img_logo {
+	width: 5em;
+	height: 5em;
 	font-size: 1em;
 	float: left;
 	margin: 0.2em 0.4em 0em 0.4em;
@@ -184,29 +113,7 @@ h1 {
 	border-bottom: 1px solid #1A2E4D;
 }
 
-#menucol .powered{
-	text-align: center;
-}
-
-#menucol .powered img {
-	border: none;
-	vertical-align: top;
-	padding: 0 0 0 0.3em;
-}
-
-#menucol .powered a {
-	display: block;
-	font-size: 0.6em;
-	padding: 0.5em;
-	text-align: center;
-	line-height: 1.5em;
-}
-
-#menucol .powered a:hover {
-	border: none;
-	background: none;
-}
-.menu_development #menu_development, .menu_donations #menu_donations, .menu_faq #menu_faq, .menu_forums_removed #menu_forums_removed, .menu_help #menu_help, .menu_home #menu_home, .menu_walkthrough #menu_walkthrough, .menu_version_063 #menu_version_063, .menu_version_06 #menu_version_06, .menu_version_054 #menu_version_054, .menu_version_053 #menu_version_053, .menu_version_052 #menu_version_052, .menu_no_forums #menu_no_forums, .menu_version_046 #menu_version_046, .menu_version_045 #menu_version_045, .menu_version_044 #menu_version_044, .menu_version_043 #menu_version_043, .menu_version_042 #menu_version_042, .menu_walkthrough #menu_walkthrough, .menu_version_041 #menu_version_041, .menu_frequently_asked_questions #menu_frequently_asked_questions, .menu_help #menu_help, .menu_version_04 #menu_version_04, .menu_version_031 #menu_version_031, .menu_version_03 #menu_version_03, .menu_version_027 #menu_version_027, .menu_version_026 #menu_version_026, .menu_version_025 #menu_version_025, .menu_donations #menu_donations, .menu_version_024 #menu_version_024, .menu_version_023 #menu_version_023, .menu_version_022 #menu_version_022, .menu_version_021 #menu_version_021, .menu_version_02 #menu_version_02, .menu_version_017 #menu_version_017, .menu_no_development_releases #menu_no_development_releases, .menu_version_016 #menu_version_016, .menu_version_015 #menu_version_015, .menu_version_014 #menu_version_014, .menu_version_013 #menu_version_013, .menu_version_012 #menu_version_012, .menu_version_011 #menu_version_011, .menu_version_01 #menu_version_01, .menu_forums #menu_forums, .menu_archives #menu_archives, .module a:hover {
+.module a.current, .module a:hover {
 	background: #F1F1F1;
 	text-decoration: none;
 	border-right: 4px solid #8BADE1;
@@ -217,6 +124,7 @@ h1 {
 }
 
 #content {
+	display: flow-root; /* keeps floated screenshots inside the box */
 	font-size: 0.7em;
 	line-height: 1.6em;
 	position: relative;
@@ -289,21 +197,18 @@ h1 {
 }
 
 
-#content img.uniblue {
-       border: none;
-       margin: 0 0 2em 0;
-}
-
 .link-list li {
 	margin: 1em 0 1em 0;	
 }
 
 #install {
 	margin: 1em 0 1em 0;
-	width: 18em;
+	max-width: 18em;
 }
 
 #install img {
+	width: 2.15em;
+	height: 2.15em !important;
 	border: none;
 	vertical-align: middle;
 	margin-right: 0.8em;
@@ -326,10 +231,6 @@ h1 {
 #content td.tabletitle{
 	font-weight:bold;
 	padding-right:2em;
-}
-
-#googleads {
-	margin: 1.5em 0 1.5em 0;
 }
 
 .footer {
@@ -412,12 +313,12 @@ h1 {
 ================================================*/
 
 #top-bottom .bt, #top-bottom .bt div, #top-bottom .bb, #top-bottom .bb div {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/header-box.png);
+	background-image: url(/images/header-box.png);
 }
 
 /* Wrapper for the content. Use it to set the background colour and insert some padding between the borders and the content. */
 #top-bottom .i3 {
-	background: #8BADE1 url(http://imagezoom.yellowgorilla.net/images/header-back.png) top repeat-x;
+	background: #8BADE1 url(/images/header-back.png) top repeat-x;
 	display: block;
 	height: 5.3em;
 }
@@ -428,34 +329,10 @@ h1 {
 }
 
 #top-bottom .i2 {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/header-border.png);
+	background-image: url(/images/header-border.png);
 }
 
 /* CSS for the top-bottom box ends here
-================================================*/
-
-/* CSS for the search box starts here
-================================================*/
-
-#searchbox .bb, #searchbox .bb div {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/search-box.png);
-}
-
-/* Wrapper for the content. Use it to set the background colour and insert some padding between the borders and the content. */
-#searchbox .i3 {
-	background: transparent url(http://imagezoom.yellowgorilla.net/images/search-back.png) right repeat-y;
-	display: block;
-}
-
-#searchbox .i1 {
-	border-left: solid 1px #C0C0C0;
-}
-
-#searchbox .i2 {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/search-border.png);
-}
-
-/* CSS for the search box ends here
 ================================================*/
 
 /* CSS for the content-area box starts here
@@ -465,7 +342,7 @@ h1 {
 }
 
 #content-area .bt, #content-area .bt div, #content-area .bb, #content-area .bb div {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/content-box.png);
+	background-image: url(/images/content-box.png);
 }
 
 /* Wrapper for the content. Use it to set the background colour and insert some padding between the borders and the content. */
@@ -491,12 +368,12 @@ h1 {
 ================================================*/
 
 .moduletop, .moduletop div, .modulebottom, .modulebottom div {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/search-box.png);
+	background-image: url(/images/search-box.png);
 }
 
 /* Wrapper for the content. Use it to set the background colour and insert some padding between the borders and the content. */
 .modulemiddle {
-	background: transparent url(http://imagezoom.yellowgorilla.net/images/search-back.png) right repeat-y;
+	background: transparent url(/images/search-back.png) right repeat-y;
 	display: block;
 	padding: 0 0 0.2em 0;
 }
@@ -506,7 +383,7 @@ h1 {
 }
 
 .moduleright {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/search-border.png);
+	background-image: url(/images/search-border.png);
 }
 
 /* CSS for the module box ends here
@@ -517,12 +394,12 @@ h1 {
 ================================================*/
 
 #install .bt, #install .bt div, #install .bb, #install .bb div {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/install-box.png);
+	background-image: url(/images/install-box.png);
 }
 
 /* Wrapper for the content. Use it to set the background colour and insert some padding between the borders and the content. */
 #install .i3 {
-	background: #92E874 url(http://imagezoom.yellowgorilla.net/images/install-back.png) top repeat-x;
+	background: #92E874 url(/images/install-back.png) top repeat-x;
 	display: block;
 	padding: 0;
 }
@@ -532,7 +409,7 @@ h1 {
 }
 
 #install .i2 {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/install-border.png);
+	background-image: url(/images/install-border.png);
 	padding-right: 4px;
 	border: none;
 }
@@ -540,97 +417,84 @@ h1 {
 /* CSS for the install box ends here
 ================================================*/
 
-/* CSS for the search box starts here
-================================================*/
-
-#topmenu .bb, #topmenu .bb div {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/install-box.png);
-}
-
-/* Wrapper for the content. Use it to set the background colour and insert some padding between the borders and the content. */
-#topmenu .i3 {
-	background: #92E874 url(http://imagezoom.yellowgorilla.net/images/install-back.png) bottom repeat-x;
-	display: block;
+/* The page is 58em wide at most and narrows with the window. */
+html body {
 	text-align: center;
-        font-size: 0.7em;
+	background: #ffffff url(/images/back_htmltop.gif) repeat-x top;
 }
 
-#topmenu .i1 {
-	border-left: solid 1px #7ACA5E;
+#pagearea {
+	max-width: 58em;
+	padding: 2em 0.5em 0;
 }
 
-#topmenu .i2 {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/search-border.png);
+#content img {
+	max-width: 100%;
+	height: auto !important;
+	box-sizing: border-box;
 }
 
-/* CSS for the search box ends here
-================================================*/
-
-
-#topmenu{
-	padding: 0em;
-	margin: 0;
-	float: right;
-
+#content a {
+	overflow-wrap: anywhere;
 }
 
-#topmenu a {
-	display:block;
-
-}
-.menuBlog {
-	width: 2.8em;
-}
-
-.menuImageZoom {
-	width: 6.2em;
+/* The menu sits over the right of the content box, so a short page must still be
+   as tall as the menu. */
+@media (min-width: 641px) {
+	#content {
+		min-height: 37em;
+	}
 }
 
-.googleforum {
-	text-align: center;
-}
+@media (max-width: 640px) {
+	#top-logo {
+		width: auto;
+		float: none;
+		height: auto;
+	}
 
-/* CSS for the search box starts here
-================================================*/
+	#top-bottom .i3 {
+		height: auto;
+		min-height: 5.3em;
+		overflow: hidden;
+	}
 
-.topmenubb, .topmenubb div {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/install-box.png);
-}
+	.img_logo {
+		width: 4em !important;
+		height: 4em !important;
+	}
 
-/* Wrapper for the content. Use it to set the background colour and insert some padding between the borders and the content. */
-.topmenui3 {
-	background: #92E874 url(http://imagezoom.yellowgorilla.net/images/install-back.png) bottom repeat-x;
-	display: block;
-	text-align: center;
-        font-size: 0.7em;
-}
+	#menucol {
+		position: static;
+		float: none;
+		width: auto;
+	}
 
-.topmenui1 {
-	border-left: solid 1px #7ACA5E;
-}
+	#content-area {
+		margin-right: 0;
+	}
 
-.topmenui2 {
-	background-image: url(http://imagezoom.yellowgorilla.net/images/search-border.png);
-}
+	#content-area .i3 {
+		padding: 1em;
+	}
 
-/* CSS for the search box ends here
-================================================*/
+	#content {
+		font-size: 0.85em;
+	}
 
+	#content .image-inline {
+		float: none;
+		margin: 1em 0;
+	}
 
-.menuBlog, .menuImageZoom {
-	padding: 0em;
-	margin: 0;
-	float: right;
+	#content table,
+	#content tbody,
+	#content tr,
+	#content td {
+		display: block;
+	}
 
-}
-
-.menuBlog a, .menuImageZoom a {
-	display:block;
-}
-.menuBlog {
-	width: 2.8em;
-}
-
-.menuImageZoom {
-	width: 6.2em;
+	#content td {
+		padding: 0.3em 0;
+	}
 }

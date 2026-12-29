@@ -1,0 +1,6 @@
+{#- The "Added since" blocks of earlier releases; see versionHistory in eleventy.config.js. #}
+{%- set history = collections.releases | versionHistory({ version: version, history_includes_own: history_includes_own }) %}
+{%- for entry in history %}
+<h5>Added since {{ entry.since }}</h5>
+{{ entry.changes | safe }}
+{%- endfor %}

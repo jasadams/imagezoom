@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Archives
+heading: All Releases
+menu: archives
+permalink: archives/index.php
+---
+<p>Here you will find all previous releases of Image Zoom. These entries are provided for your interest only.</p>
+<p><strong>CAUTION:</strong> Older versions of image zoom are not supported and may harm your Firefox / Thunderbird profile. Use them at your own risk</p>
+<div class="archive-content">
+  <ul class="archive-list">
+    {%- for release in collections.releases | reverse %}
+    <li class="archive-list-item"><a href="/archives/{{ release.data.address }}.php">Version {{ release.data.version }}</a></li>
+    {%- endfor %}
+  </ul>
+</div>
