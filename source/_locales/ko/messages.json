@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "버전"
+  },
+  "createdBy": {
+    "message": "만든이"
+  },
+  "help": {
+    "message": "도움말 페이지"
+  },
+  "customZoomTitle": {
+    "message": "배율 설정"
+  },
+  "customZoomPrompt": {
+    "message": "그림의 배율"
+  },
+  "customDimTitle": {
+    "message": "크기 설정"
+  },
+  "customDimWidth": {
+    "message": "너비:"
+  },
+  "customDimHeight": {
+    "message": "높이:"
+  },
+  "customDimAspect": {
+    "message": "가로 세로 비율 유지"
+  },
+  "optionsTitle": {
+    "message": "설정"
+  },
+  "optZoomValue": {
+    "message": "확대/축소 비율"
+  },
+  "optScrollValue": {
+    "message": "한번 스크롤할 때 확대/축소할 양"
+  },
+  "optScrollMode": {
+    "message": "스크롤 방식"
+  },
+  "optScrollRelative": {
+    "message": "상대 스크롤"
+  },
+  "optScrollAbsolute": {
+    "message": "절대 스크롤"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "그림 확대 설정"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "그림 문맥 메뉴에서 보여줄 항목을 선택"
+  },
+  "optContextMenu": {
+    "message": "문맥 메뉴 항목"
+  },
+  "optReverseScroll": {
+    "message": "스크롤 반전"
+  },
+  "optAutoCenter": {
+    "message": "창 크기에 맞추기를 사용했을 때 정중앙에 그림 놓기"
+  },
+  "optTriggerBefore": {
+    "message": "마우스의"
+  },
+  "optTriggerAfter": {
+    "message": "버튼을 누르고 있을 때 아래의 기능을 사용"
+  },
+  "optFitButton": {
+    "message": "창 크기에 맞추기 버튼"
+  },
+  "optResetButton": {
+    "message": "그림 초기화 버튼"
+  },
+  "optDisabled": {
+    "message": "사용 안 함"
+  },
+  "optLeft": {
+    "message": "왼쪽"
+  },
+  "optMiddle": {
+    "message": "가운데"
+  },
+  "optRight": {
+    "message": "오른쪽"
+  },
+  "optUseMouse": {
+    "message": "마우스 동작 사용"
+  },
+  "optToggleFitReset": {
+    "message": "그림을 창 크기에 맞추기/초기화"
+  },
+  "menu_zoomImage": {
+    "message": "그림 확대"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ 확대"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= 원래 크기"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- 축소"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "배율 바꾸기"
+  },
+  "menu_customDim": {
+    "message": "크기 바꾸기"
+  },
+  "menu_imageFit": {
+    "message": "창 크기에 맞추기"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "그림 회전"
+  },
+  "menu_rotateImage_key": {
+    "message": "R"
+  },
+  "menu_rotateRight": {
+    "message": "오른쪽으로 돌리기"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "왼쪽으로 돌리기"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotate180": {
+    "message": "180° 돌리기"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "회전 취소"
+  },
+  "menu_rotateReset_key": {
+    "message": "S"
+  },
+  "description": {
+    "message": "그림을 확대하는 기능을 추가합니다."
+  },
+  "mouseError": {
+    "message": "마우스 버튼을 중복해서 사용하고 있습니다.\n마우스 동작에 사용할 마우스 버튼은 반드시 각각 다르게 설정해야 합니다."
+  },
+  "statusWidth": {
+    "message": "너비"
+  },
+  "statusHeight": {
+    "message": "높이"
+  },
+  "statusRotate": {
+    "message": "회전"
+  }
+}

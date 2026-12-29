@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Image Zoom</title>
+  <link rel="stylesheet" href="../page.css">
+  <link rel="stylesheet" href="dialog.css">
+</head>
+<body>
+  <form id="zoom" hidden>
+    <label><span data-i18n="customZoomPrompt"></span> <input id="percent" type="number" min="1" required> %</label>
+    <button>OK</button>
+  </form>
+  <form id="dimension" hidden>
+    <label><span data-i18n="customDimWidth"></span> <input id="width" type="number" min="1" required></label>
+    <label><span data-i18n="customDimHeight"></span> <input id="height" type="number" min="1" required></label>
+    <label class="wide"><input id="aspect" type="checkbox" checked> <span data-i18n="customDimAspect"></span></label>
+    <button>OK</button>
+  </form>
+  <script src="../translate.js"></script>
+  <script src="dialog.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Верзија"
+  },
+  "createdBy": {
+    "message": "Создадена од"
+  },
+  "help": {
+    "message": "Помош (на англиски)"
+  },
+  "customZoomTitle": {
+    "message": "Степен на зголемување"
+  },
+  "customZoomPrompt": {
+    "message": "Внесете степен на зголемување"
+  },
+  "customDimTitle": {
+    "message": "Димензии"
+  },
+  "customDimWidth": {
+    "message": "Ширина:"
+  },
+  "customDimHeight": {
+    "message": "Висина:"
+  },
+  "customDimAspect": {
+    "message": "Задржи го соодносот"
+  },
+  "optionsTitle": {
+    "message": "Подесувања"
+  },
+  "optZoomValue": {
+    "message": "Степен на зголемување/намалување"
+  },
+  "optScrollValue": {
+    "message": "Степен на зголемување на тркалото на глувчето"
+  },
+  "optScrollMode": {
+    "message": "Начин за тркалање"
+  },
+  "optScrollRelative": {
+    "message": "релативен"
+  },
+  "optScrollAbsolute": {
+    "message": "апсолутен"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Засебни подесувања за зголемување"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Проверете ги деловите што ќе се појавуваат во контекстното мени."
+  },
+  "optContextMenu": {
+    "message": "Делови на контекстното мени"
+  },
+  "optReverseScroll": {
+    "message": "Обратно вртење (напред)"
+  },
+  "optAutoCenter": {
+    "message": "Центрирај ја сликата при прилагодување"
+  },
+  "optTriggerBefore": {
+    "message": "Пристапи им на дејствата држејќи го"
+  },
+  "optTriggerAfter": {
+    "message": "-то копче на глувчето."
+  },
+  "optFitButton": {
+    "message": "Копче за прилагодување на сликата"
+  },
+  "optResetButton": {
+    "message": "Копче за враќање во основната состојба"
+  },
+  "optDisabled": {
+    "message": "Оневозможено"
+  },
+  "optLeft": {
+    "message": "лево"
+  },
+  "optMiddle": {
+    "message": "средно"
+  },
+  "optRight": {
+    "message": "десно"
+  },
+  "optUseMouse": {
+    "message": "Употребувај ги дејствата на глувчето"
+  },
+  "optToggleFitReset": {
+    "message": "Смени „Вклопена слика“/„Врати почетни вредности“"
+  },
+  "menu_zoomImage": {
+    "message": "Големина на сликата"
+  },
+  "menu_zoomImage_key": {
+    "message": "г"
+  },
+  "menu_zoomIn": {
+    "message": "Зголеми (+)"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "Врати на старо (=)"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "Намали (-)"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Степен на зголемување"
+  },
+  "menu_customDim": {
+    "message": "Димензии"
+  },
+  "menu_imageFit": {
+    "message": "Прилагоди ја сликата"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Ротирај ја сликата"
+  },
+  "menu_rotateImage_key": {
+    "message": "Р"
+  },
+  "menu_rotateRight": {
+    "message": "Ротирај Десно"
+  },
+  "menu_rotateRight_key": {
+    "message": "Д"
+  },
+  "menu_rotateLeft": {
+    "message": "Ротирај Лево"
+  },
+  "menu_rotateLeft_key": {
+    "message": "Л"
+  },
+  "menu_rotate180": {
+    "message": "Ротирај 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Ресетирај го Ротирањето"
+  },
+  "menu_rotateReset_key": {
+    "message": "с"
+  },
+  "description": {
+    "message": "Додава можност за зголемување на слики"
+  },
+  "mouseError": {
+    "message": "Повеќе дејства се доделени на само едно копче од глувчето.\nСменете ги подесувањата, така што за секое копче да соодветствува најмногу едно дејство."
+  },
+  "statusWidth": {
+    "message": "Ширина"
+  },
+  "statusHeight": {
+    "message": "Висина"
+  },
+  "statusRotate": {
+    "message": "Ротирај"
+  }
+}

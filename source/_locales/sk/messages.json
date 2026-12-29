@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Verzia"
+  },
+  "createdBy": {
+    "message": "Vytvoril"
+  },
+  "help": {
+    "message": "Pomoc"
+  },
+  "customZoomTitle": {
+    "message": "Vlastný pomer strán"
+  },
+  "customZoomPrompt": {
+    "message": "Zadajte pomer"
+  },
+  "customDimTitle": {
+    "message": "Vlastný rozmer"
+  },
+  "customDimWidth": {
+    "message": "Šírka:"
+  },
+  "customDimHeight": {
+    "message": "Výška:"
+  },
+  "customDimAspect": {
+    "message": "Zachovať pomer strán"
+  },
+  "optionsTitle": {
+    "message": "Možnosti"
+  },
+  "optZoomValue": {
+    "message": "Pomer strán"
+  },
+  "optScrollValue": {
+    "message": "Prírastok pri zmene veľkosti"
+  },
+  "optScrollMode": {
+    "message": "Režim rolovania"
+  },
+  "optScrollRelative": {
+    "message": "Relatívne"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolútne"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Osobné nastavenie rozmerov"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Zvoľte položky, ktoré chcete zobrazovať v kontextovej ponuke"
+  },
+  "optContextMenu": {
+    "message": "Kontextová ponuka"
+  },
+  "optReverseScroll": {
+    "message": "Obrátiť zväčšovanie/zmenšovanie"
+  },
+  "optAutoCenter": {
+    "message": "Vycentrovať obrázky pri prispôsobení obrazovke"
+  },
+  "optTriggerBefore": {
+    "message": "Prístup ku gestám držaním"
+  },
+  "optTriggerAfter": {
+    "message": "tlačidla myši."
+  },
+  "optFitButton": {
+    "message": "Prispôsobiť obrázok stlačením tlačidla:"
+  },
+  "optResetButton": {
+    "message": "Obnoviť obrázok stlačením tlačidla :"
+  },
+  "optDisabled": {
+    "message": "zakázané"
+  },
+  "optLeft": {
+    "message": "ľavého"
+  },
+  "optMiddle": {
+    "message": "stredného"
+  },
+  "optRight": {
+    "message": "pravého"
+  },
+  "optUseMouse": {
+    "message": "Používať gestá myši"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "Zväčšiť obrázok"
+  },
+  "menu_zoomImage_key": {
+    "message": "v"
+  },
+  "menu_zoomIn": {
+    "message": "+ Zväčšiť"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Pôvodné"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Zmenšiť"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Vlastný pomer strán"
+  },
+  "menu_customDim": {
+    "message": "Vlastné rozmery strán"
+  },
+  "menu_imageFit": {
+    "message": "Prispôsobiť oknu"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_rotateImage_key": {
+    "message": "R"
+  },
+  "menu_rotateRight": {
+    "message": "Rotate Right"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Rotate Left"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotate180": {
+    "message": "Rotate 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Rotate Reset"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Zväčšuje/zmenšuje obrázky na stránkach"
+  },
+  "mouseError": {
+    "message": "Použité duplicitné tlačidlo myši!\nSkontrolujte prosím, či každé gesto má svoje vlastné tlačidlo myši."
+  },
+  "statusWidth": {
+    "message": "Šírka"
+  },
+  "statusHeight": {
+    "message": "Výška"
+  },
+  "statusRotate": {
+    "message": "Rotate"
+  }
+}

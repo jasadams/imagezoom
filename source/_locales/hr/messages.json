@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Verzija"
+  },
+  "createdBy": {
+    "message": "Autor:"
+  },
+  "help": {
+    "message": "Pomoć"
+  },
+  "customZoomTitle": {
+    "message": "Definiraj Zoom"
+  },
+  "customZoomPrompt": {
+    "message": "Upiši postotak uvećanja"
+  },
+  "customDimTitle": {
+    "message": "Custom Dimension"
+  },
+  "customDimWidth": {
+    "message": "Širina:"
+  },
+  "customDimHeight": {
+    "message": "Visina:"
+  },
+  "customDimAspect": {
+    "message": "Maintain Aspect Ratio"
+  },
+  "optionsTitle": {
+    "message": "Postavke"
+  },
+  "optZoomValue": {
+    "message": "Zoom In/Out Factor"
+  },
+  "optScrollValue": {
+    "message": "Scroll Zoom Increments"
+  },
+  "optScrollMode": {
+    "message": "Scroll Mode"
+  },
+  "optScrollRelative": {
+    "message": "Relative"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolute"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Individual Zoom Options"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Check the items that you want to be displayed in the Image Context Menu"
+  },
+  "optContextMenu": {
+    "message": "Context Menu Items"
+  },
+  "optReverseScroll": {
+    "message": "Reverse Scroll"
+  },
+  "optAutoCenter": {
+    "message": "Auto Center Images when using Image Fit"
+  },
+  "optTriggerBefore": {
+    "message": "Access functions by holding down the"
+  },
+  "optTriggerAfter": {
+    "message": "mouse button."
+  },
+  "optFitButton": {
+    "message": "Image Fit Button"
+  },
+  "optResetButton": {
+    "message": "Image Reset Button"
+  },
+  "optDisabled": {
+    "message": "Isključen"
+  },
+  "optLeft": {
+    "message": "Lijevo"
+  },
+  "optMiddle": {
+    "message": "Sredina"
+  },
+  "optRight": {
+    "message": "Desno"
+  },
+  "optUseMouse": {
+    "message": "Koristi funkcije miša"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "Zoom Image"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Povećaj"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Zoom Reset"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Smanji"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Custom Zoom"
+  },
+  "menu_customDim": {
+    "message": "Custom Dimensions"
+  },
+  "menu_imageFit": {
+    "message": "Image Fit"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_rotateImage_key": {
+    "message": "R"
+  },
+  "menu_rotateRight": {
+    "message": "Zakreni udesno"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Zakreni ulijevo"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotate180": {
+    "message": "Rotate 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Rotate Reset"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Dodaje mogućnost uvećanja slika"
+  },
+  "mouseError": {
+    "message": "Ista tipka miša se već koristi\nMolim provjerite da li ste namjestili različite tipke miša za pojedine funkcije."
+  },
+  "statusWidth": {
+    "message": "Širina"
+  },
+  "statusHeight": {
+    "message": "Visina"
+  },
+  "statusRotate": {
+    "message": "Zakreni"
+  }
+}

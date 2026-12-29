@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "createdBy": {
+    "message": "Skapad av"
+  },
+  "help": {
+    "message": "Hjälpsida"
+  },
+  "customZoomTitle": {
+    "message": "Valfri zoom"
+  },
+  "customZoomPrompt": {
+    "message": "Ange zoomfaktor"
+  },
+  "customDimTitle": {
+    "message": "Egen storlek"
+  },
+  "customDimWidth": {
+    "message": "Bredd:"
+  },
+  "customDimHeight": {
+    "message": "Höjd:"
+  },
+  "customDimAspect": {
+    "message": "Behåll bredd/höjdförhållande"
+  },
+  "optionsTitle": {
+    "message": "Inställningar"
+  },
+  "optZoomValue": {
+    "message": "Zooma in/ut-faktor"
+  },
+  "optScrollValue": {
+    "message": "Rulla zoomförändringar"
+  },
+  "optScrollMode": {
+    "message": "Rullmetod"
+  },
+  "optScrollRelative": {
+    "message": "Relativ"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolut"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Individuella zoomalternativ"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Kryssa i rutorna för de objekt som ska visas i menyn för högerklick på en bild"
+  },
+  "optContextMenu": {
+    "message": "Komponenter i högerklicksmeny"
+  },
+  "optReverseScroll": {
+    "message": "Omvänd rullning"
+  },
+  "optAutoCenter": {
+    "message": "Centrera bilder automatisk när Bildanpassning används"
+  },
+  "optTriggerBefore": {
+    "message": "Använd funktioner genom att hålla nere den"
+  },
+  "optTriggerAfter": {
+    "message": "musknappen."
+  },
+  "optFitButton": {
+    "message": "Knapp för Bildanpassning"
+  },
+  "optResetButton": {
+    "message": "Knapp för bildåterställning"
+  },
+  "optDisabled": {
+    "message": "Avaktivera"
+  },
+  "optLeft": {
+    "message": "Vänster"
+  },
+  "optMiddle": {
+    "message": "Mitten"
+  },
+  "optRight": {
+    "message": "Höger"
+  },
+  "optUseMouse": {
+    "message": "Använd musfunktioner"
+  },
+  "optToggleFitReset": {
+    "message": "Slå på/av bildanpassning/återställning"
+  },
+  "menu_zoomImage": {
+    "message": "Zooma bild"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Zooma in"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Nollställ zoom"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Zooma ut"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Egen zoom"
+  },
+  "menu_customDim": {
+    "message": "Egen storlek"
+  },
+  "menu_imageFit": {
+    "message": "Bildanpassning"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_rotateImage_key": {
+    "message": "R"
+  },
+  "menu_rotateRight": {
+    "message": "Rotera höger"
+  },
+  "menu_rotateRight_key": {
+    "message": "ö"
+  },
+  "menu_rotateLeft": {
+    "message": "Rotera vänster"
+  },
+  "menu_rotateLeft_key": {
+    "message": "ä"
+  },
+  "menu_rotate180": {
+    "message": "Rotera 180&#xB0;"
+  },
+  "menu_rotate180_key": {
+    "message": "8"
+  },
+  "menu_rotateReset": {
+    "message": "Återställ rotering"
+  },
+  "menu_rotateReset_key": {
+    "message": "Å"
+  },
+  "description": {
+    "message": "Lägger till zoomfunktion till bilder"
+  },
+  "mouseError": {
+    "message": "Dubbel användning av en och samma musknapp\nKontrollera inställningarna så att musfunktionerna använder OLIKA musknappar."
+  },
+  "statusWidth": {
+    "message": "Bredd"
+  },
+  "statusHeight": {
+    "message": "Höjd"
+  },
+  "statusRotate": {
+    "message": "Rotera"
+  }
+}

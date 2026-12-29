@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Versão"
+  },
+  "createdBy": {
+    "message": "Criado por"
+  },
+  "help": {
+    "message": "Página de Ajuda"
+  },
+  "customZoomTitle": {
+    "message": "Zoom personalizado"
+  },
+  "customZoomPrompt": {
+    "message": "Entre com o fator de Zoom"
+  },
+  "customDimTitle": {
+    "message": "Dimensões personalizadas"
+  },
+  "customDimWidth": {
+    "message": "Largura:"
+  },
+  "customDimHeight": {
+    "message": "Altura:"
+  },
+  "customDimAspect": {
+    "message": "Manter Proporções"
+  },
+  "optionsTitle": {
+    "message": "Preferências"
+  },
+  "optZoomValue": {
+    "message": "Fator de Zoom In/Out"
+  },
+  "optScrollValue": {
+    "message": "Incremento da rolagem do Zoom"
+  },
+  "optScrollMode": {
+    "message": "Scroll Mode"
+  },
+  "optScrollRelative": {
+    "message": "Relative"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolute"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Opções de Zoom individual"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Marque os itens que você deseja exibir no Menu de Contexto"
+  },
+  "optContextMenu": {
+    "message": "Itens do Menu de Contexo"
+  },
+  "optReverseScroll": {
+    "message": "Rolagem Reversa"
+  },
+  "optAutoCenter": {
+    "message": "Auto Centralizar quando usar o Ajuste de Imagem na Tela"
+  },
+  "optTriggerBefore": {
+    "message": "Acessar funções segurando o botão"
+  },
+  "optTriggerAfter": {
+    "message": "do mouse."
+  },
+  "optFitButton": {
+    "message": "Botão para Ajustar Imagem na Tela"
+  },
+  "optResetButton": {
+    "message": "Botão para Tamanho Original da Imagem"
+  },
+  "optDisabled": {
+    "message": "Desativado"
+  },
+  "optLeft": {
+    "message": "Esquerdo"
+  },
+  "optMiddle": {
+    "message": "do Meio"
+  },
+  "optRight": {
+    "message": "Direito"
+  },
+  "optUseMouse": {
+    "message": "Usar Funções do Mouse"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "Zoom Image"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Zoom In"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Tamanho Original"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Zoom Out"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Zoom personalizado"
+  },
+  "menu_customDim": {
+    "message": "Dimensões personalizadas"
+  },
+  "menu_imageFit": {
+    "message": "Ajustar Imagem"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_rotateImage_key": {
+    "message": "R"
+  },
+  "menu_rotateRight": {
+    "message": "Rotacionar à direita"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Rotacionar à esquerda"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotate180": {
+    "message": "Rotacionar 180&#xB0;"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Reiniciar Rotacionamento"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Adiciona a funcionalidade de zoom para imagens"
+  },
+  "mouseError": {
+    "message": "Função do Botão do Mouse Duplicada\nPor favor certifique-se de selecionar botões diferentes do mouse para função."
+  },
+  "statusWidth": {
+    "message": "Largura"
+  },
+  "statusHeight": {
+    "message": "Altura"
+  },
+  "statusRotate": {
+    "message": "Rotacionar"
+  }
+}

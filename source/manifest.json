@@ -1,0 +1,29 @@
+{
+  "manifest_version": 2,
+  "name": "__MSG_name__",
+  "description": "__MSG_description__",
+  "version": "0.7.0",
+  "author": "Jason Adams",
+  "homepage_url": "https://imagezoom.yellowgorilla.net/",
+  "default_locale": "en",
+  "icons": { "32": "icons/imagezoom.png" },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{1A2D0EC4-75F5-4c91-89C4-3656F6E44B68}",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "permissions": ["<all_urls>", "browserSettings", "menus", "storage"],
+  "background": { "scripts": ["settings.js", "background.js"] },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_start",
+      "js": ["settings.js", "content/izimage.js", "content/status.js", "content/content.js"]
+    }
+  ],
+  "options_ui": { "page": "options/options.html", "open_in_tab": true }
+}

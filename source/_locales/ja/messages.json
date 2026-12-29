@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "バージョン"
+  },
+  "createdBy": {
+    "message": "作成者"
+  },
+  "help": {
+    "message": "ヘルプを表示"
+  },
+  "customZoomTitle": {
+    "message": "画像の拡大/縮小"
+  },
+  "customZoomPrompt": {
+    "message": "画像の拡大/縮小率(%)を入力"
+  },
+  "customDimTitle": {
+    "message": "画像のサイズを入力"
+  },
+  "customDimWidth": {
+    "message": "横幅:"
+  },
+  "customDimHeight": {
+    "message": "高さ:"
+  },
+  "customDimAspect": {
+    "message": "縦横比の保持"
+  },
+  "optionsTitle": {
+    "message": "設定"
+  },
+  "optZoomValue": {
+    "message": "1回に行う 拡大/縮小 の量"
+  },
+  "optScrollValue": {
+    "message": "ホイールの1目盛りで 拡大/縮小 する量"
+  },
+  "optScrollMode": {
+    "message": "スクロール"
+  },
+  "optScrollRelative": {
+    "message": "相対距離"
+  },
+  "optScrollAbsolute": {
+    "message": "絶対距離"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "画像の拡大 オプション"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "コンテキストメニューに表示する項目の選択"
+  },
+  "optContextMenu": {
+    "message": "コンテキストメニューの項目"
+  },
+  "optReverseScroll": {
+    "message": "スクロールの反転"
+  },
+  "optAutoCenter": {
+    "message": "ウィンドウに合わせて表示するさいに自動的に中央に寄せる"
+  },
+  "optTriggerBefore": {
+    "message": "マウスの"
+  },
+  "optTriggerAfter": {
+    "message": "ボタンを押しっぱなしにしている時に下記の機能を実行する。"
+  },
+  "optFitButton": {
+    "message": "画像をウィンドウに合わせる"
+  },
+  "optResetButton": {
+    "message": "画像を元の大きさに戻す"
+  },
+  "optDisabled": {
+    "message": "使用しない"
+  },
+  "optLeft": {
+    "message": "左"
+  },
+  "optMiddle": {
+    "message": "センター"
+  },
+  "optRight": {
+    "message": "右"
+  },
+  "optUseMouse": {
+    "message": "マウスジェスチャーを使用する"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "画像の大きさ"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ 拡大"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= 元の大きさ"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- 縮小"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "数値を入力して拡大/縮小"
+  },
+  "menu_customDim": {
+    "message": "数値を入力してサイズの変更"
+  },
+  "menu_imageFit": {
+    "message": "ウィンドウに合わせる"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "画像の回転"
+  },
+  "menu_rotateImage_key": {
+    "message": "R"
+  },
+  "menu_rotateRight": {
+    "message": "右方向へ回転"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "左方向へ回転"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotate180": {
+    "message": "180° 回転"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "回転をリセット"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "画像に拡大機能を追加します"
+  },
+  "mouseError": {
+    "message": "マウスのボタンが重複して割り当てられています。マウスジェスチャーの各機能に割り当てるマウスのボタンは必ず異なるように選択してください。"
+  },
+  "statusWidth": {
+    "message": "横幅"
+  },
+  "statusHeight": {
+    "message": "高さ"
+  },
+  "statusRotate": {
+    "message": "回転"
+  }
+}

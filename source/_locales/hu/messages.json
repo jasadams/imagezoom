@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "verzió"
+  },
+  "createdBy": {
+    "message": "Készítő:"
+  },
+  "help": {
+    "message": "Image Zoom honlapja"
+  },
+  "customZoomTitle": {
+    "message": "Egyedi nagyítás"
+  },
+  "customZoomPrompt": {
+    "message": "A nagyítás mértéke"
+  },
+  "customDimTitle": {
+    "message": "Egyedi dimenzió"
+  },
+  "customDimWidth": {
+    "message": "Szélesség:"
+  },
+  "customDimHeight": {
+    "message": "Magasság:"
+  },
+  "customDimAspect": {
+    "message": "Oldalarány megtartása"
+  },
+  "optionsTitle": {
+    "message": "Beállítások"
+  },
+  "optZoomValue": {
+    "message": "A képátméretezés léptéke"
+  },
+  "optScrollValue": {
+    "message": "Egérgörgővel való nagyítás"
+  },
+  "optScrollMode": {
+    "message": "Görgetési mód"
+  },
+  "optScrollRelative": {
+    "message": "Relatív"
+  },
+  "optScrollAbsolute": {
+    "message": "Abszolút"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Képek egyedi átméretezése"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Ellenőrizze, hogy melyik menüelemeket akarja megjeleníteni!"
+  },
+  "optContextMenu": {
+    "message": "Helyzetérzékeny menü"
+  },
+  "optReverseScroll": {
+    "message": "Visszafelé görgetés"
+  },
+  "optAutoCenter": {
+    "message": "A kép automatikus középre igazítás az ablakhoz méretezéskor."
+  },
+  "optTriggerBefore": {
+    "message": "Az egérfunkciók elérése, ha a"
+  },
+  "optTriggerAfter": {
+    "message": "egérgomb nyomva van."
+  },
+  "optFitButton": {
+    "message": "Kép ablakhoz méretezése"
+  },
+  "optResetButton": {
+    "message": "Eredeti méret"
+  },
+  "optDisabled": {
+    "message": "Tiltva"
+  },
+  "optLeft": {
+    "message": "Bal"
+  },
+  "optMiddle": {
+    "message": "Középső"
+  },
+  "optRight": {
+    "message": "Jobb"
+  },
+  "optUseMouse": {
+    "message": "Képek átméretezése egérrel"
+  },
+  "optToggleFitReset": {
+    "message": "Ablakhoz méretezés kapcsoló"
+  },
+  "menu_zoomImage": {
+    "message": "Kép átméretezése"
+  },
+  "menu_zoomImage_key": {
+    "message": "á"
+  },
+  "menu_zoomIn": {
+    "message": "+ Kép nagyítása"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Eredeti méret"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Kép kicsinyítése"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Egyedi nagyítás"
+  },
+  "menu_customDim": {
+    "message": "Egyedi méret"
+  },
+  "menu_imageFit": {
+    "message": "Ablakhoz méretezés"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Kép forgatása"
+  },
+  "menu_rotateImage_key": {
+    "message": "f"
+  },
+  "menu_rotateRight": {
+    "message": "Forgatás jobbra"
+  },
+  "menu_rotateRight_key": {
+    "message": "j"
+  },
+  "menu_rotateLeft": {
+    "message": "Forgatás balra"
+  },
+  "menu_rotateLeft_key": {
+    "message": "b"
+  },
+  "menu_rotate180": {
+    "message": "Fejjel lefelé"
+  },
+  "menu_rotate180_key": {
+    "message": "F"
+  },
+  "menu_rotateReset": {
+    "message": "Alapállapot"
+  },
+  "menu_rotateReset_key": {
+    "message": "A"
+  },
+  "description": {
+    "message": "Képek átméretezése menüből."
+  },
+  "mouseError": {
+    "message": "Azonos egérgombokat adott meg!\nMinden egérfunkcióhoz különböző beállításokat adjon meg!"
+  },
+  "statusWidth": {
+    "message": "Szélesség"
+  },
+  "statusHeight": {
+    "message": "Magasság"
+  },
+  "statusRotate": {
+    "message": "Forgatás"
+  }
+}

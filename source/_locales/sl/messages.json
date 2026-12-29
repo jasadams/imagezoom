@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Povečava slike"
+  },
+  "versionLabel": {
+    "message": "Različica"
+  },
+  "createdBy": {
+    "message": "Avtor"
+  },
+  "help": {
+    "message": "Stran pomoči"
+  },
+  "customZoomTitle": {
+    "message": "Povečava po meri"
+  },
+  "customZoomPrompt": {
+    "message": "Vnesite odstotek povečave"
+  },
+  "customDimTitle": {
+    "message": "Mere povečave"
+  },
+  "customDimWidth": {
+    "message": "Širina:"
+  },
+  "customDimHeight": {
+    "message": "Višina:"
+  },
+  "customDimAspect": {
+    "message": "Ohrani razmerje stranic"
+  },
+  "optionsTitle": {
+    "message": "Možnosti"
+  },
+  "optZoomValue": {
+    "message": "Stopnja povečave/pomanjšave"
+  },
+  "optScrollValue": {
+    "message": "Korak povečave z vrtenjem koleščka"
+  },
+  "optScrollMode": {
+    "message": "Drsni način"
+  },
+  "optScrollRelative": {
+    "message": "Relativno"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolutno"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Možnosti posamezne povečave"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Označi možnosti, ki naj bodo prikazane v konteksnem meniju slike"
+  },
+  "optContextMenu": {
+    "message": "Možnosti kontekstnega menija"
+  },
+  "optReverseScroll": {
+    "message": "Drsenje naprej"
+  },
+  "optAutoCenter": {
+    "message": "Samodejno postavi slike na sredino pri povečavi Na velikost okna"
+  },
+  "optTriggerBefore": {
+    "message": "Omogoči opravila pri tiščanju"
+  },
+  "optTriggerAfter": {
+    "message": "miškinega gumba."
+  },
+  "optFitButton": {
+    "message": "Gumb Na velikost okna"
+  },
+  "optResetButton": {
+    "message": "Gumb Razveljavi"
+  },
+  "optDisabled": {
+    "message": "Onemogočeno"
+  },
+  "optLeft": {
+    "message": "Levi"
+  },
+  "optMiddle": {
+    "message": "Srednji"
+  },
+  "optRight": {
+    "message": "Desni"
+  },
+  "optUseMouse": {
+    "message": "Opravila z miško"
+  },
+  "optToggleFitReset": {
+    "message": "Preklopi Umeri sliko/Ponastavi"
+  },
+  "menu_zoomImage": {
+    "message": "Povečava"
+  },
+  "menu_zoomImage_key": {
+    "message": "E"
+  },
+  "menu_zoomIn": {
+    "message": "Povečaj (+)"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "Razveljavi (=)"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "Pomanjšaj (-)"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Odstotek ..."
+  },
+  "menu_customDim": {
+    "message": "Mere ..."
+  },
+  "menu_imageFit": {
+    "message": "Na velikost okna"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Zasukaj sliko"
+  },
+  "menu_rotateImage_key": {
+    "message": "k"
+  },
+  "menu_rotateRight": {
+    "message": "Zasukaj desno"
+  },
+  "menu_rotateRight_key": {
+    "message": "d"
+  },
+  "menu_rotateLeft": {
+    "message": "Zasukaj levo"
+  },
+  "menu_rotateLeft_key": {
+    "message": "l"
+  },
+  "menu_rotate180": {
+    "message": "Zasukaj za 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Ponastavi sukanje"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Omogoča povečavo slik"
+  },
+  "mouseError": {
+    "message": "Podvojena raba miškinega gumba\nIzberite drug miškin gumb za vsako od opravil z miško."
+  },
+  "statusWidth": {
+    "message": "Širina"
+  },
+  "statusHeight": {
+    "message": "Višina"
+  },
+  "statusRotate": {
+    "message": "Zasukaj"
+  }
+}

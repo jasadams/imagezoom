@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Увеличение на изображения"
+  },
+  "versionLabel": {
+    "message": "Версия"
+  },
+  "createdBy": {
+    "message": "Създадено от"
+  },
+  "help": {
+    "message": "Страница за помощ"
+  },
+  "customZoomTitle": {
+    "message": "Задаване на Увеличението"
+  },
+  "customZoomPrompt": {
+    "message": "Въведете коефициент на увеличение"
+  },
+  "customDimTitle": {
+    "message": "Височина:"
+  },
+  "customDimWidth": {
+    "message": "Ширина:"
+  },
+  "customDimHeight": {
+    "message": "Височина:"
+  },
+  "customDimAspect": {
+    "message": "Поддържани пропорции"
+  },
+  "optionsTitle": {
+    "message": "Предпочитания"
+  },
+  "optZoomValue": {
+    "message": "Коефициент на Приближаване/Отдалечаване"
+  },
+  "optScrollValue": {
+    "message": "Превъртай стъпките на увеличение"
+  },
+  "optScrollMode": {
+    "message": "Режим на превъртане"
+  },
+  "optScrollRelative": {
+    "message": "Относително"
+  },
+  "optScrollAbsolute": {
+    "message": "Абсолютно"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Индивидуални опции за увеличение"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Маркирайте елементите, които искате да бъдат показани в Контекстното меню на изображението"
+  },
+  "optContextMenu": {
+    "message": "Редове в Контекстното меню"
+  },
+  "optReverseScroll": {
+    "message": "Обратно превъртане"
+  },
+  "optAutoCenter": {
+    "message": "Автоматично центриране на изображението при използване на Побиране на изображението"
+  },
+  "optTriggerBefore": {
+    "message": "Достъп до функциите при натискане на"
+  },
+  "optTriggerAfter": {
+    "message": "бутон на мишката"
+  },
+  "optFitButton": {
+    "message": "Бутон за побиране на изображението"
+  },
+  "optResetButton": {
+    "message": "Бутон за нулиране на изображението"
+  },
+  "optDisabled": {
+    "message": "Изключен"
+  },
+  "optLeft": {
+    "message": "Ляво"
+  },
+  "optMiddle": {
+    "message": "Среден"
+  },
+  "optRight": {
+    "message": "Десен"
+  },
+  "optUseMouse": {
+    "message": "Използвай функциите на мишката"
+  },
+  "optToggleFitReset": {
+    "message": "Превключване на Запълвне на изображението/Нулиране"
+  },
+  "menu_zoomImage": {
+    "message": "Увеличи изображението"
+  },
+  "menu_zoomImage_key": {
+    "message": "з"
+  },
+  "menu_zoomIn": {
+    "message": "+Увеличение"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Нулиране на изображението"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Намаляване на изображението"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Задаване на Увеличение"
+  },
+  "menu_customDim": {
+    "message": "Задаване на Размери"
+  },
+  "menu_imageFit": {
+    "message": "Изпълване на изображението"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Завъртане на изображението"
+  },
+  "menu_rotateImage_key": {
+    "message": "Р"
+  },
+  "menu_rotateRight": {
+    "message": "Завъртане надясно"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Завъртане наляво"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotate180": {
+    "message": "Завъртане на 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Нулиране на завъртането"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Добавя увеличителна функционалност за изображенията"
+  },
+  "mouseError": {
+    "message": "Дублира използването на бутонa на мишката\nМоля, не забравяйте да изберете друг бутон на мишката за всяка функция на мишката."
+  },
+  "statusWidth": {
+    "message": "Ширина"
+  },
+  "statusHeight": {
+    "message": "Височина"
+  },
+  "statusRotate": {
+    "message": "Завъртане"
+  }
+}

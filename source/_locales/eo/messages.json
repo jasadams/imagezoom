@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Versio"
+  },
+  "createdBy": {
+    "message": "Kreita de"
+  },
+  "help": {
+    "message": "Helpopaĝo"
+  },
+  "customZoomTitle": {
+    "message": "Laŭvola zomo"
+  },
+  "customZoomPrompt": {
+    "message": "Entajpi zoman faktoron"
+  },
+  "customDimTitle": {
+    "message": "Laŭvola grandeco"
+  },
+  "customDimWidth": {
+    "message": "Larĝo:"
+  },
+  "customDimHeight": {
+    "message": "Alto:"
+  },
+  "customDimAspect": {
+    "message": "Konservi grandorejŝon"
+  },
+  "optionsTitle": {
+    "message": "Preferoj"
+  },
+  "optZoomValue": {
+    "message": "Zoma/Malzoma faktoro"
+  },
+  "optScrollValue": {
+    "message": "Krementaĵo de ruluma zomo"
+  },
+  "optScrollMode": {
+    "message": "Rulumreĝimo"
+  },
+  "optScrollRelative": {
+    "message": "Relativa"
+  },
+  "optScrollAbsolute": {
+    "message": "Absoluta"
+  },
+  "optRotateKeys": {
+    "message": "Turnada klavo"
+  },
+  "optRotateValue": {
+    "message": "Turnadaj angulaj alkrementoj"
+  },
+  "optSingleZoom": {
+    "message": "Individuaj zomopcioj"
+  },
+  "optMisc": {
+    "message": "Diversaj agordoj"
+  },
+  "optShowStatus": {
+    "message": "Montri staton de Image Zoom en statlinio"
+  },
+  "optContextDescription": {
+    "message": "Kontroli la enskribojn, kiujn vi volas vidigi en la kunteksta bildmenuo"
+  },
+  "optContextMenu": {
+    "message": "Enskriboj de kunteksta menuo"
+  },
+  "optReverseScroll": {
+    "message": "Reen rulumi"
+  },
+  "optAutoCenter": {
+    "message": "Aŭtomate centrigi bildojn per alĝustiga funkcio"
+  },
+  "optTriggerBefore": {
+    "message": "Atingi funkciojn per la"
+  },
+  "optTriggerAfter": {
+    "message": "musbutono."
+  },
+  "optFitButton": {
+    "message": "Bildalĝustiga butono"
+  },
+  "optResetButton": {
+    "message": "Butono 'Restaŭri bildon'"
+  },
+  "optDisabled": {
+    "message": "Malŝaltita"
+  },
+  "optLeft": {
+    "message": "maldekstra"
+  },
+  "optMiddle": {
+    "message": "meza"
+  },
+  "optRight": {
+    "message": "dekstra"
+  },
+  "optUseMouse": {
+    "message": "Uzi musfunkciojn"
+  },
+  "optToggleFitReset": {
+    "message": "Alternigi akomodi/restaŭri bildon"
+  },
+  "menu_zoomImage": {
+    "message": "Zomi bildon"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Zomi"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Originala grandeco"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Malzomi"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Propra zomo"
+  },
+  "menu_customDim": {
+    "message": "Propraj dimensioj"
+  },
+  "menu_imageFit": {
+    "message": "Akomodi bildon"
+  },
+  "menu_fitWidth": {
+    "message": "Adapti larĝecon"
+  },
+  "menu_rotateImage": {
+    "message": "Turni bildon"
+  },
+  "menu_rotateImage_key": {
+    "message": "T"
+  },
+  "menu_rotateRight": {
+    "message": "Turni dekstren"
+  },
+  "menu_rotateRight_key": {
+    "message": "D"
+  },
+  "menu_rotateLeft": {
+    "message": "Turni maldekstren"
+  },
+  "menu_rotateLeft_key": {
+    "message": "M"
+  },
+  "menu_rotate180": {
+    "message": "Turni je 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "U"
+  },
+  "menu_rotateReset": {
+    "message": "Returni"
+  },
+  "menu_rotateReset_key": {
+    "message": "R"
+  },
+  "description": {
+    "message": "Aldonas zomfunkcion al bildoj"
+  },
+  "mouseError": {
+    "message": "Musbotono dufoje agordita\\\nBonvolu certiĝi ke vi agordis malsamajn musbutonojn al ĉiuj funkcioj."
+  },
+  "statusWidth": {
+    "message": "Larĝo"
+  },
+  "statusHeight": {
+    "message": "Alto"
+  },
+  "statusRotate": {
+    "message": "Turni"
+  }
+}

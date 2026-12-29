@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Versió"
+  },
+  "createdBy": {
+    "message": "Creat per:"
+  },
+  "help": {
+    "message": "Pàgina d'ajuda"
+  },
+  "customZoomTitle": {
+    "message": "Zoom personalitzat"
+  },
+  "customZoomPrompt": {
+    "message": "Factor d'ampliació/reducció"
+  },
+  "customDimTitle": {
+    "message": "Dimensions personalitzades"
+  },
+  "customDimWidth": {
+    "message": "Amplada:"
+  },
+  "customDimHeight": {
+    "message": "Alçada:"
+  },
+  "customDimAspect": {
+    "message": "Conserva la relació d'aspecte"
+  },
+  "optionsTitle": {
+    "message": "Preferències"
+  },
+  "optZoomValue": {
+    "message": "Factor d'ampliació/reducció"
+  },
+  "optScrollValue": {
+    "message": "Increments del zoom quan s'utilitza la roda de desplaçament del ratolí"
+  },
+  "optScrollMode": {
+    "message": "Mode de desplaçament"
+  },
+  "optScrollRelative": {
+    "message": "Relatiu"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolut"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Opcions de zoom individual"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Comproveu els elements que voleu que es mostrin al menú contextual de les imatges"
+  },
+  "optContextMenu": {
+    "message": "Elements del menú contextual"
+  },
+  "optReverseScroll": {
+    "message": "Inverteix el desplaçament"
+  },
+  "optAutoCenter": {
+    "message": "Centra automàticament les imatges en utilitzar l'opció d'ajustar la imatge"
+  },
+  "optTriggerBefore": {
+    "message": "Per accedir a les funcions, cal mantenir premut el botó"
+  },
+  "optTriggerAfter": {
+    "message": "del ratolí."
+  },
+  "optFitButton": {
+    "message": "Botó per ajustar la imatge"
+  },
+  "optResetButton": {
+    "message": "Botó per reiniciar la imatge"
+  },
+  "optDisabled": {
+    "message": "Inhabilitat"
+  },
+  "optLeft": {
+    "message": "Esquerre"
+  },
+  "optMiddle": {
+    "message": "Mig"
+  },
+  "optRight": {
+    "message": "Dret"
+  },
+  "optUseMouse": {
+    "message": "Utilitza les funcions del ratolí"
+  },
+  "optToggleFitReset": {
+    "message": "Commuta entre les opcions d'ajustar/reiniciar la imatge"
+  },
+  "menu_zoomImage": {
+    "message": "Amplia/redueix la imatge"
+  },
+  "menu_zoomImage_key": {
+    "message": "l"
+  },
+  "menu_zoomIn": {
+    "message": "+ Amplia"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Reinicia el zoom"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Redueix"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Zoom personalitzat"
+  },
+  "menu_customDim": {
+    "message": "Dimensions personalitzades"
+  },
+  "menu_imageFit": {
+    "message": "Ajusta la imatge"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Gira la imatge"
+  },
+  "menu_rotateImage_key": {
+    "message": "G"
+  },
+  "menu_rotateRight": {
+    "message": "Gira a la dreta"
+  },
+  "menu_rotateRight_key": {
+    "message": "d"
+  },
+  "menu_rotateLeft": {
+    "message": "Gira a l'esquerra"
+  },
+  "menu_rotateLeft_key": {
+    "message": "e"
+  },
+  "menu_rotate180": {
+    "message": "Gira 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Reinicia el gir"
+  },
+  "menu_rotateReset_key": {
+    "message": "R"
+  },
+  "description": {
+    "message": "Afegeix funcions de zoom per a les imatges"
+  },
+  "mouseError": {
+    "message": "Hi ha un botó del ratolí duplicat.\nAssegureu-vos de seleccionar un botó del ratolí diferent per a cada funció del ratolí."
+  },
+  "statusWidth": {
+    "message": "Amplada"
+  },
+  "statusHeight": {
+    "message": "Alçada"
+  },
+  "statusRotate": {
+    "message": "Gir"
+  }
+}

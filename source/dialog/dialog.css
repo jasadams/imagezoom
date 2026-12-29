@@ -1,0 +1,17 @@
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+input[type="number"] {
+  width: 5em;
+}
+
+.wide {
+  flex-basis: 100%;
+}
+
+button {
+  min-width: 6em;
+}

@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "Image Zoom"
+  },
+  "versionLabel": {
+    "message": "Sürüm"
+  },
+  "createdBy": {
+    "message": "Hazırlayan"
+  },
+  "help": {
+    "message": "Yardım sayfası"
+  },
+  "customZoomTitle": {
+    "message": "Özel yakınlaştırma"
+  },
+  "customZoomPrompt": {
+    "message": "Yakınlaştırma oranını girin"
+  },
+  "customDimTitle": {
+    "message": "Özel ebat"
+  },
+  "customDimWidth": {
+    "message": "Genişlik:"
+  },
+  "customDimHeight": {
+    "message": "Yükseklik:"
+  },
+  "customDimAspect": {
+    "message": "En-boy oranını koru"
+  },
+  "optionsTitle": {
+    "message": "Tercihleri"
+  },
+  "optZoomValue": {
+    "message": "Yakınlaştırma artış/azalışı"
+  },
+  "optScrollValue": {
+    "message": "Tekerlekle yakınlaştırma"
+  },
+  "optScrollMode": {
+    "message": "Tekerlek modu"
+  },
+  "optScrollRelative": {
+    "message": "Nisbi"
+  },
+  "optScrollAbsolute": {
+    "message": "Kesin"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Tek resmi yakınlaştırma seçenekleri"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Resim Açılır Menüsü'nde gösterilmesini istediğiniz öğeleri işaretleyin"
+  },
+  "optContextMenu": {
+    "message": "Açılır Menü Öğeleri"
+  },
+  "optReverseScroll": {
+    "message": "Tekerleği tersine çevir"
+  },
+  "optAutoCenter": {
+    "message": "Resim sığdırıldığında otomatik olarak ortala"
+  },
+  "optTriggerBefore": {
+    "message": "Fonksiyonları"
+  },
+  "optTriggerAfter": {
+    "message": "fare düğmesi basılı tutulduğunda kullan."
+  },
+  "optFitButton": {
+    "message": "Resmi sığdır düğmesi"
+  },
+  "optResetButton": {
+    "message": "Resmi sıfırla düğmesi"
+  },
+  "optDisabled": {
+    "message": "Devre dışı"
+  },
+  "optLeft": {
+    "message": "Sol"
+  },
+  "optMiddle": {
+    "message": "Orta"
+  },
+  "optRight": {
+    "message": "Sağ"
+  },
+  "optUseMouse": {
+    "message": "Fare Fonksiyonlarını Kullan"
+  },
+  "optToggleFitReset": {
+    "message": "Tekrar tıklayınca sıfırla"
+  },
+  "menu_zoomImage": {
+    "message": "Resim yakınlaştırma"
+  },
+  "menu_zoomImage_key": {
+    "message": "R"
+  },
+  "menu_zoomIn": {
+    "message": "+ Büyüt"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Sıfırla"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Küçült"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Özel yakınlaştırma"
+  },
+  "menu_customDim": {
+    "message": "Özel ebatlar"
+  },
+  "menu_imageFit": {
+    "message": "Resmi sığdır"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Resmi döndür"
+  },
+  "menu_rotateImage_key": {
+    "message": "d"
+  },
+  "menu_rotateRight": {
+    "message": "Sağa döndür"
+  },
+  "menu_rotateRight_key": {
+    "message": "S"
+  },
+  "menu_rotateLeft": {
+    "message": "Sola döndür"
+  },
+  "menu_rotateLeft_key": {
+    "message": "O"
+  },
+  "menu_rotate180": {
+    "message": "Baş aşağı döndür"
+  },
+  "menu_rotate180_key": {
+    "message": "B"
+  },
+  "menu_rotateReset": {
+    "message": "Döndürmeyi sıfırla"
+  },
+  "menu_rotateReset_key": {
+    "message": "D"
+  },
+  "description": {
+    "message": "Resimlere yakınlaştırma fonksiyonu ekler."
+  },
+  "mouseError": {
+    "message": "Aynı Fare Düğmeleri Kullanımda\nLütfen her fare düğmesi için ayrı bir fonksiyon atadığınıza emin olun."
+  },
+  "statusWidth": {
+    "message": "Genişlik"
+  },
+  "statusHeight": {
+    "message": "Yükseklik"
+  },
+  "statusRotate": {
+    "message": "Döndürme"
+  }
+}

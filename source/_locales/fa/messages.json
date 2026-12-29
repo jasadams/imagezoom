@@ -1,0 +1,188 @@
+{
+  "name": {
+    "message": "زوم"
+  },
+  "versionLabel": {
+    "message": "نسخه"
+  },
+  "createdBy": {
+    "message": "سازنده توسط"
+  },
+  "help": {
+    "message": "Help Page"
+  },
+  "customZoomTitle": {
+    "message": "Custom Zoom"
+  },
+  "customZoomPrompt": {
+    "message": "Enter Zoom Factor"
+  },
+  "customDimTitle": {
+    "message": "Custom Dimension"
+  },
+  "customDimWidth": {
+    "message": "Width:"
+  },
+  "customDimHeight": {
+    "message": "Height:"
+  },
+  "customDimAspect": {
+    "message": "Maintain Aspect Ratio"
+  },
+  "optionsTitle": {
+    "message": "Preferences"
+  },
+  "optZoomValue": {
+    "message": "Zoom In/Out Factor"
+  },
+  "optScrollValue": {
+    "message": "Scroll Zoom Increments"
+  },
+  "optScrollMode": {
+    "message": "Scroll Mode"
+  },
+  "optScrollRelative": {
+    "message": "Relative"
+  },
+  "optScrollAbsolute": {
+    "message": "Absolute"
+  },
+  "optRotateKeys": {
+    "message": "Rotate Key"
+  },
+  "optRotateValue": {
+    "message": "Rotate Angle Increments"
+  },
+  "optSingleZoom": {
+    "message": "Individual Zoom Options"
+  },
+  "optMisc": {
+    "message": "Miscellaneous Options"
+  },
+  "optShowStatus": {
+    "message": "Show Image Zoom status on the page"
+  },
+  "optContextDescription": {
+    "message": "Check the items that you want to be displayed in the Image Context Menu"
+  },
+  "optContextMenu": {
+    "message": "Context Menu Items"
+  },
+  "optReverseScroll": {
+    "message": "Reverse Scroll"
+  },
+  "optAutoCenter": {
+    "message": "Auto Center Images when using Image Fit"
+  },
+  "optTriggerBefore": {
+    "message": "Access functions by holding down the"
+  },
+  "optTriggerAfter": {
+    "message": "mouse button."
+  },
+  "optFitButton": {
+    "message": "Image Fit Button"
+  },
+  "optResetButton": {
+    "message": "Image Reset Button"
+  },
+  "optDisabled": {
+    "message": "Disabled"
+  },
+  "optLeft": {
+    "message": "Left"
+  },
+  "optMiddle": {
+    "message": "Middle"
+  },
+  "optRight": {
+    "message": "Right"
+  },
+  "optUseMouse": {
+    "message": "Use Mouse Functions"
+  },
+  "optToggleFitReset": {
+    "message": "Toggle Image Fit/Reset"
+  },
+  "menu_zoomImage": {
+    "message": "Zoom Image"
+  },
+  "menu_zoomImage_key": {
+    "message": "Z"
+  },
+  "menu_zoomIn": {
+    "message": "+ Zoom In"
+  },
+  "menu_zoomIn_key": {
+    "message": "+"
+  },
+  "menu_zoomReset": {
+    "message": "= Zoom Reset"
+  },
+  "menu_zoomReset_key": {
+    "message": "="
+  },
+  "menu_zoomOut": {
+    "message": "- Zoom Out"
+  },
+  "menu_zoomOut_key": {
+    "message": "-"
+  },
+  "menu_customZoom": {
+    "message": "Custom Zoom"
+  },
+  "menu_customDim": {
+    "message": "Custom Dimensions"
+  },
+  "menu_imageFit": {
+    "message": "Image Fit"
+  },
+  "menu_fitWidth": {
+    "message": "Fit Width"
+  },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_rotateImage_key": {
+    "message": "R"
+  },
+  "menu_rotateRight": {
+    "message": "Rotate Right"
+  },
+  "menu_rotateRight_key": {
+    "message": "R"
+  },
+  "menu_rotateLeft": {
+    "message": "Rotate Left"
+  },
+  "menu_rotateLeft_key": {
+    "message": "L"
+  },
+  "menu_rotate180": {
+    "message": "Rotate 180°"
+  },
+  "menu_rotate180_key": {
+    "message": "1"
+  },
+  "menu_rotateReset": {
+    "message": "Rotate Reset"
+  },
+  "menu_rotateReset_key": {
+    "message": "s"
+  },
+  "description": {
+    "message": "Adds zoom functionality for images"
+  },
+  "mouseError": {
+    "message": "Duplicate Mouse Button Use\nPlease make sure you select a different mouse button for each mouse function."
+  },
+  "statusWidth": {
+    "message": "Width"
+  },
+  "statusHeight": {
+    "message": "Height"
+  },
+  "statusRotate": {
+    "message": "Rotate"
+  }
+}
