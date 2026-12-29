@@ -239,6 +239,31 @@ test('mouse functions can be turned off, which gives Firefox its own menu timing
   await closeMenu();
 });
 
+test('clicks that do not come from the mouse work after a mouse gesture', async () => {
+  const element = await open(`${image()}<button id="b" onclick="this.value = +this.value + 1" value="0">b</button>`);
+  const button = await driver.findElement(By.id('b'));
+  await driver.executeScript('arguments[0].focus()', button);
+  await mouse.moveTo(element);
+  await mouse.press(Button.RIGHT);
+  await mouse.click(Button.LEFT);
+  await mouse.release(Button.RIGHT);
+  await driver.executeScript('document.getElementById("b").focus(); document.getElementById("b").click()');
+  await driver.actions().sendKeys('\uE007').perform();
+  assert.equal(await button.getAttribute('value'), '2');
+});
+
+test('the page is told when the trigger button is released', async () => {
+  const element = await open(`${image()}<script>
+    for (const type of ['mousedown', 'mouseup']) addEventListener(type, (event) => document.body.dataset[type] = event.button);
+  </script>`);
+  await mouse.moveTo(element);
+  await mouse.press(Button.RIGHT);
+  await mouse.wheel(100);
+  await mouse.release(Button.RIGHT);
+  const seen = await driver.executeScript('return { ...document.body.dataset }');
+  assert.deepEqual(seen, { mousedown: '2', mouseup: '2' });
+});
+
 // ---- Pages that constrain or position their images ----
 
 test('page styles do not limit the zoom', async () => {
@@ -272,6 +297,33 @@ test('centred images stay centred when zoomed and rotated', async () => {
     await assertSize(element, 150, 300);
     assert.ok(Math.abs(await centre() - start) <= 1, name);
   }
+});
+
+test('an image with uneven padding stays within reach when rotated', async () => {
+  const element = await open(`<style>body { margin: 0 } img { display: block; padding: 5px 20px }</style>${image()}`);
+  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
+  assert.deepEqual(await box(element), { x: 0, y: 0, width: 110, height: 240 });
+});
+
+test('changes that the page makes to a zoomed image are kept', async () => {
+  const element = await open(`<style>body { margin: 0 } img { display: block }</style>${image()}`);
+  const change = (style) => driver.executeScript('Object.assign(arguments[0].style, arguments[1])', element, style);
+  const zoomIn = () => choose(element, 'Image Zoom', 'Zoom Image', '+ Zoom In');
+  await zoomIn();
+  await change({ transform: 'translate(100px, 50px)', marginLeft: '30px' });
+  await zoomIn();
+  await assertSize(element, 800, 400);
+  assert.deepEqual(await driver.executeScript('const { transform, marginLeft } = arguments[0].style; return [transform, marginLeft]', element),
+    ['translate(100px, 50px)', '30px']);
+
+  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
+  await change({ transform: 'translate(10px, 20px)' });
+  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Reset');
+  assert.equal(await driver.executeScript('return arguments[0].style.transform', element), 'translate(10px, 20px)');
+
+  await change({ transform: '', marginLeft: '', width: '150px', height: '150px' });
+  await zoomIn();
+  await assertSize(element, 300, 300);
 });
 
 test('an image opened on its own can be zoomed, rotated and scrolled to its edges', async () => {
@@ -332,6 +384,15 @@ test('canvases have the menu', async () => {
   await closeMenu();
 });
 
+test('canvases have the menu while text is selected and in editable content', async () => {
+  for (const html of ['<p id="p">Some text</p><canvas id="i"></canvas>', '<div contenteditable>x<canvas id="i"></canvas></div>']) {
+    const element = await open(html);
+    await driver.executeScript('const p = document.getElementById("p"); if (p) getSelection().selectAllChildren(p)');
+    assert.equal((await openMenu(element)).length, 1, html);
+    await closeMenu();
+  }
+});
+
 test('every zoom and rotate command works', async () => {
   const element = await open(image());
   const steps = [
@@ -339,15 +400,17 @@ test('every zoom and rotate command works', async () => {
     ['Zoom Image', '- Zoom Out', 200, 100],
     ['Zoom Image', '- Zoom Out', 100, 50],
     ['Zoom Image', '= Zoom Reset', 200, 100],
-    ['Rotate Image', 'Rotate Left', 100, 200],
-    ['Rotate Image', 'Rotate 180', 100, 200],
-    ['Rotate Image', 'Rotate Right', 200, 100],
-    ['Rotate Image', 'Rotate Right', 100, 200],
+    ['Rotate Image', 'Rotate Left', 100, 200, 270],
+    ['Rotate Image', 'Rotate 180', 100, 200, 90],
+    ['Rotate Image', 'Rotate Right', 200, 100, 180],
+    ['Rotate Image', 'Rotate Right', 100, 200, 270],
     ['Rotate Image', 'Rotate Reset', 200, 100],
   ];
-  for (const [menu, item, width, height] of steps) {
+  for (const [menu, item, width, height, angle] of steps) {
     await choose(element, 'Image Zoom', menu, item);
     await assertSize(element, width, height);
+    const transform = await driver.executeScript('return arguments[0].style.transform', element);
+    assert.equal(transform, angle ? `rotate(${angle}deg)` : '', item);
   }
 });
 
@@ -393,6 +456,34 @@ test('Custom Dimensions keeps the proportions unless told not to', async () => {
     await press();
   });
   await assertSize(element, 120, 300);
+});
+
+test('each dialog changes the image it was opened for', async () => {
+  const first = await open(`${image()}<img id="second" src="${site.imageUrl(100, 100)}">`);
+  const second = await driver.findElement(By.id('second'));
+  const [main] = await driver.getAllWindowHandles();
+  const openDialog = async (element, item) => {
+    const before = await driver.getAllWindowHandles();
+    await choose(element, 'Image Zoom', 'Zoom Image', item);
+    let added;
+    await driver.wait(async () => ([added] = (await driver.getAllWindowHandles()).filter((handle) => !before.includes(handle)), added), 5000);
+    return added;
+  };
+  const dialogs = [await openDialog(first, 'Custom Zoom'), await openDialog(second, 'Custom Dimensions')];
+  await driver.switchTo().window(dialogs[0]);
+  await fill('percent', 300);
+  await press();
+  await driver.switchTo().window(main);
+  await driver.wait(async () => (await driver.getAllWindowHandles()).length === 2, 3000);
+  await assertSize(first, 600, 300);
+  await assertSize(second, 100, 100);
+
+  // A dialog whose page has gone has nothing left to do.
+  await driver.get(site.page('Gone'));
+  await driver.switchTo().window(dialogs[1]);
+  await press();
+  await driver.wait(async () => (await driver.getAllWindowHandles()).length === 1, 3000, 'dialog should close');
+  await driver.switchTo().window(main);
 });
 
 // ---- Preferences ----

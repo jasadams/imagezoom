@@ -37,7 +37,7 @@ const ROTATE_GROUPS = [
 // of the menu, which stays hidden until we know that a canvas was clicked.
 const MENUS = [
   { id: 'image', contexts: ['image'], visible: true },
-  { id: 'canvas', contexts: ['page', 'link', 'frame'], visible: false },
+  { id: 'canvas', contexts: ['page', 'link', 'frame', 'selection', 'editable'], visible: false },
 ];
 
 const actions = new Map(); // menu item id -> the entry above that it runs
@@ -155,10 +155,11 @@ browser.menus.onHidden.addListener(async () => {
 });
 
 async function openDialog(kind, tab, info) {
-  const state = await sendToFrame(tab, info, { type: 'openDialog' });
+  const dialogId = crypto.randomUUID();
+  const state = await sendToFrame(tab, info, { type: 'openDialog', dialogId });
   const parent = await browser.windows.get(tab.windowId);
   const size = { width: 380, height: 220 };
-  const query = new URLSearchParams({ kind, tab: tab.id, frame: info.frameId, ...state });
+  const query = new URLSearchParams({ kind, dialogId, tab: tab.id, frame: info.frameId, ...state });
   await browser.windows.create({
     url: `/dialog/dialog.html?${query}`,
     type: 'popup',

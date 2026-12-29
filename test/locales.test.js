@@ -19,6 +19,14 @@ test('all 34 translations have every message', () => {
   }
 });
 
+test('no translation contains HTML entities or escapes', () => {
+  for (const locale of locales) {
+    for (const [key, { message }] of Object.entries(messages(locale))) {
+      assert.doesNotMatch(message, /&#?\w+;|\\/, `${locale} ${key}`);
+    }
+  }
+});
+
 test('Bulgarian and Belarusian are separate translations', () => {
   assert.equal(messages('bg').menu_zoomImage.message, 'Увеличи изображението');
   assert.equal(messages('be').menu_zoomImage.message, 'Змяніць памер');

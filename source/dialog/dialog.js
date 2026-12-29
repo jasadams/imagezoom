@@ -8,9 +8,13 @@ const kind = query.get('kind');
 const field = (id) => document.getElementById(id);
 
 async function submit(command, value) {
-  await browser.tabs.sendMessage(Number(query.get('tab')), { type: 'dialogCommand', command, value },
-    { frameId: Number(query.get('frame')) });
-  window.close();
+  const message = { type: 'dialogCommand', dialogId: query.get('dialogId'), command, value };
+  try {
+    await browser.tabs.sendMessage(Number(query.get('tab')), message, { frameId: Number(query.get('frame')) });
+  } finally {
+    // Also when this fails: the image's page has gone, so there is nothing left to change.
+    window.close();
+  }
 }
 
 function setUpZoom() {

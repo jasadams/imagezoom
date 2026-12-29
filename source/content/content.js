@@ -82,7 +82,10 @@
   function onMouseUp(event) {
     const button = event.button + 1;
     if (button === settings.triggerbutton) heldImage = null;
-    if (usedButtons.has(button)) block(event);
+    if (!usedButtons.has(button)) return;
+    // The page saw the trigger button go down, so it has to see it come up.
+    if (button === settings.triggerbutton) event.preventDefault();
+    else block(event);
   }
 
   function onMouseMove(event) {
@@ -91,7 +94,8 @@
   }
 
   function onClick(event) {
-    if (usedButtons.has(event.button + 1)) block(event);
+    // Clicks made by the keyboard or a script look like the left button, but have no click count.
+    if (event.detail > 0 && usedButtons.has(event.button + 1)) block(event);
   }
 
   function onContextMenu(event) {
@@ -133,7 +137,7 @@
 
   // ---- Context menu commands and dialogs, sent by background.js and dialog.js ----
 
-  let dialogElement = null; // the image that an open Custom Zoom/Dimensions dialog is for
+  const dialogElements = new Map(); // dialog id -> the image that the dialog was opened for
 
   const commands = {
     zoomIn: (image) => image.zoom(settings.zoomvalue / 100),
@@ -170,10 +174,10 @@
       case 'command':
         return run(browser.menus.getTargetElement(message.targetElementId), message);
       case 'openDialog':
-        dialogElement = browser.menus.getTargetElement(message.targetElementId);
-        return describe(dialogElement);
+        dialogElements.set(message.dialogId, browser.menus.getTargetElement(message.targetElementId));
+        return describe(dialogElements.get(message.dialogId));
       case 'dialogCommand':
-        return run(dialogElement, message);
+        return run(dialogElements.get(message.dialogId), message);
       default:
         throw new Error(`Unknown message: ${message.type}`);
     }

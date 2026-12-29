@@ -60,7 +60,7 @@
     "message": "Diversaj agordoj"
   },
   "optShowStatus": {
-    "message": "Montri staton de Image Zoom en statlinio"
+    "message": "Montri staton de Image Zoom sur la paĝo"
   },
   "optContextDescription": {
     "message": "Kontroli la enskribojn, kiujn vi volas vidigi en la kunteksta bildmenuo"
@@ -174,7 +174,7 @@
     "message": "Aldonas zomfunkcion al bildoj"
   },
   "mouseError": {
-    "message": "Musbotono dufoje agordita\\\nBonvolu certiĝi ke vi agordis malsamajn musbutonojn al ĉiuj funkcioj."
+    "message": "Musbotono dufoje agordita\nBonvolu certiĝi ke vi agordis malsamajn musbutonojn al ĉiuj funkcioj."
   },
   "statusWidth": {
     "message": "Larĝo"

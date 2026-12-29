@@ -19,7 +19,6 @@ const IzImage = (() => {
     'min-width': '0',
     'transition': 'none',
   };
-  const ROTATION_STYLES = ['margin-top', 'margin-right', 'margin-bottom', 'margin-left', 'transform', 'transform-origin'];
 
   // Images that have been changed. An image we haven't touched is measured afresh each time.
   const states = new WeakMap();
@@ -28,17 +27,20 @@ const IzImage = (() => {
     element.style.setProperty(name, value, 'important');
   }
 
+  // The space that padding and borders add around the image itself.
+  function frameSize(style) {
+    return {
+      width: parseFloat(style.paddingLeft) + parseFloat(style.paddingRight) +
+        parseFloat(style.borderLeftWidth) + parseFloat(style.borderRightWidth),
+      height: parseFloat(style.paddingTop) + parseFloat(style.paddingBottom) +
+        parseFloat(style.borderTopWidth) + parseFloat(style.borderBottomWidth),
+    };
+  }
+
   function measure(element) {
     const style = getComputedStyle(element);
-    let width = parseFloat(style.width);
-    let height = parseFloat(style.height);
-    if (style.boxSizing === 'border-box') {
-      width -= parseFloat(style.paddingLeft) + parseFloat(style.paddingRight) +
-        parseFloat(style.borderLeftWidth) + parseFloat(style.borderRightWidth);
-      height -= parseFloat(style.paddingTop) + parseFloat(style.paddingBottom) +
-        parseFloat(style.borderTopWidth) + parseFloat(style.borderBottomWidth);
-    }
-    return { width, height };
+    const frame = style.boxSizing === 'border-box' ? frameSize(style) : { width: 0, height: 0 };
+    return { width: parseFloat(style.width) - frame.width, height: parseFloat(style.height) - frame.height };
   }
 
   // The size of the upright box that encloses a rotated one.
@@ -61,14 +63,23 @@ const IzImage = (() => {
     constructor(element) {
       this.#element = element;
       const known = states.get(element);
-      // If the page has replaced the inline style then what we knew no longer applies.
-      this.#state = known && element.style.width ? known : {
+      if (known && known.width === element.style.width && known.height === element.style.height) {
+        this.#state = known;
+        return;
+      }
+      // Either we haven't changed this image, or the page has given it a new size since we did.
+      const placement = known?.placement ?? new Map();
+      const stillRotated = placement.has('transform') && placement.get('transform').ours === element.style.transform;
+      this.#state = {
         base: measure(element),
         scaleX: 1,
         scaleY: 1,
-        angle: 0,
-        pageStyles: ROTATION_STYLES.map((name) =>
-          [name, element.style.getPropertyValue(name), element.style.getPropertyPriority(name)]),
+        angle: stillRotated ? known.angle : 0,
+        // The inline size we gave the image.
+        width: null,
+        height: null,
+        // Other styles we replaced to position the image: name -> the page's value and ours.
+        placement,
       };
     }
 
@@ -161,56 +172,80 @@ const IzImage = (() => {
       this.#apply();
     }
 
+    #place(name, value) {
+      const { style } = this.#element;
+      const page = { value: style.getPropertyValue(name), priority: style.getPropertyPriority(name) };
+      setStyle(this.#element, name, value);
+      this.#state.placement.set(name, { page, ours: style.getPropertyValue(name) });
+    }
+
+    // Puts back the styles that #place replaced, except any that the page has changed since.
+    #unplace() {
+      const { style } = this.#element;
+      for (const [name, { page, ours }] of this.#state.placement) {
+        if (style.getPropertyValue(name) === ours) style.setProperty(name, page.value, page.priority);
+      }
+      this.#state.placement.clear();
+    }
+
+    #setSize({ width, height }) {
+      const { style } = this.#element;
+      setStyle(this.#element, 'width', `${width}px`);
+      setStyle(this.#element, 'height', `${height}px`);
+      this.#state.width = style.width;
+      this.#state.height = style.height;
+    }
+
     #apply() {
       const element = this.#element;
-      const { base, scaleX, scaleY, angle, pageStyles } = this.#state;
-      const outer = this.#size();
+      const { base, scaleX, scaleY, angle } = this.#state;
       states.set(element, this.#state);
 
+      this.#unplace();
       for (const [name, value] of Object.entries(UNCONSTRAINED)) setStyle(element, name, value);
-      for (const [name, value, priority] of pageStyles) element.style.setProperty(name, value, priority);
-      setStyle(element, 'width', `${outer.width}px`);
-      setStyle(element, 'height', `${outer.height}px`);
 
-      const placed = getComputedStyle(element);
+      const oblique = angle % 90 !== 0;
+      const size = this.#size();
+      let inner = size;
+      if (angle % 180 === 90) inner = { width: size.height, height: size.width };
+      if (oblique) inner = { width: base.width * scaleX, height: base.height * scaleX };
+      const stretch = oblique ? scaleY / scaleX : 1;
+
+      // Give the image the size of the upright box that it needs, and let the page place that.
+      const placed = getComputedStyle(element); // follows the changes made below
+      const frame = frameSize(placed);
+      const box = { width: inner.width + frame.width, height: inner.height + frame.height };
+      const outer = enclose(box, angle);
+      outer.height *= stretch;
+      this.#setSize({ width: outer.width - frame.width, height: outer.height - frame.height });
+
       // Firefox centres an image opened on its own. Once the image is taller than the window that
       // puts its top above the page, where it can't be scrolled to.
       const isImageDocument = document.contentType.startsWith('image/');
-      if (isImageDocument && parseFloat(placed.marginTop) < 0) setStyle(element, 'margin-top', '0');
-      if (angle === 0) return;
-
-      // The page has now placed an upright box of the size the rotated image needs. Keep that
-      // placement: put the image's own box in the middle of it and make up the difference with
-      // margins, because a CSS rotation doesn't change the space an element takes up.
-      const margin = {
-        top: parseFloat(placed.marginTop),
-        right: parseFloat(placed.marginRight),
-        bottom: parseFloat(placed.marginBottom),
-        left: parseFloat(placed.marginLeft),
-      };
-      const pageTransform = placed.transform === 'none' ? '' : placed.transform;
-
-      let inner;
-      let stretch = '';
-      if (angle === 180) {
-        inner = outer;
-      } else if (angle % 90 === 0) {
-        inner = { width: outer.height, height: outer.width };
-      } else {
-        inner = { width: base.width * scaleX, height: base.height * scaleX };
-        stretch = `scale(1, ${scaleY / scaleX})`;
+      const top = isImageDocument ? Math.max(0, parseFloat(placed.marginTop)) : parseFloat(placed.marginTop);
+      if (angle === 0) {
+        if (top !== parseFloat(placed.marginTop)) this.#place('margin-top', `${top}px`);
+        return;
       }
-      const spareX = (outer.width - inner.width) / 2;
-      const spareY = (outer.height - inner.height) / 2;
 
-      setStyle(element, 'width', `${inner.width}px`);
-      setStyle(element, 'height', `${inner.height}px`);
-      setStyle(element, 'margin-top', `${margin.top + spareY}px`);
-      setStyle(element, 'margin-right', `${margin.right + spareX}px`);
-      setStyle(element, 'margin-bottom', `${margin.bottom + spareY}px`);
-      setStyle(element, 'margin-left', `${margin.left + spareX}px`);
-      setStyle(element, 'transform-origin', '50% 50%');
-      setStyle(element, 'transform', `${pageTransform} ${stretch} rotate(${angle}deg)`);
+      // Then put the image's own box in the middle of that place and make up the difference with
+      // margins, because a CSS rotation doesn't change the space that an element takes up.
+      const spareX = (outer.width - box.width) / 2;
+      const spareY = (outer.height - box.height) / 2;
+      const styles = {
+        'margin-top': `${top + spareY}px`,
+        'margin-right': `${parseFloat(placed.marginRight) + spareX}px`,
+        'margin-bottom': `${parseFloat(placed.marginBottom) + spareY}px`,
+        'margin-left': `${parseFloat(placed.marginLeft) + spareX}px`,
+        'transform-origin': '50% 50%',
+        'transform': [
+          placed.transform === 'none' ? '' : placed.transform,
+          stretch === 1 ? '' : `scale(1, ${stretch})`,
+          `rotate(${angle}deg)`,
+        ].join(' '),
+      };
+      this.#setSize(inner);
+      for (const [name, value] of Object.entries(styles)) this.#place(name, value);
     }
   };
 })();
