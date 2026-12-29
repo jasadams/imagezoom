@@ -15,10 +15,6 @@ h1 {
   font-size: 22px;
 }
 
-h2 {
-  font-size: 18px;
-}
-
 fieldset {
   margin: 0 0 16px;
   padding: 12px 16px;
@@ -52,10 +48,8 @@ fieldset {
   display: block;
 }
 
-.menus {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 16px;
+.menu-items {
+  columns: 2;
 }
 
 #error {

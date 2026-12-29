@@ -13,7 +13,8 @@ Using it
 - Hold the right mouse button over an image and scroll to zoom. Hold Alt as well to rotate.
 - With the right button held, left click fits the image to the window and middle click
   resets it.
-- The image context menu has an Image Zoom menu with all the zoom and rotate commands.
+- The image context menu has an Image Zoom menu with all the zoom and rotate commands, and
+  the image's current zoom and angle.
 - The mouse buttons, zoom steps and menu items can be changed in the add-on's preferences.
 
 On macOS and Linux, Firefox normally opens context menus when the right button is pressed.

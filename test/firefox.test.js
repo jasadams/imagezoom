@@ -275,7 +275,7 @@ test('page styles do not limit the zoom', async () => {
 
 test('a rotated image takes up the space it needs', async () => {
   const element = await open(`<style>body { margin: 0 } img { display: block }</style>${image()}<p id="next" style="margin:0">x</p>`);
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
+  await choose(element, 'Image Zoom', 'Rotate Right');
   assert.deepEqual(await box(element), { x: 0, y: 0, width: 100, height: 200 });
   assert.equal((await box(await driver.findElement(By.id('next')))).y, 200);
 });
@@ -293,7 +293,7 @@ test('centred images stay centred when zoomed and rotated', async () => {
     };
     const start = await centre();
     await choose(element, 'Image Zoom', 'Zoom Image', '150%');
-    await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Left');
+    await choose(element, 'Image Zoom', 'Rotate Left');
     await assertSize(element, 150, 300);
     assert.ok(Math.abs(await centre() - start) <= 1, name);
   }
@@ -301,14 +301,14 @@ test('centred images stay centred when zoomed and rotated', async () => {
 
 test('an image with uneven padding stays within reach when rotated', async () => {
   const element = await open(`<style>body { margin: 0 } img { display: block; padding: 5px 20px }</style>${image()}`);
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
+  await choose(element, 'Image Zoom', 'Rotate Right');
   assert.deepEqual(await box(element), { x: 0, y: 0, width: 110, height: 240 });
 });
 
 test('changes that the page makes to a zoomed image are kept', async () => {
   const element = await open(`<style>body { margin: 0 } img { display: block }</style>${image()}`);
   const change = (style) => driver.executeScript('Object.assign(arguments[0].style, arguments[1])', element, style);
-  const zoomIn = () => choose(element, 'Image Zoom', 'Zoom Image', '+ Zoom In');
+  const zoomIn = () => choose(element, 'Image Zoom', '+ Zoom In');
   await zoomIn();
   await change({ transform: 'translate(100px, 50px)', marginLeft: '30px' });
   await zoomIn();
@@ -316,9 +316,9 @@ test('changes that the page makes to a zoomed image are kept', async () => {
   assert.deepEqual(await driver.executeScript('const { transform, marginLeft } = arguments[0].style; return [transform, marginLeft]', element),
     ['translate(100px, 50px)', '30px']);
 
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
+  await choose(element, 'Image Zoom', 'Rotate Right');
   await change({ transform: 'translate(10px, 20px)' });
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Reset');
+  await choose(element, 'Image Zoom', 'Rotate Reset');
   assert.equal(await driver.executeScript('return arguments[0].style.transform', element), 'translate(10px, 20px)');
 
   await change({ transform: '', marginLeft: '', width: '150px', height: '150px' });
@@ -330,7 +330,7 @@ test('an image opened on its own can be zoomed, rotated and scrolled to its edge
   await driver.get(site.imageUrl(900, 300));
   await pause(150);
   const element = await driver.findElement(By.css('img'));
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
+  await choose(element, 'Image Zoom', 'Rotate Right');
   const turned = await box(element);
   assert.ok(turned.height > turned.width);
   assert.ok(turned.y >= 0 && turned.x >= 0, JSON.stringify(turned));
@@ -338,7 +338,7 @@ test('an image opened on its own can be zoomed, rotated and scrolled to its edge
   let zoomed = await box(element);
   assert.ok(Math.abs(zoomed.height - turned.height * 2) <= 2);
   assert.ok(zoomed.y >= 0 && zoomed.x >= 0, JSON.stringify(zoomed));
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Reset');
+  await choose(element, 'Image Zoom', 'Rotate Reset');
   await choose(element, 'Image Zoom', 'Zoom Image', '400%');
   zoomed = await box(element);
   assert.ok(zoomed.height > 800 && zoomed.y >= 0 && zoomed.x >= 0, JSON.stringify(zoomed));
@@ -355,17 +355,19 @@ test('images in frames work', async () => {
 
 // ---- Menus and dialogs ----
 
-test('the default menu matches the original, with the current zoom and angle', async () => {
+test('every action is directly in the Image Zoom menu, with the current zoom and angle', async () => {
   const element = await open(image());
   const expected = (zoom, angle) => [['Image Zoom', [
-    [`Zoom Image (${zoom}%)`, ['+ Zoom In', '= Zoom Reset', '- Zoom Out', '-', 'Custom Zoom', 'Custom Dimensions', '-',
-      'Image Fit', 'Fit Width', '-', '400%', '200%', '150%', '125%', '-', '100%', '-', '75%', '50%', '25%', '10%']],
-    [`Rotate Image (${angle}°)`, ['Rotate Right', 'Rotate Left', 'Rotate 180°', 'Rotate Reset']],
+    [`Zoom Image (${zoom}%)`, ['400%', '200%', '150%', '125%', '-', '100%', '-', '75%', '50%', '25%', '10%']], '-',
+    '+ Zoom In', '= Zoom Reset', '- Zoom Out', '-',
+    'Image Fit', 'Fit Width', '-',
+    'Rotate Right', 'Rotate Left', 'Rotate 180°', `Rotate Reset (${angle}°)`, '-',
+    'Custom Zoom', 'Custom Dimensions',
   ]]];
   assert.deepEqual(await openMenu(element), expected(100, 0));
   await closeMenu();
   await choose(element, 'Image Zoom', 'Zoom Image', '150%');
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
+  await choose(element, 'Image Zoom', 'Rotate Right');
   assert.deepEqual(await openMenu(element), expected(150, 90));
   await closeMenu();
 });
@@ -396,18 +398,18 @@ test('canvases have the menu while text is selected and in editable content', as
 test('every zoom and rotate command works', async () => {
   const element = await open(image());
   const steps = [
-    ['Zoom Image', '+ Zoom In', 400, 200],
-    ['Zoom Image', '- Zoom Out', 200, 100],
-    ['Zoom Image', '- Zoom Out', 100, 50],
-    ['Zoom Image', '= Zoom Reset', 200, 100],
-    ['Rotate Image', 'Rotate Left', 100, 200, 270],
-    ['Rotate Image', 'Rotate 180', 100, 200, 90],
-    ['Rotate Image', 'Rotate Right', 200, 100, 180],
-    ['Rotate Image', 'Rotate Right', 100, 200, 270],
-    ['Rotate Image', 'Rotate Reset', 200, 100],
+    ['+ Zoom In', 400, 200],
+    ['- Zoom Out', 200, 100],
+    ['- Zoom Out', 100, 50],
+    ['= Zoom Reset', 200, 100],
+    ['Rotate Left', 100, 200, 270],
+    ['Rotate 180', 100, 200, 90],
+    ['Rotate Right', 200, 100, 180],
+    ['Rotate Right', 100, 200, 270],
+    ['Rotate Reset', 200, 100],
   ];
-  for (const [menu, item, width, height, angle] of steps) {
-    await choose(element, 'Image Zoom', menu, item);
+  for (const [item, width, height, angle] of steps) {
+    await choose(element, 'Image Zoom', item);
     await assertSize(element, width, height);
     const transform = await driver.executeScript('return arguments[0].style.transform', element);
     assert.equal(transform, angle ? `rotate(${angle}deg)` : '', item);
@@ -417,20 +419,20 @@ test('every zoom and rotate command works', async () => {
 test('Image Fit fits a tall image by height and centres it, and Fit Width fills the width', async () => {
   const element = await open(`<div style="height: 2000px"></div>${image(100, 200)}<div style="height: 2000px"></div>`);
   await driver.executeScript('arguments[0].scrollIntoView()', element);
-  await choose(element, 'Image Zoom', 'Zoom Image', 'Image Fit');
+  await choose(element, 'Image Zoom', 'Image Fit');
   const view = await driver.executeScript('return { width: document.documentElement.clientWidth, height: document.documentElement.clientHeight }');
   const fitted = await box(element);
   assert.equal(fitted.height, view.height - 17);
   const top = await driver.executeScript('return arguments[0].getBoundingClientRect().top', element);
   assert.ok(Math.abs(top - 8.5) <= 1, `top is ${top}`);
-  await choose(element, 'Image Zoom', 'Zoom Image', 'Fit Width');
+  await choose(element, 'Image Zoom', 'Fit Width');
   assert.equal((await box(element)).width, view.width - 17);
 });
 
 test('Custom Zoom starts from the current zoom and applies the one entered', async () => {
   const element = await open(image());
   await choose(element, 'Image Zoom', 'Zoom Image', '150%');
-  await choose(element, 'Image Zoom', 'Zoom Image', 'Custom Zoom');
+  await choose(element, 'Image Zoom', 'Custom Zoom');
   await withDialog(async () => {
     assert.equal(await driver.findElement(By.id('percent')).getAttribute('value'), '150');
     await fill('percent', 130);
@@ -441,15 +443,15 @@ test('Custom Zoom starts from the current zoom and applies the one entered', asy
 
 test('Custom Dimensions keeps the proportions unless told not to', async () => {
   const element = await open(image());
-  await choose(element, 'Image Zoom', 'Zoom Image', 'Custom Dimensions');
+  await choose(element, 'Image Zoom', 'Custom Dimensions');
   await withDialog(async () => {
     await fill('width', 300);
     assert.equal(await driver.findElement(By.id('height')).getAttribute('value'), '150');
     await press();
   });
   await assertSize(element, 300, 150);
-  await choose(element, 'Image Zoom', 'Rotate Image', 'Rotate Right');
-  await choose(element, 'Image Zoom', 'Zoom Image', 'Custom Dimensions');
+  await choose(element, 'Image Zoom', 'Rotate Right');
+  await choose(element, 'Image Zoom', 'Custom Dimensions');
   await withDialog(async () => {
     await driver.findElement(By.id('aspect')).click();
     await fill('width', 120);
@@ -464,7 +466,7 @@ test('each dialog changes the image it was opened for', async () => {
   const [main] = await driver.getAllWindowHandles();
   const openDialog = async (element, item) => {
     const before = await driver.getAllWindowHandles();
-    await choose(element, 'Image Zoom', 'Zoom Image', item);
+    await choose(element, 'Image Zoom', item);
     let added;
     await driver.wait(async () => ([added] = (await driver.getAllWindowHandles()).filter((handle) => !before.includes(handle)), added), 5000);
     return added;
@@ -490,16 +492,18 @@ test('each dialog changes the image it was opened for', async () => {
 
 test('menu choices made in the preferences are used, and remembered', async () => {
   await driver.get(extensionUrl('options/options.html'));
-  await driver.wait(async () => driver.findElement(By.id('smZoomPcts')).isSelected(), 3000);
-  for (const id of ['smRotateRight', 'smRotateLeft', 'smRotate180', 'smRotateReset', 'mmFitWindow']) {
+  await driver.wait(async () => driver.findElement(By.id('menuZoomPcts')).isSelected(), 3000);
+  const hidden = ['ZoomIO', 'Reset', 'FitWidth', 'RotateRight', 'RotateLeft', 'Rotate180', 'RotateReset', 'CustomZoom', 'CustomDim'];
+  for (const id of hidden.map((option) => `menu${option}`)) {
     await driver.findElement(By.id(id)).click();
   }
   await pause(300);
   await driver.navigate().refresh();
-  await driver.wait(async () => driver.findElement(By.id('mmFitWindow')).isSelected(), 3000);
+  await driver.wait(async () => driver.findElement(By.id('menuFitWindow')).isSelected(), 3000);
+  assert.equal(await driver.findElement(By.id('menuZoomIO')).isSelected(), false);
   const element = await open(image());
   const [[, items]] = await openMenu(element);
-  assert.deepEqual(items.map((item) => Array.isArray(item) ? item[0] : item), ['Image Fit', 'Zoom Image (100%)']);
+  assert.deepEqual(items.map((item) => Array.isArray(item) ? item[0] : item), ['Zoom Image (100%)', '-', 'Image Fit']);
   await closeMenu();
 });
 
