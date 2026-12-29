@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Afbeelding draaien"
+  },
+  "menu_customRotation": {
+    "message": "Aangepaste rotatie"
+  },
   "menu_rotateRight": {
     "message": "Rechtsom roteren"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "L"
-  },
-  "menu_rotate180": {
-    "message": "180° roteren"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Roteren herstellen"

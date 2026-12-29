@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Rotate Image"
+  },
+  "menu_customRotation": {
+    "message": "Egen rotering"
+  },
   "menu_rotateRight": {
     "message": "Rotera höger"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "ä"
-  },
-  "menu_rotate180": {
-    "message": "Rotera 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "8"
   },
   "menu_rotateReset": {
     "message": "Återställ rotering"

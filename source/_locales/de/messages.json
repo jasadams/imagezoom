@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Grafik drehen"
+  },
+  "menu_customRotation": {
+    "message": "Benutzerdefinierte Drehung"
+  },
   "menu_rotateRight": {
     "message": "Nach Rechts drehen"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "L"
-  },
-  "menu_rotate180": {
-    "message": "180° drehen"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Rotation zurücksetzen"

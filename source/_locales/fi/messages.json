@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Kierrä kuvaa"
+  },
+  "menu_customRotation": {
+    "message": "Mukautettu kierto"
+  },
   "menu_rotateRight": {
     "message": "Kierrä oikealle"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "L"
-  },
-  "menu_rotate180": {
-    "message": "Kierrä 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Nollaa kuvan kierto"

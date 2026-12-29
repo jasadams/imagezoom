@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Rothlaigh an Íomhá"
+  },
+  "menu_customRotation": {
+    "message": "Rothlú Saincheaptha"
+  },
   "menu_rotateRight": {
     "message": "Rothlaigh Deas"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "L"
-  },
-  "menu_rotate180": {
-    "message": "Rothlaigh 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Athshocraigh an Rothlú"

@@ -61,3 +61,8 @@ fieldset {
   color: #fff;
   white-space: pre-line;
 }
+
+.menu-items .check {
+  margin: 0;
+  padding: 4px 0;
+}

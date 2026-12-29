@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Zasukaj sliko"
+  },
+  "menu_customRotation": {
+    "message": "Kot sukanja ..."
+  },
   "menu_rotateRight": {
     "message": "Zasukaj desno"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "l"
-  },
-  "menu_rotate180": {
-    "message": "Zasukaj za 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Ponastavi sukanje"

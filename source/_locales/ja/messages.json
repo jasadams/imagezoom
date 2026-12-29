@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "画像の回転"
+  },
+  "menu_customRotation": {
+    "message": "数値を入力して回転"
+  },
   "menu_rotateRight": {
     "message": "右方向へ回転"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "L"
-  },
-  "menu_rotate180": {
-    "message": "180° 回転"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "回転をリセット"

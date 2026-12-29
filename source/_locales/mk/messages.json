@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Ротирај ја сликата"
+  },
+  "menu_customRotation": {
+    "message": "Степен на ротација"
+  },
   "menu_rotateRight": {
     "message": "Ротирај Десно"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "Л"
-  },
-  "menu_rotate180": {
-    "message": "Ротирај 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Ресетирај го Ротирањето"

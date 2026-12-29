@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Obróć obrazek"
+  },
+  "menu_customRotation": {
+    "message": "Własny obrót"
+  },
   "menu_rotateRight": {
     "message": "Obróć w prawo"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "l"
-  },
-  "menu_rotate180": {
-    "message": "Obróć o 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Cofnij zmiany"

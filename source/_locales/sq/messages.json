@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Rrotullo Foton"
+  },
+  "menu_customRotation": {
+    "message": "Rrotullim i Personalizuar"
+  },
   "menu_rotateRight": {
     "message": "RRotullo Djathtas"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "L"
-  },
-  "menu_rotate180": {
-    "message": "Rrotullo 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Ribëj Rrotullimin"

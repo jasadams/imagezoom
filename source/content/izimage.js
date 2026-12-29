@@ -132,8 +132,8 @@ const IzImage = (() => {
       this.#apply();
     }
 
-    resetRotation() {
-      this.rotate(-this.#state.angle);
+    setAngle(degrees) {
+      this.rotate(degrees - this.#state.angle);
     }
 
     isFitted() {

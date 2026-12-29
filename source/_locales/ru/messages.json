@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Повернуть изображение"
+  },
+  "menu_customRotation": {
+    "message": "Особый поворот"
+  },
   "menu_rotateRight": {
     "message": "Повернуть вправо"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "л"
-  },
-  "menu_rotate180": {
-    "message": "Повернуть на 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Отменить поворот"

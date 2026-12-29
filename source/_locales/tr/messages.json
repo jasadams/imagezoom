@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Resmi döndür"
+  },
+  "menu_customRotation": {
+    "message": "Özel döndürme"
+  },
   "menu_rotateRight": {
     "message": "Sağa döndür"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "O"
-  },
-  "menu_rotate180": {
-    "message": "Baş aşağı döndür"
-  },
-  "menu_rotate180_key": {
-    "message": "B"
   },
   "menu_rotateReset": {
     "message": "Döndürmeyi sıfırla"

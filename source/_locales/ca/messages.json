@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Gira la imatge"
+  },
+  "menu_customRotation": {
+    "message": "Gir personalitzat"
+  },
   "menu_rotateRight": {
     "message": "Gira a la dreta"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "e"
-  },
-  "menu_rotate180": {
-    "message": "Gira 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Reinicia el gir"

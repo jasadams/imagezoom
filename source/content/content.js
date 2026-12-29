@@ -41,7 +41,7 @@
   function resetWithMouse(element, event) {
     const image = new IzImage(element);
     if (rotateKeysHeld(event)) {
-      image.resetRotation();
+      image.setAngle(0);
     } else if (settings.toggleFitReset && image.zoomFactor === 100) {
       image.fit({ center: settings.autocenter });
     } else if (image.zoomFactor !== 100) {
@@ -147,7 +147,7 @@
     fit: (image) => image.fit({ center: settings.autocenter }),
     fitWidth: (image) => image.fit({ center: settings.autocenter, widthOnly: true }),
     rotate: (image, degrees) => image.rotate(degrees),
-    rotateReset: (image) => image.resetRotation(),
+    setAngle: (image, degrees) => image.setAngle(degrees),
   };
 
   function describe(element) {

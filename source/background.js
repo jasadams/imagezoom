@@ -5,35 +5,58 @@
 
 const RIGHT_BUTTON = 3;
 
-const PERCENT_GROUPS = [[400, 200, 150, 125], [100], [75, 50, 25, 10]].map((group) =>
-  group.map((percent) => ({ command: 'setZoom', value: percent, title: `${percent}%` })));
+const percentItem = (percent) =>
+  ({ command: 'setZoom', value: percent, title: `${percent}%`, option: 'menuZoomPcts' });
+const angleItem = (angle) =>
+  ({ command: 'setAngle', value: angle, title: `${angle}°`, option: 'menuRotateAngles' });
 
 // The menu in display order, with a separator between groups. "option" is the setting that
-// shows the item. "current" picks what the item's title says about the clicked image.
+// shows the item; a submenu is shown when any of its items are. "current" gives the state of the
+// clicked image, which is added to the submenu's title.
 const MENU_GROUPS = [
   [
-    { submenu: PERCENT_GROUPS, label: 'zoomImage', option: 'menuZoomPcts', current: ({ zoom }) => `${zoom}%` },
-  ],
-  [
+    {
+      label: 'zoomImage',
+      current: ({ zoom }) => `${zoom}%`,
+      submenu: [
+        [400, 200, 150, 125].map(percentItem),
+        [100].map(percentItem),
+        [75, 50, 25, 10].map(percentItem),
+        [{ dialog: 'zoom', label: 'customZoom', option: 'menuCustomZoom' }],
+      ],
+    },
     { command: 'zoomIn', label: 'zoomIn', option: 'menuZoomIO' },
     { command: 'setZoom', value: 100, label: 'zoomReset', option: 'menuReset' },
     { command: 'zoomOut', label: 'zoomOut', option: 'menuZoomIO' },
   ],
   [
-    { command: 'fit', label: 'imageFit', option: 'menuFitWindow' },
-    { command: 'fitWidth', label: 'fitWidth', option: 'menuFitWidth' },
-  ],
-  [
+    {
+      label: 'rotateImage',
+      current: ({ angle }) => `${angle}°`,
+      submenu: [
+        [45, 90, 135, 180, 225, 270, 315].map(angleItem),
+        [{ dialog: 'rotation', label: 'customRotation', option: 'menuCustomRotation' }],
+      ],
+    },
     { command: 'rotate', value: 90, label: 'rotateRight', option: 'menuRotateRight' },
     { command: 'rotate', value: -90, label: 'rotateLeft', option: 'menuRotateLeft' },
-    { command: 'rotate', value: 180, label: 'rotate180', option: 'menuRotate180' },
-    { command: 'rotateReset', label: 'rotateReset', option: 'menuRotateReset', current: ({ angle }) => `${angle}°` },
+    { command: 'setAngle', value: 0, label: 'rotateReset', option: 'menuRotateReset' },
   ],
   [
-    { dialog: 'zoom', label: 'customZoom', option: 'menuCustomZoom' },
+    { command: 'fit', label: 'imageFit', option: 'menuFitWindow' },
+    { command: 'fitWidth', label: 'fitWidth', option: 'menuFitWidth' },
     { dialog: 'dimension', label: 'customDim', option: 'menuCustomDim' },
   ],
 ];
+
+// The groups with only the items that the settings show.
+function shownGroups(groups, settings) {
+  return groups
+    .map((group) => group
+      .map((entry) => entry.submenu ? { ...entry, submenu: shownGroups(entry.submenu, settings) } : entry)
+      .filter((entry) => entry.submenu ? entry.submenu.length > 0 : settings[entry.option]))
+    .filter((group) => group.length > 0);
+}
 
 // Firefox has a menu context for images but not for canvases, so canvases get their own copy
 // of the menu, which stays hidden until we know that a canvas was clicked.
@@ -45,8 +68,9 @@ const MENUS = [
 const actions = new Map(); // menu item id -> the entry above that it runs
 let topLevelIds = new Map(); // menu id -> ids of its top level items
 
-// The translations have no access keys for these.
-const LABELS_WITHOUT_KEY = new Set(['customZoom', 'customDim', 'imageFit', 'fitWidth']);
+// Items that have never had an access key, and Rotate Image, whose key is also Rotate Right's.
+const LABELS_WITHOUT_KEY =
+  new Set(['customZoom', 'customRotation', 'customDim', 'imageFit', 'fitWidth', 'rotateImage']);
 
 // A menu title in which "&" marks the access key.
 function menuTitle(label) {
@@ -79,9 +103,7 @@ function buildMenu(menu, settings) {
     return id;
   }
 
-  addGroups(MENU_GROUPS
-    .map((group) => group.filter((entry) => settings[entry.option]))
-    .filter((group) => group.length > 0));
+  addGroups(shownGroups(MENU_GROUPS, settings));
   topLevelIds.set(menu.id, topLevel);
 }
 
@@ -110,7 +132,7 @@ function sendToFrame(tab, info, message) {
   return browser.tabs.sendMessage(tab.id, { ...message, targetElementId: info.targetElementId }, { frameId: info.frameId });
 }
 
-// Add the current zoom and angle to the titles that show them, or remove them if there is no state.
+// Add the current zoom and angle to the submenu titles, or remove them if there is no state.
 async function updateTitles(menuId, state) {
   await Promise.all(topLevelIds.get(menuId)
     .filter((id) => actions.get(id)?.current)

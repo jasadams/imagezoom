@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Kép forgatása"
+  },
+  "menu_customRotation": {
+    "message": "Egyedi forgatás"
+  },
   "menu_rotateRight": {
     "message": "Forgatás jobbra"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "b"
-  },
-  "menu_rotate180": {
-    "message": "Fejjel lefelé"
-  },
-  "menu_rotate180_key": {
-    "message": "F"
   },
   "menu_rotateReset": {
     "message": "Alapállapot"

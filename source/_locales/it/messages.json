@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Ruota immagine"
+  },
+  "menu_customRotation": {
+    "message": "Personalizza rotazione"
+  },
   "menu_rotateRight": {
     "message": "Ruota a destra"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "S"
-  },
-  "menu_rotate180": {
-    "message": "Ruota di 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Reimposta rotazione"

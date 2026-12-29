@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Fit Width"
   },
+  "menu_rotateImage": {
+    "message": "Завъртане на изображението"
+  },
+  "menu_customRotation": {
+    "message": "Задаване на завъртане"
+  },
   "menu_rotateRight": {
     "message": "Завъртане надясно"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "L"
-  },
-  "menu_rotate180": {
-    "message": "Завъртане на 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "1"
   },
   "menu_rotateReset": {
     "message": "Нулиране на завъртането"

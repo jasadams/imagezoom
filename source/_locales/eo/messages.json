@@ -140,6 +140,12 @@
   "menu_fitWidth": {
     "message": "Adapti larĝecon"
   },
+  "menu_rotateImage": {
+    "message": "Turni bildon"
+  },
+  "menu_customRotation": {
+    "message": "Propra turno"
+  },
   "menu_rotateRight": {
     "message": "Turni dekstren"
   },
@@ -151,12 +157,6 @@
   },
   "menu_rotateLeft_key": {
     "message": "M"
-  },
-  "menu_rotate180": {
-    "message": "Turni je 180°"
-  },
-  "menu_rotate180_key": {
-    "message": "U"
   },
   "menu_rotateReset": {
     "message": "Returni"

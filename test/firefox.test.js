@@ -355,20 +355,20 @@ test('images in frames work', async () => {
 
 // ---- Menus and dialogs ----
 
-test('every action is directly in the Image Zoom menu, with the current zoom and angle', async () => {
+test('the menu has the presets in submenus, with the current zoom and angle', async () => {
   const element = await open(image());
   const expected = (zoom, angle) => [['Image Zoom', [
-    [`Zoom Image (${zoom}%)`, ['400%', '200%', '150%', '125%', '-', '100%', '-', '75%', '50%', '25%', '10%']], '-',
+    [`Zoom Image (${zoom}%)`, ['400%', '200%', '150%', '125%', '-', '100%', '-', '75%', '50%', '25%', '10%', '-', 'Custom Zoom']],
     '+ Zoom In', '= Zoom Reset', '- Zoom Out', '-',
-    'Image Fit', 'Fit Width', '-',
-    'Rotate Right', 'Rotate Left', 'Rotate 180°', `Rotate Reset (${angle}°)`, '-',
-    'Custom Zoom', 'Custom Dimensions',
+    [`Rotate Image (${angle}°)`, ['45°', '90°', '135°', '180°', '225°', '270°', '315°', '-', 'Custom Rotation']],
+    'Rotate Right', 'Rotate Left', 'Rotate Reset', '-',
+    'Image Fit', 'Fit Width', 'Custom Dimensions',
   ]]];
   assert.deepEqual(await openMenu(element), expected(100, 0));
   await closeMenu();
   await choose(element, 'Image Zoom', 'Zoom Image', '150%');
-  await choose(element, 'Image Zoom', 'Rotate Right');
-  assert.deepEqual(await openMenu(element), expected(150, 90));
+  await choose(element, 'Image Zoom', 'Rotate Image', '45°');
+  assert.deepEqual(await openMenu(element), expected(150, 45));
   await closeMenu();
 });
 
@@ -403,9 +403,9 @@ test('every zoom and rotate command works', async () => {
     ['- Zoom Out', 100, 50],
     ['= Zoom Reset', 200, 100],
     ['Rotate Left', 100, 200, 270],
-    ['Rotate 180', 100, 200, 90],
+    ['Rotate Right', 200, 100],
+    ['Rotate Right', 100, 200, 90],
     ['Rotate Right', 200, 100, 180],
-    ['Rotate Right', 100, 200, 270],
     ['Rotate Reset', 200, 100],
   ];
   for (const [item, width, height, angle] of steps) {
@@ -432,13 +432,34 @@ test('Image Fit fits a tall image by height and centres it, and Fit Width fills 
 test('Custom Zoom starts from the current zoom and applies the one entered', async () => {
   const element = await open(image());
   await choose(element, 'Image Zoom', 'Zoom Image', '150%');
-  await choose(element, 'Image Zoom', 'Custom Zoom');
+  await choose(element, 'Image Zoom', 'Zoom Image', 'Custom Zoom');
   await withDialog(async () => {
     assert.equal(await driver.findElement(By.id('percent')).getAttribute('value'), '150');
     await fill('percent', 130);
     await press();
   });
   await assertSize(element, 260, 130);
+});
+
+test('rotation presets and Custom Rotation set the angle, whatever it was before', async () => {
+  const element = await open(image());
+  const transform = () => driver.executeScript('return arguments[0].style.transform', element);
+  await choose(element, 'Image Zoom', 'Rotate Image', '135°');
+  assert.equal(await transform(), 'rotate(135deg)');
+  await choose(element, 'Image Zoom', 'Rotate Image', '45°');
+  assert.equal(await transform(), 'rotate(45deg)');
+  const diagonal = Math.round((200 + 100) * Math.SQRT1_2);
+  await assertSize(element, diagonal, diagonal);
+  for (const [entered, angle] of [[30, 30], [-10, 350]]) {
+    const before = (await transform()).match(/[\d.]+/)[0];
+    await choose(element, 'Image Zoom', 'Rotate Image', 'Custom Rotation');
+    await withDialog(async () => {
+      assert.equal(await driver.findElement(By.id('angle')).getAttribute('value'), before);
+      await fill('angle', entered);
+      await press();
+    });
+    assert.equal(await transform(), `rotate(${angle}deg)`);
+  }
 });
 
 test('Custom Dimensions keeps the proportions unless told not to', async () => {
@@ -464,14 +485,14 @@ test('each dialog changes the image it was opened for', async () => {
   const first = await open(`${image()}<img id="second" src="${site.imageUrl(100, 100)}">`);
   const second = await driver.findElement(By.id('second'));
   const [main] = await driver.getAllWindowHandles();
-  const openDialog = async (element, item) => {
+  const openDialog = async (element, ...items) => {
     const before = await driver.getAllWindowHandles();
-    await choose(element, 'Image Zoom', item);
+    await choose(element, 'Image Zoom', ...items);
     let added;
     await driver.wait(async () => ([added] = (await driver.getAllWindowHandles()).filter((handle) => !before.includes(handle)), added), 5000);
     return added;
   };
-  const dialogs = [await openDialog(first, 'Custom Zoom'), await openDialog(second, 'Custom Dimensions')];
+  const dialogs = [await openDialog(first, 'Zoom Image', 'Custom Zoom'), await openDialog(second, 'Custom Dimensions')];
   await driver.switchTo().window(dialogs[0]);
   await fill('percent', 300);
   await press();
@@ -493,7 +514,7 @@ test('each dialog changes the image it was opened for', async () => {
 test('menu choices made in the preferences are used, and remembered', async () => {
   await driver.get(extensionUrl('options/options.html'));
   await driver.wait(async () => driver.findElement(By.id('menuZoomPcts')).isSelected(), 3000);
-  const hidden = ['ZoomIO', 'Reset', 'FitWidth', 'RotateRight', 'RotateLeft', 'Rotate180', 'RotateReset', 'CustomZoom', 'CustomDim'];
+  const hidden = ['ZoomIO', 'Reset', 'FitWidth', 'RotateAngles', 'RotateRight', 'RotateLeft', 'RotateReset', 'ZoomPcts', 'CustomDim'];
   for (const id of hidden.map((option) => `menu${option}`)) {
     await driver.findElement(By.id(id)).click();
   }
@@ -502,8 +523,9 @@ test('menu choices made in the preferences are used, and remembered', async () =
   await driver.wait(async () => driver.findElement(By.id('menuFitWindow')).isSelected(), 3000);
   assert.equal(await driver.findElement(By.id('menuZoomIO')).isSelected(), false);
   const element = await open(image());
-  const [[, items]] = await openMenu(element);
-  assert.deepEqual(items.map((item) => Array.isArray(item) ? item[0] : item), ['Zoom Image (100%)', '-', 'Image Fit']);
+  assert.deepEqual(await openMenu(element), [['Image Zoom', [
+    ['Zoom Image (100%)', ['Custom Zoom']], '-', ['Rotate Image (0°)', ['Custom Rotation']], '-', 'Image Fit',
+  ]]]);
   await closeMenu();
 });
 

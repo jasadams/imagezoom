@@ -17,13 +17,13 @@ async function submit(command, value) {
   }
 }
 
-function setUpZoom() {
-  field('percent').value = query.get('zoom');
-  field('zoom').addEventListener('submit', (event) => {
+function setUpNumber(input, value, command) {
+  input.value = value;
+  input.form.addEventListener('submit', (event) => {
     event.preventDefault();
-    submit('setZoom', field('percent').valueAsNumber);
+    submit(command, input.valueAsNumber);
   });
-  field('percent').select();
+  input.select();
 }
 
 function setUpDimension() {
@@ -46,10 +46,17 @@ function setUpDimension() {
 }
 
 translatePage();
-document.title = browser.i18n.getMessage(kind === 'zoom' ? 'customZoomTitle' : 'customDimTitle');
 field(kind).hidden = false;
-if (kind === 'zoom') setUpZoom();
-else setUpDimension();
+if (kind === 'zoom') {
+  document.title = browser.i18n.getMessage('customZoomTitle');
+  setUpNumber(field('percent'), query.get('zoom'), 'setZoom');
+} else if (kind === 'rotation') {
+  document.title = browser.i18n.getMessage('menu_customRotation');
+  setUpNumber(field('angle'), query.get('angle'), 'setAngle');
+} else {
+  document.title = browser.i18n.getMessage('customDimTitle');
+  setUpDimension();
+}
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') window.close();
 });
