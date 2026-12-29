@@ -19,6 +19,20 @@ function build() {
 
 const read = (path) => readFileSync(join(work, "_site", path), "utf8");
 
+// The releases the project has today, newest first. Tests that add one take their
+// expectations from these, so they still hold after the next real release.
+function existingReleases() {
+  const folder = join(work, "website/releases");
+  return readdirSync(folder)
+    .filter((name) => name.endsWith(".njk"))
+    .map((name) => {
+      const text = readFileSync(join(folder, name), "utf8");
+      const field = (key) => text.match(new RegExp(`^${key}: "?([^"\\n]*)`, "m"))?.[1];
+      return { version: field("version"), since: field("since"), changes: /^changes:/m.test(text) };
+    })
+    .sort((a, b) => b.version.localeCompare(a.version, "en", { numeric: true }));
+}
+
 before(() => {
   work = mkdtempSync(join(tmpdir(), "imagezoom-site-"));
   for (const item of ["website", "site-checks", "eleventy.config.js", "package.json"]) {
@@ -65,15 +79,18 @@ test("the checks catch adverts, outside files and broken links", () => {
 });
 
 test("adding one release file updates the site", () => {
+  const before = existingReleases();
+  const latest = before[0].version;
+  // 1000.10 is newer than any real release.
   writeFileSync(
-    join(work, "website/releases/0.10.njk"),
+    join(work, "website/releases/1000.10.njk"),
     `---
-title: Version 0.10
-version: "0.10"
+title: Version 1000.10
+version: "1000.10"
 date: 2030-02-03
-address: version_010
+address: version_test
 xpi: imagezoom_0.6.3.xpi
-since: "0.6.3"
+since: "${latest}"
 changes: |
   <ul><li>A test change</li></ul>
 ---
@@ -83,50 +100,51 @@ changes: |
   );
   assert.deepEqual(checkSite(build()), []);
   const home = read("index.php");
-  assert.match(home, /<h2>Version 0\.10<\/h2><\/div>\s*<h6>February 03, 2030<\/h6>/);
+  assert.match(home, /<h2>Version 1000\.10<\/h2><\/div>\s*<h6>February 03, 2030<\/h6>/);
   assert.match(home, /A test change/);
-  // 0.10 is newer than 0.6.3, and the oldest of the five drops off the menu.
+  // It heads the menu, and the oldest of the five drops off.
   const recent = home.slice(home.indexOf("Recent Versions"), home.indexOf("All Releases"));
   assert.deepEqual(
     [...recent.matchAll(/>Version ([\d.]+)</g)].map((m) => m[1]),
-    ["0.10", "0.6.3", "0.6", "0.5.4", "0.5.3"],
+    ["1000.10", ...before.slice(0, 4).map((r) => r.version)],
   );
-  assert.match(read("archives/index.php"), /version_010\.php">Version 0\.10</);
-  const page = read("archives/version_010.php");
-  assert.match(page.slice(page.indexOf('id="versionhistory"')), /^[^]*?<h5>Added since 0\.6<\/h5>/);
-  assert.match(read("index.xml"), /version_010\.php<\/guid>/);
-  assert.match(read("atom.xml"), /tag:imagezoom\.yellowgorilla\.net,2030:\/\/0\.10/);
-  rmSync(join(work, "website/releases/0.10.njk"));
+  assert.match(read("archives/index.php"), /version_test\.php">Version 1000\.10</);
+  const page = read("archives/version_test.php");
+  const history = page.slice(page.indexOf('id="versionhistory"'));
+  assert.equal(history.match(/<h5>Added since ([\d.]+)<\/h5>/)[1], before.find((r) => r.changes).since);
+  assert.match(read("index.xml"), /version_test\.php<\/guid>/);
+  assert.match(read("atom.xml"), /tag:imagezoom\.yellowgorilla\.net,2030:\/\/1000\.10/);
+  rmSync(join(work, "website/releases/1000.10.njk"));
 });
 
 const release = (name, frontMatter) =>
   writeFileSync(join(work, "website/releases", `${name}.njk`), `---\n${frontMatter}---\n<p>x</p>\n`);
-const newest = 'title: Version 9\nversion: "9"\ndate: 2030-02-03\naddress: version_9\n';
+const newest = 'title: Version 1000\nversion: "1000"\ndate: 2030-02-03\naddress: version_test\n';
 
 test("a mistake in a release file stops the build", () => {
   for (const [frontMatter, message] of [
-    [`${newest}changes: <ul></ul>\n`, /9\.njk has changes but no since/],
-    [`${newest}history_repeats: ["0.0.9"]\n`, /9\.njk repeats 0\.0\.9, which has no release file/],
+    [`${newest}changes: <ul></ul>\n`, /1000\.njk has changes but no since/],
+    [`${newest}history_repeats: ["0.0.9"]\n`, /1000\.njk repeats 0\.0\.9, which has no release file/],
   ]) {
-    release("9", frontMatter);
+    release("1000", frontMatter);
     assert.throws(() => build(), (error) => message.test(error.stderr.toString()));
-    rmSync(join(work, "website/releases/9.njk"));
+    rmSync(join(work, "website/releases/1000.njk"));
   }
 });
 
 test("a newest release without a download has no version history link", () => {
-  release("9", newest);
+  release("1000", newest);
   assert.deepEqual(checkSite(build()), []);
   assert.doesNotMatch(read("index.php"), /View Version History/);
-  rmSync(join(work, "website/releases/9.njk"));
+  rmSync(join(work, "website/releases/1000.njk"));
 });
 
 test("a build leaves nothing behind from removed files", () => {
-  release("9", newest);
+  release("1000", newest);
   execFileSync("npm", ["run", "--silent", "check"], { cwd: work });
-  rmSync(join(work, "website/releases/9.njk"));
+  rmSync(join(work, "website/releases/1000.njk"));
   execFileSync("npm", ["run", "--silent", "check"], { cwd: work });
-  assert.ok(!existsSync(join(work, "_site/archives/version_9.php")));
+  assert.ok(!existsSync(join(work, "_site/archives/version_test.php")));
 });
 
 test("the checks read every way an address can be written", () => {
@@ -134,6 +152,7 @@ test("the checks read every way an address can be written", () => {
   const page = join(site, "help/index.php");
   const original = readFileSync(page, "utf8");
   for (const [addition, expected] of [
+    ['<a href="http://www.mozilla.com/firefox?from=sfx&amp;uid=0&amp;t=305">x</a>', /contains "from=sfx"/],
     ["<img src='http://example.com/a.png'>", /loads from another site/],
     ["<img src=/nowhere.png>", /broken link \/nowhere\.png/],
     ["<a href='/nowhere.php'>x</a>", /broken link \/nowhere\.php/],

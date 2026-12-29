@@ -8,7 +8,7 @@ import { readRedirects } from "./redirects.js";
 const host = "imagezoom.yellowgorilla.net";
 
 const banned =
-  /adsense|googlesyndication|google_ad|dreamhost|promo-code|uniblue|registrybooster|spreadfirefox|affiliat|movable ?type|sixapart|mt-search|mt-atom|mt-xmlrpc|mt-site|mtview|rsd\.xml|trackback|<meta[^>]+name="generator"/i;
+  /adsense|googlesyndication|google_ad|dreamhost|promo-code|uniblue|registrybooster|spreadfirefox|from=sfx|affiliat|movable ?type|sixapart|mt-search|mt-atom|mt-xmlrpc|mt-site|mtview|rsd\.xml|trackback|<meta[^>]+name="generator"/i;
 
 function files(dir) {
   return readdirSync(dir, { recursive: true })
