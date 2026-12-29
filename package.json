@@ -2,7 +2,14 @@
   "name": "imagezoom-website",
   "private": true,
   "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "preview": "eleventy --serve",
+    "test": "node --test site-checks/*.test.js",
+    "check": "eleventy && node site-checks/check.js _site"
+  },
   "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
     "cf": "1.4.0"
   }
 }

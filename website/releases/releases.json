@@ -1,0 +1,4 @@
+{
+  "layout": "release.njk",
+  "permalink": "archives/{{ address }}.php"
+}

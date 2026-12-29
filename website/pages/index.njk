@@ -1,0 +1,17 @@
+---
+layout: base.njk
+title: Home
+menu: home
+permalink: index.php
+eleventyImport:
+  collections: ["releases"]
+eleventyComputed:
+  shownDate: "{{ (collections.releases | newest(1))[0].data.date | longDate }}"
+  heading: "Version {{ (collections.releases | newest(1))[0].data.version }}"
+---
+{%- set latest = (collections.releases | newest(1))[0] %}
+{% include "release-summary.njk" %}
+{% set release = latest.data %}
+{% set body = latest.content %}
+{% include "release-body.njk" %}
+<h4><a href="/archives/{{ latest.data.address }}.php#versionhistory">View Version History</a></h4>

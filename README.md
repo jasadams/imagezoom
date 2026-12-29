@@ -36,4 +36,39 @@ Firefox, without opening a window.
 The website
 -----------
 
-`website/` holds the site as plain files. Pushing a change to `master` publishes it to Cloudflare through `.github/workflows/deploy.yml`, which needs the repository secret `CLOUDFLARE_API_TOKEN`, a Cloudflare token that can edit Workers and nothing else, and `CLOUDFLARE_ACCOUNT_ID`.
+The site is built by [Eleventy](https://www.11ty.dev/) from `website/` into `_site/`. You need Node.js 24; run `npm ci` once.
+
+    npm run preview    # build, serve on http://localhost:8080/ and rebuild on every change
+    npm run check      # build into _site/ and check links, images, adverts and outside files
+    npm test           # test the build and the checks
+
+To edit:
+
+* A page: `website/pages/`. The layout shared by every page is `website/_includes/base.njk`, the styles `website/stylesheets/styles-site.css`.
+* A release: `website/releases/<version>.njk`.
+* Only `.njk` files are turned into pages. A new file or folder that should be published as it is must be listed in `eleventy.config.js`, or be inside one that already is (`website/images/`, or `*.xpi` directly in `website/`).
+
+To add a release, put the `.xpi` in `website/` and add one file such as `website/releases/0.7.0.njk`:
+
+    ---
+    title: Version 0.7.0
+    version: "0.7.0"
+    date: 2027-01-31
+    address: version_070            # the page is /archives/version_070.php
+    xpi: imagezoom_0.7.0.xpi
+    since: "0.6.3"
+    changes: |
+      <ul>
+      <li>What changed</li>
+      </ul>
+    ---
+    <h4>Features Include</h4>
+    <ul>
+    <li>Zoom In/Out</li>
+    </ul>
+
+The home page, All Releases, the Recent Versions menu, the version history and the feeds follow from these files.
+
+Old addresses that moved are listed in `website/_redirects`.
+
+Pushing a change to `master` publishes the site to Cloudflare through `.github/workflows/deploy.yml`, which needs the repository secret `CLOUDFLARE_API_TOKEN`, a Cloudflare token that can edit Workers and nothing else, and `CLOUDFLARE_ACCOUNT_ID`.

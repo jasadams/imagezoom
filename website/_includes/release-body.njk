@@ -1,0 +1,8 @@
+{% if release.changes and release.changes_on_page != false -%}
+<h4>Added since {{ release.since }}</h4>
+{{ release.changes | safe }}
+{% endif -%}
+{% if release.xpi -%}
+{% set xpi = release.xpi %}{% include "install.njk" %}
+{% endif -%}
+{{ body | safe }}
