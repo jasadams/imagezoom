@@ -244,6 +244,17 @@ h1 {
 	margin-top: 2em;
 }
 
+/* Marks a release as not working in current Firefox. */
+.outdated {
+	color: #808080;
+}
+
+/* In the Recent Versions menu the note sits under the version link. */
+#menucol .outdated {
+	font-size: 0.7em;
+	line-height: 1.6em;
+}
+
 /* CSS for all boxes starts here
 ================================================*/
 

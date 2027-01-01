@@ -2,7 +2,7 @@
 <h4>Added since {{ release.since }}</h4>
 {{ release.changes | safe }}
 {% endif -%}
-{% if release.xpi -%}
-{% set xpi = release.xpi %}{% include "install.njk" %}
+{% if release.xpi or release.install_url -%}
+{% set xpi = release.xpi %}{% set install_url = release.install_url %}{% include "install.njk" %}
 {% endif -%}
 {{ body | safe }}

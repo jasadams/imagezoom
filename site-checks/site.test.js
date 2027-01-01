@@ -47,6 +47,43 @@ test("the built site passes the checks", () => {
   assert.deepEqual(checkSite(build()), []);
 });
 
+// Issue #46 publishes 0.7.0, which installs from its Mozilla Add-ons listing.
+const MOZILLA_LISTING = "https://addons.mozilla.org/firefox/addon/image-zoom-classic/";
+
+test("the home page shows 0.7.0 as the current version with the Mozilla install link", () => {
+  build();
+  const home = read("index.php");
+  assert.match(home, /<h2>Version 0\.7\.0<\/h2>/);
+  assert.match(home, /January 01, 2027/);
+  const start = home.indexOf('<a class="install"');
+  assert.ok(start >= 0, "the home page has an install link");
+  const install = home.slice(start, home.indexOf("</a>", start));
+  assert.ok(install.includes(`href="${MOZILLA_LISTING}"`), "the install link goes to the Mozilla listing");
+  assert.doesNotMatch(install, /right click to download/i);
+  // The current version has a version history, as earlier releases do.
+  assert.match(home, /\/archives\/version_070\.php#versionhistory/);
+});
+
+test("old releases are marked as not working in current Firefox", () => {
+  build();
+  const note = /<p class="outdated"><strong>Note:<\/strong> This version does not work in current Firefox\./;
+  // The current version's page and its list entries carry no note...
+  assert.doesNotMatch(read("archives/version_070.php"), note);
+  assert.doesNotMatch(read("archives/index.php"), /version_070\.php">Version 0\.7\.0<\/a> <span/);
+  // ...while an older release's own page does...
+  assert.match(read("archives/version_062.php"), note);
+  // ...and so do the All Releases list and the Recent Versions menu.
+  assert.match(read("archives/index.php"), /version_062\.php">Version 0\.6\.3<\/a> <span class="outdated">\(does not work in current Firefox\)<\/span>/);
+  assert.match(read("index.php"), /version_062\.php">Version 0\.6\.3<\/a> <span class="outdated">\(does not work in current Firefox\)<\/span>/);
+});
+
+test("the current-version pages no longer claim Thunderbird support", () => {
+  build();
+  for (const name of ["index.php", "help/index.php", "faq/index.php", "install/index.php", "archives/index.php"]) {
+    assert.doesNotMatch(read(name), /thunderbird/i);
+  }
+});
+
 test("every download is published unchanged", () => {
   const site = build();
   const downloads = readdirSync(join(work, "website"), { recursive: true, withFileTypes: true })

@@ -49,15 +49,15 @@ To edit:
 * A new page needs `layout: base.njk`, `title` and `permalink` at the top; copy an existing file in `website/pages/`. If it should answer at a folder address such as `/name/`, give it `permalink: name/index.php` and add the two lines for it to `website/_redirects`. Add it to the menu in `website/_includes/base.njk` if wanted.
 * Only `.njk` files are turned into pages. A new file or folder that should be published as it is must be listed in `eleventy.config.js`, or be inside one that already is (`website/images/`, or `*.xpi` directly in `website/`).
 
-To add a release, put the `.xpi` in `website/` and add one file such as `website/releases/0.7.0.njk`:
+To add a release, put the `.xpi` in `website/` and add one file such as `website/releases/0.7.1.njk`:
 
     ---
-    title: Version 0.7.0
-    version: "0.7.0"
-    date: 2027-01-31
-    address: version_070            # the page is /archives/version_070.php
-    xpi: imagezoom_0.7.0.xpi
-    since: "0.6.3"
+    title: Version 0.7.1
+    version: "0.7.1"
+    date: 2027-02-28
+    address: version_071            # the page is /archives/version_071.php
+    xpi: imagezoom_0.7.1.xpi
+    since: "0.7.0"
     changes: |
       <ul>
       <li>What changed</li>
@@ -67,6 +67,8 @@ To add a release, put the `.xpi` in `website/` and add one file such as `website
     <ul>
     <li>Zoom In/Out</li>
     </ul>
+
+If a release is signed and listed on Mozilla Add-ons instead of being downloaded from the site, give it `install_url: <the listing address>` instead of `xpi` and do not put an `.xpi` in `website/`; the release then links to the listing instead of offering a download. Version 0.7.0 is such a release.
 
 The home page, All Releases, the Recent Versions menu, the version history and the feeds follow from these files.
 

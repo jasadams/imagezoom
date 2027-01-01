@@ -1,11 +1,15 @@
 ---
 layout: base.njk
 ---
+{%- set latest = (collections.releases | newest(1))[0] -%}
+{%- if version != latest.data.version %}
+<p class="outdated"><strong>Note:</strong> This version does not work in current Firefox. It is listed for reference only.</p>
+{%- endif -%}
 {% include "release-summary.njk" %}
-{% set release = { changes: changes, changes_on_page: changes_on_page, since: since, xpi: xpi } %}
+{% set release = { changes: changes, changes_on_page: changes_on_page, since: since, xpi: xpi, install_url: install_url } %}
 {% set body = content %}
 {% include "release-body.njk" %}
-{%- if xpi %}
+{%- if xpi or install_url %}
 <h4 id="versionhistory">Version History</h4>
 {%- include "version-history.njk" %}
 {%- endif %}
