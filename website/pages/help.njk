@@ -6,24 +6,41 @@ permalink: help/index.php
 menu: help
 ---
 <div class="section">
-<p>To access the options open the "addons" dialog from the "Tools" Menu. Ensure you have the "extensions" tab selected then locate the Image Zoom entry in this dialog and click on the "options" button</p>
-</div>
-<div class="section">
-<h3>General Options</h3>
-<h4>Mouse Options</h4> 
-<p>These are the options that allow you to zoom in and out on images using the a mouse button and scroll wheel. Right click on an image and keep the right mouse button pressed while using the scroll wheel to zoom in and out.</p>
-<p><b>Use Mouse Functions:</b> Use this check box to enable/disable the use of image zoom mouse functions in your browser</p>
-<p><b>Access Mouse Button:</b> This dropdown box has three options, left, middle and right (default). This value controls which mouse button is used to gain access to the mouse functions by pressing and holding the defined button over an image in your browser.</p>
-<img src="/images/options_gen_0.4.1.png" class="image-inline" alt="Options Dialog" style="width:44.16em; height: 47.12em;"/>
-<p><b>Image Fit Button:</b> This dropdown box has three options, left (default), middle and right. This value controls which mouse button is used to execute the image fit function.</p>
-<p><b>Toggle Image Fit/Reset Checkbox:</b> This checkbox will enable the toggling of Image Fit/Reset for the Image Fit Mouse Button. This means that if the image you are executing this function on has already been fitted, then this function will perform an image reset and vice versa.</p>
-<p><b>Image Reset Button:</b> This dropdown box has three options, left, middle (default) and right. This value controls which mouse button is used to execute the image reset function.</p>
-<p><b>Scroll Zoom Increments:</b> You can control by how much each increment of the scroll wheel zooms an image. For example, a value of 5 here will increase the size of an image by 5% for each increment of the scroll wheel.</p>
-<p><b>Reverse Scroll Checkbox:</b> This checkbox will reverse the default direction of the scroll wheel for zooming in and out.</p>
+<p>Image Zoom zooms, fits and rotates images in Firefox 140 or later. It was first released in 2004, and version 0.7 is a port to the WebExtension format that Firefox has required since version 57.</p>
+
+<h3>Using the mouse</h3>
+<p>Hold the right mouse button over an image and scroll the mouse wheel to zoom in and out. Hold Alt as well to rotate the image. With the right button held, left click fits the image to the window and middle click resets it.</p>
+<p>On macOS and Linux, Firefox normally opens context menus when the right button is pressed. While the mouse functions use the right button, Image Zoom makes Firefox open them when it is released instead, on every site.</p>
+<p>The mouse buttons, zoom steps and menu items can be changed in the add-on's preferences, described below.</p>
+
+<h3>Context menu</h3>
+<p>Right click an image and open the Image Zoom menu. It holds all the zoom, rotate and fit commands for the image, and shows the image's current zoom and angle:</p>
+<ul>
+<li><strong>Zoom Image</strong>, showing the current zoom, with 400, 200, 150, 125, 100, 75, 50, 25 and 10 percent, and Custom Zoom</li>
+<li><strong>Zoom In</strong>, <strong>Zoom Reset</strong> and <strong>Zoom Out</strong></li>
+<li><strong>Rotate Image</strong>, showing the current angle, with 45 to 315 degrees, and Custom Rotation</li>
+<li><strong>Rotate Right</strong>, <strong>Rotate Left</strong> and <strong>Rotate Reset</strong></li>
+<li><strong>Image Fit</strong>, <strong>Fit Width</strong> and <strong>Custom Dimensions</strong></li>
+</ul>
+<p>Which items are shown can be changed in the preferences, under "Context Menu Items".</p>
+
+<h3>Preferences</h3>
+<p>To access the preferences open the Add-ons Manager from the Tools menu, locate the Image Zoom entry and open its Preferences. The preferences page opens in a tab.</p>
+
+<h4>Use Mouse Functions</h4>
+<p><b>Use Mouse Functions:</b> Use this check box to enable/disable the use of image zoom mouse functions in Firefox.</p>
+<p><b>Access functions by holding down the mouse button:</b> This dropdown box has three options, left, middle and right (default). This value controls which mouse button is used to gain access to the mouse functions by pressing and holding the defined button over an image in Firefox.</p>
+<p><b>Image Fit Button:</b> This dropdown box has four options, disabled, left (default), middle and right. This value controls which mouse button is used to execute the image fit function.</p>
+<p><b>Toggle Image Fit/Reset:</b> This checkbox will enable the toggling of Image Fit/Reset for the Image Fit Mouse Button. This means that if the image you are executing this function on has already been fitted, then this function will perform an image reset and vice versa.</p>
+<p><b>Image Reset Button:</b> This dropdown box has four options, disabled, left, middle (default) and right. This value controls which mouse button is used to execute the image reset function.</p>
+<p><b>Scroll Zoom Increments:</b> You can control by how much each increment of the scroll wheel zooms an image, in percent. For example, a value of 5 here will increase the size of an image by 5% for each increment of the scroll wheel.</p>
+<p><b>Reverse Scroll:</b> This checkbox will reverse the default direction of the scroll wheel for zooming in and out.</p>
 <p><b>Scroll Mode:</b> This dropdown box has two options, relative (default) and absolute. Relative scroll mode increases or decreases the size of the image by a percentage of the current image size. eg if the image is currently zoomed to 200% and the scroll zoom increment is set to 5%, one increment on the scroll wheel will zoom the image to 210%. Absolute scroll mode increases or decreases the size of the image by a percentage of the original image size. eg if the image is currently zoomed to 200% and the scroll zoom increment is set to 5%, one increment on the scroll wheel will zoom the image to 205%.</p>
-<h4>Individual Zoom Options</h4> 
-<p><b>Zoom In/Out Factor:</b> is the factor used to zoom images when selecting the "Zoom In" functions or the "Zoom Out" functions.</p>
-The formula's used are demonstrated below:<br />
+<p><b>Rotate Key:</b> The key to hold while scrolling to rotate the image. It can be disabled, or set to Ctrl, Alt (default), Shift or a combination of them.</p>
+<p><b>Rotate Angle Increments:</b> How much each increment of the scroll wheel rotates the image, in degrees: 90 (default), 45, 30, 15 or 10.</p>
+
+<h4>Individual Zoom Options</h4>
+<p><b>Zoom In/Out Factor:</b> The percentage used to zoom images when selecting the "Zoom In" or the "Zoom Out" functions. For example, a value of 200% (the default) will double the size of an image when zooming in, and halve the size of an image when zooming out. The formula's used are demonstrated below:</p>
 <table>
 <tr>
   <td class="tabletitle">Zoom In</td>
@@ -34,14 +51,28 @@ The formula's used are demonstrated below:<br />
   <td>NewSize = "Image Size" * (100/"Zoom Factor")</td>
 </tr>
 </table>
-<p>For example, a value of 200% here will double the size of an image when zooming in, and halve the size of an image when zooming out.</p>
-<p><b>Auto Center Images when using Image Fit:</b> will automatically scroll the browser window to make the image in the center of the screen when using the "Image Fit" function.</p>
+<p><b>Auto Center Images when using Image Fit:</b> Will automatically scroll the browser window to make the image in the center of the screen when using the "Image Fit" function. This is on by default.</p>
 
-<h3>Zoom Context Menu Item Options</h3>
-<img src="/images/options_zoom_0.4.1.png" class="image-inline" alt="Options Dialog" style="width:43.98em; height: 47.05em;"/>
+<h4>Miscellaneous Options</h4>
+<p><b>Show Image Zoom status on the page:</b> Shows the image's zoom, width, height and angle in the corner of the page for a moment. This is off by default.</p>
 
-<p>These are the menu items for zooming that you wish to display on the main context menu when you right click on an image on a web page. You may want to put regularly used functions on the main context menu for convenience or, on the other hand, you may want to have nothing on the main context menu to avoid User Interface Clutter. For descriptions on how the different functions work refer to the "Functions" section below.</p>
-<p>To enable or disable context menu items simply use the check boxes next to each context menu item on the options screen</p>
+<h4>Context Menu Items</h4>
+<p>Check the items that you want to be displayed in the Image Context Menu:</p>
+<ul>
+<li>Zoom Image (10% – 400%)</li>
+<li>Custom Zoom</li>
+<li>Zoom In / Zoom Out</li>
+<li>Zoom Reset</li>
+<li>Image Fit</li>
+<li>Fit Width</li>
+<li>Custom Dimensions</li>
+<li>Rotate Image (45° – 315°)</li>
+<li>Custom Rotation</li>
+<li>Rotate Right</li>
+<li>Rotate Left</li>
+<li>Rotate Reset</li>
+</ul>
+
 <h3>Functions</h3>
 <table>
   <tr>
@@ -56,19 +87,19 @@ The formula's used are demonstrated below:<br />
   <tr>
     <td>Zoom Out</td>
     <td>Decrease the size of the selected image by the factor used in the "Zoom In/Out Factor" option</td>
-
   </tr>
+
   <tr>
     <td>Zoom Reset</td>
-    <td>Reset the size of the image to the size it was when the page first loaded</td>
+    <td>Set the size of the image back to 100% of its original size</td>
   </tr>
   <tr>
     <td>Custom Zoom</td>
 
-    <td>Show a dialog allowing you to enter any zoom value for the image. The image will be zoomed to the value that you enter based on the original Image Size. For example, if you put 150%, the image will be zoomed to 150% of the original size</td>
+    <td>Show a dialog asking for a zoom factor. The image will be zoomed to the value that you enter based on the original Image Size. For example, if you put 150%, the image will be zoomed to 150% of the original size</td>
   </tr>
   <tr>
-    <td>Custom Dimension</td>
+    <td>Custom Dimensions</td>
     <td>Allows you to enter any width and height that you would like the image to be in pixels. "Maintain Aspect Ratio" will force the dimensions to remain in their original proportions</td>
   </tr>
   <tr>
@@ -77,13 +108,31 @@ The formula's used are demonstrated below:<br />
     <td>Attempt to resize the image to fill as much of the browser window as possible. When the "Auto Center Images when using Image Fit" option is turned on, the window will also scroll to center the image in the browser</td>
   </tr>
   <tr>
+    <td>Fit Width</td>
+    <td>Resize the image to fill the width of the browser window</td>
+  </tr>
+  <tr>
     <td>400%; 200%; 150%; 125%; 100%; 75%; 50%; 25%; 10%;</td>
     <td>Zooms the image to the selected percentage value of the original image size</td>
   </tr>
 
+  <tr>
+    <td>Rotate Right / Rotate Left</td>
+    <td>Rotate the selected image 90 degrees clockwise or anticlockwise</td>
+  </tr>
+  <tr>
+    <td>Rotate Reset</td>
+    <td>Set the angle of the image back to 0 degrees</td>
+  </tr>
+  <tr>
+    <td>45°; 90°; 135°; 180°; 225°; 270°; 315°;</td>
+    <td>Rotates the image to the selected angle</td>
+  </tr>
+  <tr>
+    <td>Custom Rotation</td>
+    <td>Show a dialog asking for an angle, which can be any value from -360 to 360 degrees</td>
+  </tr>
+
 </table>
-<h3>Rotate Context Menu Item Options</h3>
-<img src="/images/options_rotate_0.4.1.png" class="image-inline" alt="Options Dialog" style="width:43.98em; height: 47.15em;"/>
-<p>Just like the Zoom Context Menu options, simply select the rotate menu items you would like to appear in the context menu when you right click on an image</p>
 <h3>&nbsp;</h3>
 </div>

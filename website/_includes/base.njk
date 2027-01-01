@@ -18,7 +18,7 @@
         <div id="top-logo">
           <img class="img_logo" src="/images/logo.png" alt="Image Zoom Logo">
           <h1><a href="/">Image Zoom</a></h1>
-          <span id="description">Image Zooming extension for Firefox and Thunderbird</span>
+          <span id="description">Image Zooming extension for Firefox</span>
         </div>
       </div></div></div>
       <div class="bb"><div></div></div>
@@ -45,8 +45,9 @@
           <div class="i1 moduleleft"><div class="i2 moduleright"><div class="i3 modulemiddle">
             <h2>Recent Versions</h2>
             <ul>
+              {%- set latestVersion = (collections.releases | newest(1))[0].data.version -%}
               {%- for release in collections.releases | newest(5) %}
-              <li><a{% if version == release.data.version and menu != "home" %} class="current"{% endif %} href="/archives/{{ release.data.address }}.php">Version {{ release.data.version }}</a></li>
+              <li><a{% if version == release.data.version and menu != "home" %} class="current"{% endif %} href="/archives/{{ release.data.address }}.php">Version {{ release.data.version }}</a>{% if release.data.version != latestVersion %} <span class="outdated">(does not work in current Firefox)</span>{% endif %}</li>
               {%- endfor %}
               <li><a{% if menu == "archives" %} class="current"{% endif %} href="/archives/">All Releases</a></li>
             </ul>

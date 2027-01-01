@@ -5,12 +5,13 @@ heading: All Releases
 menu: archives
 permalink: archives/index.php
 ---
+{%- set latest = (collections.releases | newest(1))[0].data -%}
 <p>Here you will find all previous releases of Image Zoom. These entries are provided for your interest only.</p>
-<p><strong>CAUTION:</strong> Older versions of image zoom are not supported and may harm your Firefox / Thunderbird profile. Use them at your own risk</p>
+<p><strong>CAUTION:</strong> Older versions of Image Zoom do not work in current Firefox. They are listed for reference only; the current version is <a href="/archives/{{ latest.address }}.php">Version {{ latest.version }}</a>.</p>
 <div class="archive-content">
   <ul class="archive-list">
     {%- for release in collections.releases | reverse %}
-    <li class="archive-list-item"><a href="/archives/{{ release.data.address }}.php">Version {{ release.data.version }}</a></li>
+    <li class="archive-list-item"><a href="/archives/{{ release.data.address }}.php">Version {{ release.data.version }}</a>{% if release.data.version != latest.version %} <span class="outdated">(does not work in current Firefox)</span>{% endif %}</li>
     {%- endfor %}
   </ul>
 </div>
